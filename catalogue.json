@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1ec05a7a-a375-4b00-bcac-90e95aa85a8b",
+  "revision": "release-ca041924-ed93-4fe6-b463-d6a95834d7c1",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -702,6 +702,29 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/3952f0d302b19e0616ebab8772959a89493b7052.png",
       "frontImage": "catalogue-images/ea17ad727674884ab786a58376d1a5d8d551e0e3.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-907e238f-bccb-4330-90c7-927cf3fae8e5",
+      "name": "Run Little Mouse",
+      "sku": "1",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "English"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/e8718ab7e91ec9fb3704bf7fdb1333d7ef78e8b4.png",
+      "frontImage": "catalogue-images/8647ef2a28a9cb01b76132c7610e28fc1b1b1dfa.png",
       "backImage": "",
       "active": true,
       "demo": false,
