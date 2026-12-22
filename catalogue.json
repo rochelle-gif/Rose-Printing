@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-2791ef49-e04b-4bf4-9487-e6be65b8d0b2",
+  "revision": "release-77be95dc-cc20-4e1c-b035-0f3ad6acb9a1",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -610,7 +610,7 @@
     {
       "id": "p-52b009a9-a7c5-41e9-8981-bc97c54f272a",
       "name": "K-Pop Demon Hunters",
-      "sku": "",
+      "sku": "77",
       "price": 150,
       "department": "printing",
       "collectionId": "glass-can-cups",
