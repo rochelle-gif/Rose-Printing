@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-eb87645e-4edf-4fb5-b447-3e0d778093ab",
+  "revision": "release-2791ef49-e04b-4bf4-9487-e6be65b8d0b2",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -601,6 +601,29 @@
       "description": "One Glass Can with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/0408c2a769844263518d907c43a804c0ed7b9041.png",
       "frontImage": "catalogue-images/0ea62762316fa50445452b61c7c9ec47e9ce2679.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-52b009a9-a7c5-41e9-8981-bc97c54f272a",
+      "name": "K-Pop Demon Hunters",
+      "sku": "",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Girl"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/10e68ff258899b7a7f3e5001601a952e4e194e89.png",
+      "frontImage": "catalogue-images/5d1b50aec3da3606f3b9f1995a89eb137f38305d.png",
       "backImage": "",
       "active": true,
       "demo": false,
