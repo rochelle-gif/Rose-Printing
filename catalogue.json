@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ed3f8592-c018-4338-bf83-49d31a1efcfc",
+  "revision": "release-26eb62dc-c008-44c6-a82a-ebae4078b6b4",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1118,6 +1118,28 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-b3dd321d-50b0-45a2-9a75-1a8a06eddac2",
+      "name": "TEST",
+      "sku": "",
+      "price": 99.73,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "",
+      "image": "catalogue-images/3b8f64aceb02d24cfadeaa535acf9b37f15b464a.webp",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "siteContent": {
