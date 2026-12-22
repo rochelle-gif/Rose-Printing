@@ -1,0 +1,1324 @@
+{
+  "version": 7,
+  "categories": [
+    "Christian",
+    "Afrikaans",
+    "Book merch",
+    "Florals",
+    "Gifts",
+    "UV gel",
+    "Nail care",
+    "Women",
+    "Men",
+    "Kids",
+    "Girl",
+    "Boy"
+  ],
+  "products": [
+    {
+      "id": "demo-glass",
+      "name": "Bloom & Grace Glass Can",
+      "price": 150,
+      "department": "printing",
+      "categories": [
+        "Christian",
+        "Florals",
+        "Gifts"
+      ],
+      "description": "A pretty glass can with a bamboo lid and straw, styled with a delicate floral design.",
+      "image": "demo:0",
+      "active": true,
+      "demo": true,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-01",
+          "name": "Pink",
+          "color": "#fd6698",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-02",
+          "name": "Teal",
+          "color": "#51b5a6",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-03",
+          "name": "Lilac",
+          "color": "#b59ad4",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-04",
+          "name": "White",
+          "color": "#f1f1ef",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-05",
+          "name": "Blue",
+          "color": "#8cb9e1",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-06",
+          "name": "Clear",
+          "color": "#dedede",
+          "price": null,
+          "image": "",
+          "active": true
+        }
+      ],
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "frontImage": "",
+      "backImage": "",
+      "sku": ""
+    },
+    {
+      "id": "demo-tote",
+      "name": "Mooi Dinge Tote Bag",
+      "price": 120,
+      "department": "printing",
+      "categories": [
+        "Afrikaans",
+        "Florals",
+        "Gifts"
+      ],
+      "description": "An everyday canvas tote inspired by soft botanical illustrations.",
+      "image": "demo:1",
+      "active": true,
+      "demo": true,
+      "variantLabel": "Colour",
+      "variants": [],
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "launchingSoon": false,
+      "promotion": false,
+      "frontImage": "",
+      "backImage": "",
+      "sku": ""
+    },
+    {
+      "id": "demo-bookmark",
+      "name": "The Bookish Bookmark",
+      "price": 30,
+      "department": "printing",
+      "categories": [
+        "Book merch",
+        "Gifts",
+        "Florals"
+      ],
+      "description": "A decorative acrylic bookmark for your next chapter.",
+      "image": "demo:2",
+      "active": true,
+      "demo": true,
+      "variantLabel": "Colour",
+      "variants": [],
+      "collectionId": "bookmarks",
+      "subcategoryId": "acrylic-bookmarks",
+      "launchingSoon": false,
+      "promotion": false,
+      "frontImage": "",
+      "backImage": "",
+      "sku": ""
+    },
+    {
+      "id": "demo-tumbler",
+      "name": "Pretty in Bloom Tumbler",
+      "price": 200,
+      "department": "printing",
+      "categories": [
+        "Florals",
+        "Gifts"
+      ],
+      "description": "A skinny tumbler in a soft, feminine botanical design.",
+      "image": "demo:3",
+      "active": true,
+      "demo": true,
+      "variantLabel": "Colour",
+      "variants": [],
+      "collectionId": "stainless-steel-tumblers",
+      "subcategoryId": "skinny-20oz",
+      "launchingSoon": false,
+      "promotion": false,
+      "frontImage": "",
+      "backImage": "",
+      "sku": ""
+    },
+    {
+      "id": "demo-nails",
+      "name": "Blush Petal Press-Ons",
+      "price": 180,
+      "department": "presson",
+      "categories": [
+        "Florals",
+        "Gifts"
+      ],
+      "description": "A ready-made, hand-painted press-on nail set in delicate blush tones.",
+      "image": "demo:4",
+      "active": true,
+      "demo": true,
+      "variantLabel": "Colour",
+      "variants": [],
+      "collectionId": "hand-painted-press-ons",
+      "subcategoryId": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "frontImage": "",
+      "backImage": "",
+      "sku": ""
+    },
+    {
+      "id": "demo-nailcare",
+      "name": "Nail Care Essentials",
+      "price": 85,
+      "department": "nailproduct",
+      "categories": [
+        "Nail care"
+      ],
+      "description": "A selection of everyday nail-care essentials.",
+      "image": "demo:5",
+      "active": true,
+      "demo": true,
+      "variantLabel": "Colour",
+      "variants": [],
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-nail-care-removers",
+      "launchingSoon": false,
+      "promotion": false,
+      "frontImage": "",
+      "backImage": "",
+      "sku": ""
+    },
+    {
+      "id": "demo-gel",
+      "name": "UV Gel Polish — Colour Collection",
+      "price": 89,
+      "department": "nailproduct",
+      "categories": [
+        "UV gel",
+        "Nail care"
+      ],
+      "description": "Illustrative example of a 60-shade colour collection. Tap several shades, then add your selection to the bag together. Tap a selected shade again to deselect it. Colours, name and pricing are for demonstration only.",
+      "image": "demo:gel",
+      "active": true,
+      "demo": true,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-01",
+          "name": "Shade 01",
+          "color": "#fce3e6",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-02",
+          "name": "Shade 02",
+          "color": "#fed9e4",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-03",
+          "name": "Shade 03",
+          "color": "#f7bfd3",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-04",
+          "name": "Shade 04",
+          "color": "#fb719e",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-05",
+          "name": "Shade 05",
+          "color": "#fd6698",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-06",
+          "name": "Shade 06",
+          "color": "#d63f80",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-07",
+          "name": "Shade 07",
+          "color": "#a72466",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-08",
+          "name": "Shade 08",
+          "color": "#871345",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-09",
+          "name": "Shade 09",
+          "color": "#ad3448",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-10",
+          "name": "Shade 10",
+          "color": "#e1404d",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-11",
+          "name": "Shade 11",
+          "color": "#d73035",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-12",
+          "name": "Shade 12",
+          "color": "#9d202f",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-13",
+          "name": "Shade 13",
+          "color": "#791b32",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-14",
+          "name": "Shade 14",
+          "color": "#a12d54",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-15",
+          "name": "Shade 15",
+          "color": "#b05273",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-16",
+          "name": "Shade 16",
+          "color": "#bd7a98",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-17",
+          "name": "Shade 17",
+          "color": "#cf90ad",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-18",
+          "name": "Shade 18",
+          "color": "#e9b0c7",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-19",
+          "name": "Shade 19",
+          "color": "#d4b2da",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-20",
+          "name": "Shade 20",
+          "color": "#b59ad4",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-21",
+          "name": "Shade 21",
+          "color": "#8666a1",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-22",
+          "name": "Shade 22",
+          "color": "#674683",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-23",
+          "name": "Shade 23",
+          "color": "#432d66",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-24",
+          "name": "Shade 24",
+          "color": "#9189c8",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-25",
+          "name": "Shade 25",
+          "color": "#a8b5ec",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-26",
+          "name": "Shade 26",
+          "color": "#89c0ed",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-27",
+          "name": "Shade 27",
+          "color": "#579bd2",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-28",
+          "name": "Shade 28",
+          "color": "#235ca8",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-29",
+          "name": "Shade 29",
+          "color": "#125cb4",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-30",
+          "name": "Shade 30",
+          "color": "#203765",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-31",
+          "name": "Shade 31",
+          "color": "#65bed8",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-32",
+          "name": "Shade 32",
+          "color": "#2a95b5",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-33",
+          "name": "Shade 33",
+          "color": "#1c7f92",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-34",
+          "name": "Shade 34",
+          "color": "#51b5a6",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-35",
+          "name": "Shade 35",
+          "color": "#7cc3b9",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-36",
+          "name": "Shade 36",
+          "color": "#b3e2d4",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-37",
+          "name": "Shade 37",
+          "color": "#4c927a",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-38",
+          "name": "Shade 38",
+          "color": "#2a674a",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-39",
+          "name": "Shade 39",
+          "color": "#92b46e",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-40",
+          "name": "Shade 40",
+          "color": "#bddb82",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-41",
+          "name": "Shade 41",
+          "color": "#e4eb9c",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-42",
+          "name": "Shade 42",
+          "color": "#ffef9d",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-43",
+          "name": "Shade 43",
+          "color": "#ffdb62",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-44",
+          "name": "Shade 44",
+          "color": "#ffbe00",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-45",
+          "name": "Shade 45",
+          "color": "#f7a552",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-46",
+          "name": "Shade 46",
+          "color": "#e77c4b",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-47",
+          "name": "Shade 47",
+          "color": "#f2b0a4",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-48",
+          "name": "Shade 48",
+          "color": "#fabda6",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-49",
+          "name": "Shade 49",
+          "color": "#e7a586",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-50",
+          "name": "Shade 50",
+          "color": "#d9ac94",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-51",
+          "name": "Shade 51",
+          "color": "#b97f68",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-52",
+          "name": "Shade 52",
+          "color": "#99624d",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-53",
+          "name": "Shade 53",
+          "color": "#674537",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-54",
+          "name": "Shade 54",
+          "color": "#f4dcca",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-55",
+          "name": "Shade 55",
+          "color": "#f9e6d5",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-56",
+          "name": "Shade 56",
+          "color": "#e8ded3",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-57",
+          "name": "Shade 57",
+          "color": "#f7f1e6",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-58",
+          "name": "Shade 58",
+          "color": "#d9d9d9",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-59",
+          "name": "Shade 59",
+          "color": "#a0a0a6",
+          "price": null,
+          "image": "",
+          "active": true
+        },
+        {
+          "id": "v-60",
+          "name": "Shade 60",
+          "color": "#373740",
+          "price": null,
+          "image": "",
+          "active": true
+        }
+      ],
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-uv-gels",
+      "launchingSoon": false,
+      "promotion": false,
+      "frontImage": "",
+      "backImage": "",
+      "sku": ""
+    }
+  ],
+  "revision": "product-collections-v5",
+  "siteContent": {
+    "about": {
+      "title": "A little about us",
+      "lead": "We’re a mother-and-daughter team doing what we love most: creating thoughtful gifts that celebrate what you love most.",
+      "body": "Rose Printing and Nail It bring two of our favourite creative worlds together. From personalised printed gifts and bookish finds to hand-painted press-on nails and nail essentials, we love helping people find something that feels truly special.\n\nFor us, it’s the little things that matter — a gift made for someone you love, a design that expresses your personality, or a little treat just for you. We want every order to bring a big smile.\n\nBased in the East Rand, Gauteng, we serve customers across South Africa through nationwide courier delivery. Thank you for supporting our mother-and-daughter business."
+    },
+    "faqs": [
+      {
+        "id": "faq-01",
+        "topic": "Orders & payments",
+        "question": "How do I place an order?",
+        "answer": "Browse either shop, add the products and variants you would like to your shopping bag, select locker or door delivery, and send your order via WhatsApp. We will confirm the details and next steps with you."
+      },
+      {
+        "id": "faq-02",
+        "topic": "Orders & payments",
+        "question": "Can I order from Rose Printing and Nail It together?",
+        "answer": "Yes. You can add products from both shops to the same bag. Mixed orders go to Rose; orders containing only Nail It products go to Rochelle."
+      },
+      {
+        "id": "faq-03",
+        "topic": "Orders & payments",
+        "question": "Can I order through WhatsApp instead of the website?",
+        "answer": "Yes. Send the relevant shop a message with the products, colours, quantities or custom artwork you would like."
+      },
+      {
+        "id": "faq-04",
+        "topic": "Orders & payments",
+        "question": "How do I pay for my order?",
+        "answer": "There is no online payment gateway. After confirming product availability, the order total and courier option on WhatsApp, we will provide payment instructions."
+      },
+      {
+        "id": "faq-05",
+        "topic": "Orders & payments",
+        "question": "When is my order confirmed?",
+        "answer": "Your WhatsApp order is a request, not an automatic payment or reservation. We will confirm availability, the final cost, payment arrangements and the expected turnaround directly with you."
+      },
+      {
+        "id": "faq-06",
+        "topic": "Orders & payments",
+        "question": "Can I change or cancel an order?",
+        "answer": "Please contact us as soon as possible with your order details. We will confirm whether a change or cancellation is possible, depending on the order and its progress."
+      },
+      {
+        "id": "faq-07",
+        "topic": "Orders & payments",
+        "question": "Do you offer bulk or gift orders?",
+        "answer": "Contact us with the products, quantities, preferred designs and your deadline. We will confirm availability and provide a quote."
+      },
+      {
+        "id": "faq-08",
+        "topic": "Courier & delivery",
+        "question": "Where are you based?",
+        "answer": "We are based in the East Rand, Gauteng, South Africa."
+      },
+      {
+        "id": "faq-09",
+        "topic": "Courier & delivery",
+        "question": "Do you courier nationwide?",
+        "answer": "Yes, we offer courier delivery throughout South Africa. Choose locker or door delivery at checkout."
+      },
+      {
+        "id": "faq-10",
+        "topic": "Courier & delivery",
+        "question": "What is the courier fee?",
+        "answer": "Locker delivery is R69–R119 and door delivery is R89–R186. Courier fees are subject to change and the final fee will be confirmed on WhatsApp. The website subtotal excludes courier charges."
+      },
+      {
+        "id": "faq-11",
+        "topic": "Courier & delivery",
+        "question": "How long will my order take?",
+        "answer": "Turnaround varies depending on the product, availability, personalisation and courier destination. We will confirm the estimated timing when discussing your order."
+      },
+      {
+        "id": "faq-12",
+        "topic": "Courier & delivery",
+        "question": "Can I collect my order?",
+        "answer": "Please contact us to find out whether collection is available for your order and to arrange the appropriate details."
+      },
+      {
+        "id": "faq-13",
+        "topic": "Courier & delivery",
+        "question": "How can I track my order?",
+        "answer": "Contact the person handling your order for its dispatch status and the relevant tracking details, when available."
+      },
+      {
+        "id": "faq-14",
+        "topic": "Courier & delivery",
+        "question": "Can I request delivery by a specific date?",
+        "answer": "Let us know your required date before confirming your order. We will check production, stock and courier timing before advising whether it is possible."
+      },
+      {
+        "id": "faq-15",
+        "topic": "Printing & personalised gifts",
+        "question": "Can I request a personalised or custom design?",
+        "answer": "Send Rose your design idea, preferred wording, product, photo or inspiration via WhatsApp. We will confirm what can be made and share the order details with you."
+      },
+      {
+        "id": "faq-16",
+        "topic": "Printing & personalised gifts",
+        "question": "Can I choose a product colour or design?",
+        "answer": "Yes, where a product has variants, select your preferred option from the product details before adding it to your bag. Ask Rose about other available colours or designs."
+      },
+      {
+        "id": "faq-17",
+        "topic": "Printing & personalised gifts",
+        "question": "Will the final colours look exactly like the website image?",
+        "answer": "Screen settings and lighting can affect how colours appear. If an exact shade is important, ask us to confirm the available options before ordering."
+      },
+      {
+        "id": "faq-18",
+        "topic": "Printing & personalised gifts",
+        "question": "How do I care for printed drinkware and other personalised products?",
+        "answer": "Care instructions depend on the product and printing method. Please follow the instructions supplied with your item, or ask Rose for product-specific guidance before use."
+      },
+      {
+        "id": "faq-19",
+        "topic": "Printing & personalised gifts",
+        "question": "Do you offer custom bookish or Afrikaans designs?",
+        "answer": "Browse the available themes on the Rose Printing shop page or send your preferred design, wording or requirements to Rose so we can confirm the available options."
+      },
+      {
+        "id": "faq-20",
+        "topic": "Nail It",
+        "question": "What Nail It products are available?",
+        "answer": "Browse the Nail It shop for hand-painted press-on nails and nail products. The individual listings show the available options and variants."
+      },
+      {
+        "id": "faq-21",
+        "topic": "Nail It",
+        "question": "How do I choose my nail size or shape?",
+        "answer": "Where a press-on set has size or shape options, choose the appropriate variant. If you are unsure, message Rochelle before ordering for guidance on measurements and fit."
+      },
+      {
+        "id": "faq-22",
+        "topic": "Nail It",
+        "question": "Can I order a custom hand-painted press-on nail set?",
+        "answer": "Contact Rochelle with your preferred colours, style, shape, size and inspiration. We will confirm the design possibilities, price and turnaround."
+      },
+      {
+        "id": "faq-23",
+        "topic": "Nail It",
+        "question": "How do I choose a gel polish shade?",
+        "answer": "Open the gel polish listing and select one or several shades. Tap a selected shade again to deselect it, then add all chosen shades to your bag together. Ask Rochelle if you need help confirming a colour."
+      },
+      {
+        "id": "faq-24",
+        "topic": "Nail It",
+        "question": "How do I apply, remove or care for my press-on nails?",
+        "answer": "Follow the instructions supplied with your specific set and application products. If you need guidance for your particular products, contact Rochelle."
+      },
+      {
+        "id": "faq-25",
+        "topic": "Nail It",
+        "question": "Which lamp, base coat or top coat should I use with a nail product?",
+        "answer": "Compatibility and instructions vary by product. Check the manufacturer’s instructions and ask Rochelle to confirm the specifications before buying or using the product."
+      },
+      {
+        "id": "faq-26",
+        "topic": "Support & returns",
+        "question": "What if I receive the wrong product or something arrives damaged?",
+        "answer": "Please contact the person handling your order with your order details and clear photos of the item and packaging. We will review the issue and assist with the appropriate next steps."
+      },
+      {
+        "id": "faq-27",
+        "topic": "Support & returns",
+        "question": "What is your return or exchange process?",
+        "answer": "Please contact us with your order details before arranging a return or exchange. We will explain the applicable process for your specific product and circumstances."
+      },
+      {
+        "id": "faq-28",
+        "topic": "Support & returns",
+        "question": "Who do I contact if I have a question about my order?",
+        "answer": "For Rose Printing or mixed orders, WhatsApp Rose on 073 261 1410. For Nail It-only orders, WhatsApp Rochelle on 071 009 5361."
+      }
+    ]
+  },
+  "collections": [
+    {
+      "id": "glass-can-cups",
+      "name": "Glass Can Cups",
+      "department": "printing",
+      "image": "demo:0",
+      "active": true,
+      "subcategories": []
+    },
+    {
+      "id": "tote-bags",
+      "name": "Bags",
+      "department": "printing",
+      "image": "demo:bags",
+      "active": true,
+      "subcategories": [
+        {
+          "id": "tote-bags",
+          "name": "Tote Bags",
+          "image": "demo:1",
+          "active": true
+        },
+        {
+          "id": "jute-tote-bags",
+          "name": "Jute Tote Bags",
+          "image": "demo:sub-jute",
+          "active": true
+        },
+        {
+          "id": "drawstring-bags",
+          "name": "Drawstring Bags",
+          "image": "demo:sub-drawstring",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "bookmarks",
+      "name": "Bookmarks",
+      "department": "printing",
+      "image": "demo:2",
+      "active": true,
+      "subcategories": [
+        {
+          "id": "acrylic-bookmarks",
+          "name": "Acrylic Bookmarks",
+          "image": "demo:2",
+          "active": true
+        },
+        {
+          "id": "magnetic-bookmarks",
+          "name": "Magnetic Bookmarks",
+          "image": "demo:sub-magnetic",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "book-accessories",
+      "name": "Book Accessories",
+      "department": "printing",
+      "image": "demo:book-accessories",
+      "active": true,
+      "subcategories": [
+        {
+          "id": "booksleeves",
+          "name": "Booksleeves",
+          "image": "demo:sub-booksleeves",
+          "active": true
+        },
+        {
+          "id": "kindle-inserts",
+          "name": "Kindle Inserts",
+          "image": "demo:sub-kindle-inserts",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "stainless-steel-tumblers",
+      "name": "Stainless Steel Tumblers",
+      "department": "printing",
+      "image": "demo:3",
+      "active": true,
+      "subcategories": [
+        {
+          "id": "skinny-20oz",
+          "name": "20oz Stainless Steel Skinny Tumblers",
+          "image": "demo:3",
+          "active": true
+        },
+        {
+          "id": "skinny-15oz",
+          "name": "15oz Stainless Steel Skinny Tumblers",
+          "image": "demo:sub-skinny15",
+          "active": true
+        },
+        {
+          "id": "wine-12oz",
+          "name": "12oz Stainless Steel Wine Tumblers",
+          "image": "demo:sub-wine12",
+          "active": true
+        },
+        {
+          "id": "baby-jack-30oz",
+          "name": "30oz Stainless Steel Baby Jack Stanley Dube",
+          "image": "demo:sub-stanley30",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "mugs",
+      "name": "Mugs",
+      "department": "printing",
+      "image": "demo:mug",
+      "active": true,
+      "subcategories": [
+        {
+          "id": "frosted-glass-mugs",
+          "name": "11oz Frosted Glass Mugs",
+          "image": "demo:sub-frostedmug",
+          "active": true
+        },
+        {
+          "id": "white-glass-mugs",
+          "name": "11oz White Glass Mugs",
+          "image": "demo:sub-whitemug",
+          "active": true
+        },
+        {
+          "id": "ceramic-two-tone",
+          "name": "11oz Ceramic Two Tone Glass Mug",
+          "image": "demo:sub-twotonemug",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "apparel",
+      "name": "Apparel",
+      "department": "printing",
+      "image": "demo:apparel",
+      "active": true,
+      "subcategories": [
+        {
+          "id": "t-shirts",
+          "name": "T-Shirts",
+          "image": "demo:sub-tshirt",
+          "active": true
+        },
+        {
+          "id": "hoodies",
+          "name": "Hoodies",
+          "image": "demo:sub-hoodie",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "water-bottles",
+      "name": "Water Bottles",
+      "department": "printing",
+      "image": "demo:water-bottles",
+      "active": true,
+      "subcategories": [
+        {
+          "id": "aluminium-750ml",
+          "name": "750ml Aluminium Forest Rope Water Bottle",
+          "image": "demo:sub-aluminium",
+          "active": true
+        },
+        {
+          "id": "frosted-glass-500ml",
+          "name": "500ml Frosted Glass Bottles",
+          "image": "demo:sub-glassbottle",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "gift-packs",
+      "name": "Gift Packs",
+      "department": "printing",
+      "image": "demo:gift-packs",
+      "active": true,
+      "subcategories": [
+        {
+          "id": "women",
+          "name": "Women",
+          "image": "demo:sub-giftwomen",
+          "active": true
+        },
+        {
+          "id": "men",
+          "name": "Men",
+          "image": "demo:sub-giftmen",
+          "active": true
+        },
+        {
+          "id": "kids",
+          "name": "Kids",
+          "image": "demo:sub-giftkids",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "kitchenware",
+      "name": "Kitchenware",
+      "department": "printing",
+      "image": "demo:kitchenware",
+      "active": true,
+      "subcategories": []
+    },
+    {
+      "id": "baby",
+      "name": "Baby",
+      "department": "printing",
+      "image": "demo:baby",
+      "active": true,
+      "subcategories": [
+        {
+          "id": "polyester-dummy-clips",
+          "name": "Polyester Dummy Clips",
+          "image": "demo:sub-dummyclip",
+          "active": true
+        },
+        {
+          "id": "car-shades",
+          "name": "Car Shades",
+          "image": "demo:sub-carshade",
+          "active": true
+        },
+        {
+          "id": "baby-on-board-signs",
+          "name": "Aluminum Baby on Board Signs",
+          "image": "demo:sub-babyboard",
+          "active": true
+        },
+        {
+          "id": "sippy-cups-320ml",
+          "name": "320ml Stainless Steel Baby Sippy Cups",
+          "image": "demo:sub-sippy",
+          "active": true
+        },
+        {
+          "id": "milk-bottle-350ml",
+          "name": "350ml Stainless Steel Baby Milk Bottle",
+          "image": "demo:sub-milkbottle",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "key-chains",
+      "name": "Key Chains",
+      "department": "printing",
+      "image": "demo:key-chains",
+      "active": true,
+      "subcategories": []
+    },
+    {
+      "id": "stationery",
+      "name": "Stationery",
+      "department": "printing",
+      "image": "demo:stationery",
+      "active": true,
+      "subcategories": [
+        {
+          "id": "mousepads",
+          "name": "Mousepads",
+          "image": "demo:sub-mousepad",
+          "active": true
+        },
+        {
+          "id": "books",
+          "name": "Books",
+          "image": "demo:sub-books",
+          "active": true
+        },
+        {
+          "id": "pens",
+          "name": "Pens",
+          "image": "demo:sub-pens",
+          "active": true
+        },
+        {
+          "id": "stickers",
+          "name": "Stickers",
+          "image": "demo:sub-stickers",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "button-pins",
+      "name": "Button Pins",
+      "department": "printing",
+      "image": "demo:button-pins",
+      "active": true,
+      "subcategories": []
+    },
+    {
+      "id": "3d-prints",
+      "name": "3D Prints",
+      "department": "printing",
+      "image": "demo:3d-prints",
+      "active": true,
+      "subcategories": []
+    },
+    {
+      "id": "other-printed-goods",
+      "name": "Other Printed Goods",
+      "department": "printing",
+      "image": "",
+      "active": true,
+      "subcategories": []
+    },
+    {
+      "id": "hand-painted-press-ons",
+      "name": "Hand-painted Press-on Nails",
+      "department": "presson",
+      "image": "demo:4",
+      "active": true,
+      "subcategories": []
+    },
+    {
+      "id": "nail-products",
+      "name": "Nail Products",
+      "department": "nailproduct",
+      "image": "demo:5",
+      "active": true,
+      "subcategories": [
+        {
+          "id": "nail-uv-gels",
+          "name": "UV Gels",
+          "image": "demo:sub-nail-uv-gels",
+          "active": true
+        },
+        {
+          "id": "nail-tips",
+          "name": "Tips",
+          "image": "demo:sub-nail-tips",
+          "active": true
+        },
+        {
+          "id": "nail-tools",
+          "name": "Tools",
+          "image": "demo:sub-nail-tools",
+          "active": true
+        },
+        {
+          "id": "nail-stickers",
+          "name": "Stickers",
+          "image": "demo:sub-nail-stickers",
+          "active": true
+        },
+        {
+          "id": "nail-charms",
+          "name": "Charms",
+          "image": "demo:sub-nail-charms",
+          "active": true
+        },
+        {
+          "id": "nail-glitters",
+          "name": "Glitters",
+          "image": "demo:sub-nail-glitters",
+          "active": true
+        },
+        {
+          "id": "nail-chromes",
+          "name": "Chromes",
+          "image": "demo:sub-nail-chromes",
+          "active": true
+        },
+        {
+          "id": "nail-brushes",
+          "name": "Brushes",
+          "image": "demo:sub-nail-brushes",
+          "active": true
+        },
+        {
+          "id": "nail-base-top-coats",
+          "name": "Base & Top Coats",
+          "image": "demo:sub-nail-base-top-coats",
+          "active": true
+        },
+        {
+          "id": "nail-nail-care-removers",
+          "name": "Nail Care & Removers",
+          "image": "demo:sub-nail-nail-care-removers",
+          "active": true
+        },
+        {
+          "id": "nail-files-buffers",
+          "name": "Files & Buffers",
+          "image": "demo:sub-nail-files-buffers",
+          "active": true
+        },
+        {
+          "id": "nail-glue-adhesives",
+          "name": "Nail Glue & Adhesives",
+          "image": "demo:sub-nail-glue-adhesives",
+          "active": true
+        },
+        {
+          "id": "nail-stands-displays",
+          "name": "Nail Stands & Displays",
+          "image": "demo:sub-nail-stands-displays",
+          "active": true
+        },
+        {
+          "id": "nail-foils-sponges",
+          "name": "Foils & Sponges",
+          "image": "demo:sub-nail-foils-sponges",
+          "active": true
+        },
+        {
+          "id": "nail-hygiene-disposables",
+          "name": "Hygiene & Disposables",
+          "image": "demo:sub-nail-hygiene-disposables",
+          "active": true
+        },
+        {
+          "id": "nail-lamps-equipment",
+          "name": "Lamps & Equipment",
+          "image": "demo:sub-nail-lamps-equipment",
+          "active": true
+        }
+      ]
+    }
+  ],
+  "promotionImage": ""
+}

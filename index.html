@@ -2827,7 +2827,9 @@ const $=id=>document.getElementById(id);
 const DEPT={printing:'Printed goods',presson:'Hand-painted press-on nails',nailproduct:'Nail products'};
 const ROUTES=['home','printing','nail-it','about','faqs','contact'];
 const PROMOTIONS='promotions';
-const OWNER_LOCAL=location.protocol==='file:';
+const ADMIN_PAGE=false;
+const OWNER_LOCAL=ADMIN_PAGE;
+const HASH_NAV=ADMIN_PAGE||location.protocol==='file:';
 const DEFAULT_COLLECTIONS=[{"id":"glass-can-cups","name":"Glass Can Cups","department":"printing","image":"demo:0","active":true,"subcategories":[]},{"id":"tote-bags","name":"Bags","department":"printing","image":"demo:bags","active":true,"subcategories":[{"id":"tote-bags","name":"Tote Bags","image":"demo:1","active":true},{"id":"jute-tote-bags","name":"Jute Tote Bags","image":"demo:sub-jute","active":true},{"id":"drawstring-bags","name":"Drawstring Bags","image":"demo:sub-drawstring","active":true}]},{"id":"bookmarks","name":"Bookmarks","department":"printing","image":"demo:2","active":true,"subcategories":[{"id":"acrylic-bookmarks","name":"Acrylic Bookmarks","image":"demo:2","active":true},{"id":"magnetic-bookmarks","name":"Magnetic Bookmarks","image":"demo:sub-magnetic","active":true}]},{"id":"stainless-steel-tumblers","name":"Stainless Steel Tumblers","department":"printing","image":"demo:3","active":true,"subcategories":[{"id":"skinny-20oz","name":"20oz Stainless Steel Skinny Tumblers","image":"demo:3","active":true},{"id":"skinny-15oz","name":"15oz Stainless Steel Skinny Tumblers","image":"demo:sub-skinny15","active":true},{"id":"wine-12oz","name":"12oz Stainless Steel Wine Tumblers","image":"demo:sub-wine12","active":true},{"id":"baby-jack-30oz","name":"30oz Stainless Steel Baby Jack Stanley Dube","image":"demo:sub-stanley30","active":true}]},{"id":"mugs","name":"Mugs","department":"printing","image":"demo:mug","active":true,"subcategories":[{"id":"frosted-glass-mugs","name":"11oz Frosted Glass Mugs","image":"demo:sub-frostedmug","active":true},{"id":"white-glass-mugs","name":"11oz White Glass Mugs","image":"demo:sub-whitemug","active":true},{"id":"ceramic-two-tone","name":"11oz Ceramic Two Tone Glass Mug","image":"demo:sub-twotonemug","active":true}]},{"id":"apparel","name":"Apparel","department":"printing","image":"demo:apparel","active":true,"subcategories":[{"id":"t-shirts","name":"T-Shirts","image":"demo:sub-tshirt","active":true},{"id":"hoodies","name":"Hoodies","image":"demo:sub-hoodie","active":true}]},{"id":"water-bottles","name":"Water Bottles","department":"printing","image":"demo:water-bottles","active":true,"subcategories":[{"id":"aluminium-750ml","name":"750ml Aluminium Forest Rope Water Bottle","image":"demo:sub-aluminium","active":true},{"id":"frosted-glass-500ml","name":"500ml Frosted Glass Bottles","image":"demo:sub-glassbottle","active":true}]},{"id":"gift-packs","name":"Gift Packs","department":"printing","image":"demo:gift-packs","active":true,"subcategories":[{"id":"women","name":"Women","image":"demo:sub-giftwomen","active":true},{"id":"men","name":"Men","image":"demo:sub-giftmen","active":true},{"id":"kids","name":"Kids","image":"demo:sub-giftkids","active":true}]},{"id":"kitchenware","name":"Kitchenware","department":"printing","image":"demo:kitchenware","active":true,"subcategories":[]},{"id":"baby","name":"Baby","department":"printing","image":"demo:baby","active":true,"subcategories":[{"id":"polyester-dummy-clips","name":"Polyester Dummy Clips","image":"demo:sub-dummyclip","active":true},{"id":"car-shades","name":"Car Shades","image":"demo:sub-carshade","active":true},{"id":"baby-on-board-signs","name":"Aluminum Baby on Board Signs","image":"demo:sub-babyboard","active":true},{"id":"sippy-cups-320ml","name":"320ml Stainless Steel Baby Sippy Cups","image":"demo:sub-sippy","active":true},{"id":"milk-bottle-350ml","name":"350ml Stainless Steel Baby Milk Bottle","image":"demo:sub-milkbottle","active":true}]},{"id":"key-chains","name":"Key Chains","department":"printing","image":"demo:key-chains","active":true,"subcategories":[]},{"id":"stationery","name":"Stationery","department":"printing","image":"demo:stationery","active":true,"subcategories":[{"id":"mousepads","name":"Mousepads","image":"demo:sub-mousepad","active":true},{"id":"books","name":"Books","image":"demo:sub-books","active":true},{"id":"pens","name":"Pens","image":"demo:sub-pens","active":true},{"id":"stickers","name":"Stickers","image":"demo:sub-stickers","active":true}]},{"id":"button-pins","name":"Button Pins","department":"printing","image":"demo:button-pins","active":true,"subcategories":[]},{"id":"3d-prints","name":"3D Prints","department":"printing","image":"demo:3d-prints","active":true,"subcategories":[]},{"id":"other-printed-goods","name":"Other Printed Goods","department":"printing","image":"","active":true,"subcategories":[]},{"id":"hand-painted-press-ons","name":"Hand-painted Press-on Nails","department":"presson","image":"demo:4","active":true,"subcategories":[]},{"id":"nail-products","name":"Nail Products","department":"nailproduct","image":"demo:5","active":true,"subcategories":[{"id":"nail-uv-gels","name":"UV Gels","image":"demo:sub-nail-uv-gels","active":true},{"id":"nail-tips","name":"Tips","image":"demo:sub-nail-tips","active":true},{"id":"nail-tools","name":"Tools","image":"demo:sub-nail-tools","active":true},{"id":"nail-stickers","name":"Stickers","image":"demo:sub-nail-stickers","active":true},{"id":"nail-charms","name":"Charms","image":"demo:sub-nail-charms","active":true},{"id":"nail-glitters","name":"Glitters","image":"demo:sub-nail-glitters","active":true},{"id":"nail-chromes","name":"Chromes","image":"demo:sub-nail-chromes","active":true},{"id":"nail-brushes","name":"Brushes","image":"demo:sub-nail-brushes","active":true},{"id":"nail-base-top-coats","name":"Base & Top Coats","image":"demo:sub-nail-base-top-coats","active":true},{"id":"nail-nail-care-removers","name":"Nail Care & Removers","image":"demo:sub-nail-nail-care-removers","active":true},{"id":"nail-files-buffers","name":"Files & Buffers","image":"demo:sub-nail-files-buffers","active":true},{"id":"nail-glue-adhesives","name":"Nail Glue & Adhesives","image":"demo:sub-nail-glue-adhesives","active":true},{"id":"nail-stands-displays","name":"Nail Stands & Displays","image":"demo:sub-nail-stands-displays","active":true},{"id":"nail-foils-sponges","name":"Foils & Sponges","image":"demo:sub-nail-foils-sponges","active":true},{"id":"nail-hygiene-disposables","name":"Hygiene & Disposables","image":"demo:sub-nail-hygiene-disposables","active":true},{"id":"nail-lamps-equipment","name":"Lamps & Equipment","image":"demo:sub-nail-lamps-equipment","active":true}]}];
 const BOOK_ACCESSORIES={"id":"book-accessories","name":"Book Accessories","department":"printing","image":"demo:book-accessories","active":true,"subcategories":[{"id":"booksleeves","name":"Booksleeves","image":"demo:sub-booksleeves","active":true},{"id":"kindle-inserts","name":"Kindle Inserts","image":"demo:sub-kindle-inserts","active":true}]};
 DEFAULT_COLLECTIONS.splice(DEFAULT_COLLECTIONS.findIndex(c=>c.id==="bookmarks")+1,0,BOOK_ACCESSORIES);
@@ -3139,7 +3141,8 @@ function normalizeCatalog(raw){
  });
  return {version:7,collections,promotionImage:validImage(raw.promotionImage)&&!raw.promotionImage.startsWith('demo:')?raw.promotionImage:'',revision:typeof raw.revision==='string'?raw.revision:'legacy',categories,products,siteContent:normalizeSiteContent(raw.siteContent)};
 }
-const published=normalizeCatalog(JSON.parse($('embeddedCatalog').textContent));
+let catalogueOnline=location.protocol==='file:';
+let published=normalizeCatalog(JSON.parse($('embeddedCatalog').textContent));
 let draft=null,preview=false,page='home',department='printing',selectedCollection='',selectedSubcategory='',selectedAudience='',themes=new Set(),search='',sorting='default',delivery='',adminTab='products',editingId=null,editingImage='',editingExtraImages={front:'',back:''},editingExtraTokens={front:0,back:0},editingVariants=[],editingSession=0,imageBusy=0,selectedDetail=null,selectedVariant=null,selectedVariants=new Set(),selectedPhotoView='main',variantQuery='',draftNotice='';
 function cleanBag(b){if(!b||typeof b!=='object'||Array.isArray(b))return {};return Object.fromEntries(Object.entries(b).filter(([k,v])=>k.split('::').length<=2&&k.split('::').every(safeId)&&Number.isInteger(v)&&v>0).map(([k,v])=>[k,Math.min(v,999)]))}
 let bag=cleanBag(readStore(KEY.cart,readStore('rose-cart-v1',{}))),previewBag={};
@@ -3154,7 +3157,7 @@ const format=n=>'R '+(n/100).toFixed(2);
 function priceRange(p){const vs=activeVariants(p),ps=vs.length?vs.map(v=>cents(p,v)):[cents(p)];return {min:Math.min(...ps),max:Math.max(...ps)}}
 function priceLabel(p){if(p.launchingSoon)return '';const {min,max}=priceRange(p);return (min!==max?'<small>From </small>':'')+format(min)}
 function canBuy(p){return !p.launchingSoon&&(!p.variants.length||activeVariants(p).length>0)}
-function photo(p,v,catalogue=source()){const image=v?.image||p.image||(p.collectionId?subcategoryFor(p,catalogue)?.image||collectionFor(p,catalogue)?.image:'')||'',name=p.name+(v?' — '+v.name:'');if(/^demo:(?:[0-5]|gel|mug|apparel|water-bottles|gift-packs|kitchenware|baby|key-chains|stationery|button-pins|3d-prints|bags|mugs-new|bookmarks-new|book-accessories|sub-[a-z0-9-]+)$/.test(image))return '<div class="photo demo-'+image.slice(5)+'" role="img" aria-label="'+esc(name)+'"></div>';if(validImage(image))return '<div class="photo"><img loading="lazy" src="'+esc(image)+'" alt="'+esc(name)+'"></div>';return '<div class="photo"><div class="missing" aria-label="No product photo">♡</div></div>'}
+function photo(p,v,catalogue=source()){const image=v?.image||p.image||(p.collectionId?subcategoryFor(p,catalogue)?.image||collectionFor(p,catalogue)?.image:'')||'',name=p.name+(v?' — '+v.name:'');if(/^demo:(?:[0-5]|gel|mug|apparel|water-bottles|gift-packs|kitchenware|baby|key-chains|stationery|button-pins|3d-prints|bags|mugs-new|bookmarks-new|book-accessories|sub-[a-z0-9-]+)$/.test(image))return '<div class="photo demo-'+image.slice(5)+'" role="img" aria-label="'+esc(name)+'"></div>';if(validImage(image))return '<div class="photo"><img loading="lazy" src="'+esc(assetSrc(image))+'" alt="'+esc(name)+'"></div>';return '<div class="photo"><div class="missing" aria-label="No product photo">♡</div></div>'}
 document.addEventListener('error',e=>{if(e.target.tagName==='IMG'&&e.target.closest('.photo'))e.target.parentElement.innerHTML='<div class="missing" aria-label="Photo unavailable">♡</div>'},true);
 const toast=message=>{const el=$('toast');el.textContent=message;el.classList.add('visible');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove('visible'),2400)};
 function bounceBag(){const b=$('bagButton');b.classList.remove('bag-bounce');void b.offsetWidth;b.classList.add('bag-bounce')}
@@ -3168,7 +3171,7 @@ const PUBLIC_ROUTES={home:'',printing:'roseprinting','nail-it':'nailit',about:'a
 const ROUTE_ALIASES={'home':'home','printing':'printing','roseprinting':'printing','nail-it':'nail-it','nailit':'nail-it','about':'about','aboutus':'about','faqs':'faqs','contact':'contact','contactdetails':'contact'};
 const ROUTE_QUERY='__rose_route';
 const rootSegment=(location.pathname||'/').split('/').filter(Boolean)[0]||'';
-const SITE_BASE=!OWNER_LOCAL&&/\.github\.io$/i.test(location.hostname||'')&&rootSegment&&!Object.prototype.hasOwnProperty.call(ROUTE_ALIASES,rootSegment.toLowerCase())&&rootSegment!=='index.html'?'/'+rootSegment:'';
+const SITE_BASE=location.protocol!=='file:'&&/\.github\.io$/i.test(location.hostname||'')&&rootSegment&&!Object.prototype.hasOwnProperty.call(ROUTE_ALIASES,rootSegment.toLowerCase())&&!['index.html','admin.html','admin'].includes(rootSegment)?'/'+rootSegment:'';
 function parseRoute(value){
  const path=String(value||'').replace(/^#\/?/,'').replace(/^\/+|\/+$/g,'').replace(/(?:^|\/)index\.html$/i,'').replace(/\/$/,'');
  if(!path)return 'home';
@@ -3180,16 +3183,17 @@ function parseRoute(value){
 function routeFromHash(hash){return parseRoute(hash)||'home'}
 function routeHref(route){
  route=parseRoute(route)||'home';
- if(OWNER_LOCAL)return '#/'+route;
+ if(HASH_NAV)return '#/'+route;
  const [base,...parts]=route.split('/');
  return SITE_BASE+'/'+[PUBLIC_ROUTES[base],...parts].filter(Boolean).map(encodeURIComponent).join('/');
 }
+function assetSrc(v){if(!v||v.startsWith('data:')||v.startsWith('demo:')||/^https:\/\//i.test(v)||location.protocol==='file:')return v;return SITE_BASE+'/'+v.replace(/^\.\//,'').split('/').map(encodeURIComponent).join('/')}
 function routeFromPath(path){
  if(SITE_BASE&&path!==SITE_BASE&&!path.startsWith(SITE_BASE+'/'))return null;
  return parseRoute(path.slice(SITE_BASE.length));
 }
 function routeFromLocation(){
- if(OWNER_LOCAL)return routeFromHash(location.hash);
+ if(HASH_NAV)return routeFromHash(location.hash);
  const forwarded=new URLSearchParams(location.search).get(ROUTE_QUERY);
  if(forwarded!==null)return parseRoute(forwarded)||'home';
  if(location.hash.startsWith('#/'))return routeFromHash(location.hash);
@@ -3198,13 +3202,13 @@ function routeFromLocation(){
 function navigate(route){
  route=parseRoute(route)||'home';
  const href=routeHref(route);
- if(OWNER_LOCAL){if(location.hash===href)applyRoute(route);else location.hash=href;return;}
+ if(HASH_NAV){if(location.hash===href)applyRoute(route);else location.hash=href;return;}
  if(location.pathname!==href||location.hash||location.search)history.pushState(null,'',href);
  applyRoute(route);
 }
 function syncPublicLocation(){
  const route=routeFromLocation();
- if(!OWNER_LOCAL){
+ if(!HASH_NAV){
   const params=new URLSearchParams(location.search);params.delete(ROUTE_QUERY);
   const query=params.toString(),dest=routeHref(route)+(query?'?'+query:'');
   if(location.pathname+location.search+location.hash!==dest)history.replaceState(null,'',dest);
@@ -3224,7 +3228,7 @@ document.addEventListener('click',e=>{
  let route=null;
  if(a.dataset.siteRoute)route=parseRoute(a.dataset.siteRoute);
  else if(href.startsWith('#/'))route=parseRoute(href);
- else if(!OWNER_LOCAL&&href.startsWith('/')&&!href.startsWith('//'))route=routeFromPath(href);
+ else if(!HASH_NAV&&href.startsWith('/')&&!href.startsWith('//'))route=routeFromPath(href);
  if(route===null)return;
  e.preventDefault();navigate(route);
 });
@@ -3268,8 +3272,8 @@ function applyRoute(route){
  const view=$(({home:'homePage',printing:'shopPage','nail-it':'shopPage',about:'aboutPage',faqs:'faqPage',contact:'contactPage'})[page]);view.style.animation='none';void view.offsetWidth;view.style.animation='';
  if(selectedCollection){$('shopBody').scrollIntoView({block:'start',behavior:'instant'});}else window.scrollTo({top:0,behavior:'instant'});updateBagCount();
 }
-window.addEventListener('hashchange',()=>{if(OWNER_LOCAL||location.hash.startsWith('#/'))syncPublicLocation()});
-window.addEventListener('popstate',()=>{if(!OWNER_LOCAL)syncPublicLocation()});
+window.addEventListener('hashchange',()=>{if(HASH_NAV||location.hash.startsWith('#/'))syncPublicLocation()});
+window.addEventListener('popstate',()=>{if(!HASH_NAV)syncPublicLocation()});
 $('faqSearch').addEventListener('input',renderFaqs);
 $('browseButton').onclick=()=>$('shopBody').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
 function categoryMatch(p){if(!isShopPage(page))return false;const inShop=page==='printing'?p.department==='printing':p.department!=='printing';if(!inShop)return false;if(selectedCollection===PROMOTIONS)return page==='printing'&&p.promotion===true;if(selectedCollection&&selectedCollection!=='all')return p.collectionId===selectedCollection&&(!selectedSubcategory||selectedSubcategory==='all'||p.subcategoryId===selectedSubcategory);return page==='printing'||department==='nails'||p.department===department}
@@ -3295,7 +3299,7 @@ function subcategoryCard(c,s,i){
  const cover=s.image||source().products.find(p=>p.collectionId===c.id&&(all||p.subcategoryId===s.id)&&p.active&&p.image)?.image||c.image||'';
  return '<a class="collection-card subcollection-card" data-subcategory-card="'+esc(s.id)+'" style="--delay:'+Math.min(i,8)*60+'ms" href="'+esc(routeHref(page+'/'+c.id+'/'+s.id))+'"><div class="collection-image">'+photo({name:s.name,image:cover})+'</div><div class="collection-card-info"><h3>'+esc(s.name)+'</h3><span class="collection-count">'+(count?count+' '+(count===1?'product':'products'):LAUNCH_MESSAGE)+'</span><span class="collection-arrow" aria-hidden="true">→</span></div></a>';
 }
-function applyPromotionImage(el,image){if(image&&validImage(image)&&!image.startsWith('demo:'))el.style.setProperty('--promotion-image','url('+JSON.stringify(image)+')');else el.style.removeProperty('--promotion-image')}
+function applyPromotionImage(el,image){if(image&&validImage(image)&&!image.startsWith('demo:'))el.style.setProperty('--promotion-image','url('+JSON.stringify(assetSrc(image))+')');else el.style.removeProperty('--promotion-image')}
 function updateCollectionView(){
  const catalogue=source(),colls=catalogue.collections.filter(c=>c.active&&collectionInShop(c,page)&&(c.id!=='other-printed-goods'||c.image||catalogue.products.some(p=>p.collectionId===c.id&&p.active)));
  if(selectedCollection&&!['all',PROMOTIONS].includes(selectedCollection)&&!colls.some(c=>c.id===selectedCollection)){selectedCollection='';selectedSubcategory='';}
@@ -3470,9 +3474,9 @@ function cartOrder(){
 }
 function renderCheckoutState(){
  const o=cartOrder();$('cartSummary').classList.toggle('hide',!o.hasItems);$('cartTotal').textContent=format(o.total);$('recipient').textContent='Your order will go to '+o.recipient+'.';$('messagePreview').textContent=o.message;
- const link=$('checkoutButton');link.setAttribute('aria-disabled',String(!o.ready));if(o.ready)link.href='https://wa.me/'+o.phone+'?text='+encodeURIComponent(o.message);else link.removeAttribute('href');
+ const link=$('checkoutButton');link.setAttribute('aria-disabled',String(!o.ready||!catalogueOnline));if(o.ready&&catalogueOnline)link.href='https://wa.me/'+o.phone+'?text='+encodeURIComponent(o.message);else link.removeAttribute('href');
  $('copyOrder').disabled=!o.ready;
- $('checkoutNote').textContent=!o.hasItems?'':!customValid(o.custom)?'Please select the custom product type and specify the item if Other is selected.':!delivery?'Choose a courier option to continue.':o.demo?'This is a sample or draft order. You can test the actual WhatsApp link; check the message before sending.':o.custom.active?'Custom design pricing will be confirmed separately.':'';
+ $('checkoutNote').textContent=!catalogueOnline?'The current catalogue is unavailable. Refresh to order.':!o.hasItems?'':!customValid(o.custom)?'Please select the custom product type and specify the item if Other is selected.':!delivery?'Choose a courier option to continue.':o.demo?'This is a sample or draft order. You can test the actual WhatsApp link; check the message before sending.':o.custom.active?'Custom design pricing will be confirmed separately.':'';
 }
 function renderCart(){
  const o=cartOrder();$('cartItems').innerHTML=o.hasItems?o.lines.map(({key,p,v,qty})=>'<div class="cart-item">'+photo(p,v)+'<div><strong>'+esc(p.name)+'</strong><div class="quiet">'+esc(p.department==='printing'?'Rose Printing':'Nail It')+(v?' · '+esc(p.variantLabel)+': '+esc(v.name):'')+'</div><div class="item-cost">'+format(cents(p,v))+' each</div><div class="stepper"><button data-qty="'+esc(key)+'" data-delta="-1" aria-label="Decrease quantity">−</button><span>'+qty+'</span><button data-qty="'+esc(key)+'" data-delta="1" aria-label="Increase quantity">+</button></div></div><div style="text-align:right"><strong>'+format(cents(p,v)*qty)+'</strong><button class="remove" data-remove="'+esc(key)+'">Remove</button></div></div>').join('')+(o.custom.active?'<div class="custom-request-line"><div><strong>Custom design request</strong><p>Rose Printing · price to be confirmed</p></div><button class="remove" data-remove-custom>Remove</button></div>':''):'<div class="empty"><h3>Your bag is empty</h3><p>Find your favourites in either shop.</p><button class="btn btn-main" data-close="cartDialog">Continue shopping</button></div>';
@@ -3486,7 +3490,7 @@ $('customDescription').oninput=e=>{currentCustom().description=e.target.value;sa
 
 $('bagButton').onclick=()=>{renderCart();openDialog('cartDialog')};
 document.querySelectorAll('input[name=delivery]').forEach(i=>i.addEventListener('change',()=>{delivery=i.value;renderCart()}));
-$('checkoutButton').onclick=e=>{const o=cartOrder();if(!o.ready){e.preventDefault();return}if(o.demo&&!confirm('This order includes sample products or comes from your private draft. Open the actual WhatsApp chat to test? You can review the message before sending.'))e.preventDefault()};
+$('checkoutButton').onclick=e=>{const o=cartOrder();if(!o.ready||!catalogueOnline){e.preventDefault();return}if(o.demo&&!confirm('This order includes sample products or comes from your private draft. Open the actual WhatsApp chat to test? You can review the message before sending.'))e.preventDefault()};
 $('copyOrder').onclick=async()=>{const o=cartOrder();if(!o.ready)return;try{await navigator.clipboard.writeText(o.message);toast('Order message copied')}catch{$('messagePreview').parentElement.open=true;const range=document.createRange();range.selectNodeContents($('messagePreview'));const s=getSelection();s.removeAllRanges();s.addRange(range);toast('Select and copy the order message')}};
 document.addEventListener('click',e=>{
  const d=e.target.closest('[data-detail]');if(d)openProduct(d.dataset.detail,d.dataset.preselect||'');
@@ -3825,7 +3829,20 @@ if(matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: n
  document.querySelectorAll('[data-tilt]').forEach(el=>{el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.setProperty('--rx',(-y*6).toFixed(2)+'deg');el.style.setProperty('--ry',(x*6).toFixed(2)+'deg')});el.addEventListener('pointerleave',()=>{el.style.setProperty('--rx','0deg');el.style.setProperty('--ry','0deg')})});
 }
 $('year').textContent=new Date().getFullYear();
-syncStaticLinks();syncPublicLocation();
+syncStaticLinks();
+async function loadPublicCatalogue(){
+ if(location.protocol!=='file:'){
+  try{
+   const response=await fetch(SITE_BASE+'/catalogue.json',{cache:'no-store'});
+   if(!response.ok)throw Error('Catalogue unavailable');
+   published=normalizeCatalog(await response.json());catalogueOnline=true;
+  }catch(e){
+   const notice=document.createElement('div');notice.className='wrap';notice.setAttribute('role','alert');notice.style.cssText='padding:14px;background:#fff3e8;border:1px solid #e9c9b2;margin:16px auto;border-radius:8px';notice.textContent='The live catalogue could not be loaded. Showing the bundled catalogue for browsing only. Please refresh before ordering.';document.querySelector('.site').prepend(notice);
+  }
+ }
+ syncPublicLocation();
+}
+loadPublicCatalogue();
 if(OWNER_LOCAL&&readStore(KEY.preview,null)!==false)restoreDraft().then(()=>{if(readStore(KEY.preview,null)===true||restoredDraftFound){preview=true;writeStore(KEY.preview,true);applyRoute(routeFromLocation());if(draftNotice){toast(draftNotice);draftNotice=''}}}).catch(()=>toast('Unable to restore draft. Open Manage catalogue to import your backup.'));
 </script>
 </body>
