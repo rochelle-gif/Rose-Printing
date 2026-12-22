@@ -1273,6 +1273,19 @@ body[data-page="printing"] .shop-hero-copy,body[data-page="nail-it"] .shop-hero-
 .nav-shell .nav-links .brand .nail-logo-nav{object-fit:contain;object-position:center;mix-blend-mode:multiply}
 #collectionLanding #promotionsCard{margin:17px 0 15px}
 </style>
+<style id="shop-view-update">
+/* Shop name at the top of each home page card */
+#homePage .portal{display:flex;flex-direction:column}
+#homePage .portal .portal-info{order:-1;flex:0 0 auto;margin:2px 12px -24px}
+/* Larger product window and photo */
+.detail-dialog{width:min(1240px,calc(100% - 26px));max-height:calc(100dvh - 20px)}
+.detail-dialog #detailPhoto>.photo{width:100%;max-width:max(440px,calc(100dvh - 215px));margin:0 auto}
+.detail-dialog .detail-description{font-size:17px;line-height:1.6;white-space:pre-line}
+.detail-dialog .tiny-tag{font-size:13px;padding:5px 10px}
+.detail-dialog .product-photo-thumb{width:86px;padding:5px}
+@media(min-width:721px){.detail-dialog .detail-layout{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:32px}.detail-dialog .detail-layout h3{font-size:40px}.detail-dialog .detail-price{font-size:28px}}
+@media(max-width:720px){#homePage .portal .portal-info{margin:2px 9px -19px}.detail-dialog{width:calc(100% - 12px)}.detail-dialog #detailPhoto>.photo{max-width:100%}.detail-dialog .detail-description{font-size:16px}}
+</style>
 </head>
 <body data-page="home">
 <div class="site">
@@ -3350,9 +3363,9 @@ function updateShop(){
  $('clearFilters').classList.toggle('hide',!themes.size&&!search&&!selectedAudience&&sorting==='default'&&(page==='printing'||department==='nails'));
  $('productGrid').innerHTML=items.length?items.map((p,i)=>{
   const vs=activeVariants(p),has=p.variants.length>0,label=p.variantLabel.toLowerCase();const badgeText=label==='colour'||label==='color'?vs.length+' '+(vs.length===1?'colour':'colours'):label==='size'?vs.length+' '+(vs.length===1?'size':'sizes'):vs.length+' '+(vs.length===1?'option':'options');const badge=has?'<span class="variant-badge">'+badgeText+'</span>':'';
-  const viewCount=1+Number(!!p.frontImage)+Number(!!p.backImage);const photoBadge=viewCount>1?'<span class="photo-view-count">'+viewCount+' views</span>':'';
+  
   const action=p.launchingSoon?'<span class="launch-status">'+LAUNCH_MESSAGE+'</span>':!canBuy(p)?'<button class="add" disabled>Choose options</button>':has?'<button class="add" data-detail="'+esc(p.id)+'">Choose options</button>':'<button class="add" data-add="'+esc(p.id)+'">+ Add to bag</button>';
-  return '<article class="product" id="product-'+esc(p.id)+'" style="animation-delay:'+Math.min(i,9)*40+'ms"><button class="product-image-btn" data-detail="'+esc(p.id)+'" aria-label="View '+esc(p.name)+'">'+photo(p)+(p.demo?'<span class="image-caption">Sample</span>':!p.image&&collectionFor(p)?.image?'<span class="image-caption">Illustration</span>':'')+badge+photoBadge+'</button><div class="product-content"><div class="dept">'+esc(subcategoryFor(p)?.name||collectionFor(p)?.name||DEPT[p.department])+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div><button class="product-name" data-detail="'+esc(p.id)+'">'+esc(p.name)+'</button>'+swatchMarkup(p)+'<div class="product-tags">'+p.categories.map(c=>'<span class="tiny-tag">'+esc(c)+'</span>').join('')+'</div><div class="product-bottom"><span class="price">'+priceLabel(p)+'</span>'+action+'</div></div></article>';
+  return '<article class="product" id="product-'+esc(p.id)+'" style="animation-delay:'+Math.min(i,9)*40+'ms"><button class="product-image-btn" data-detail="'+esc(p.id)+'" aria-label="View '+esc(p.name)+'">'+photo(p)+(p.demo?'<span class="image-caption">Sample</span>':!p.image&&collectionFor(p)?.image?'<span class="image-caption">Illustration</span>':'')+badge+'</button><div class="product-content"><div class="dept">'+esc(subcategoryFor(p)?.name||collectionFor(p)?.name||DEPT[p.department])+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div><button class="product-name" data-detail="'+esc(p.id)+'">'+esc(p.name)+'</button>'+swatchMarkup(p)+'<div class="product-tags">'+p.categories.map(c=>'<span class="tiny-tag">'+esc(c)+'</span>').join('')+'</div><div class="product-bottom"><span class="price">'+priceLabel(p)+'</span>'+action+'</div></div></article>';
  }).join(''):(selectedCollection===PROMOTIONS&&!relevant.length?'<div class="empty launch-empty"><h3>New promotions coming soon</h3><p>Check back for our next special offer.</p></div>':!relevant.length?'<div class="empty launch-empty"><h3>'+LAUNCH_MESSAGE+'</h3></div>':'<div class="empty"><h3>No products found</h3><p>Try another theme or search term.</p><button class="btn btn-outline" data-reset>Clear filters</button></div>');
  updateBagCount();
 }
@@ -3378,7 +3391,7 @@ function renderProductGallery(p,v=null){
  $('detailPhoto').innerHTML=active.markup;
  const thumbs=$('detailPhotoThumbs');
  thumbs.classList.toggle('hide',views.length<2);
- thumbs.innerHTML=views.length<2?'':views.map(view=>'<button type="button" class="product-photo-thumb" data-product-photo="'+view.key+'" aria-label="Show '+view.label.toLowerCase()+' photo" aria-pressed="'+(view.key===selectedPhotoView)+'">'+view.markup+'<span>'+view.label+'</span></button>').join('');
+ thumbs.innerHTML=views.length<2?'':views.map((view,i)=>'<button type="button" class="product-photo-thumb" data-product-photo="'+view.key+'" aria-label="Show photo '+(i+1)+'" aria-pressed="'+(view.key===selectedPhotoView)+'">'+view.markup+'</button>').join('');
 }
 function selectProductPhoto(key){
  const p=productById(selectedDetail);if(!p)return;
@@ -3466,11 +3479,11 @@ function addSelectedVariants(id,ids){
 }
 function cartOrder(){
  const lines=cartLines(),custom=currentCustom(),onlyNails=!custom.active&&lines.length>0&&lines.every(({p})=>p.department!=='printing'),recipient=onlyNails?'Rochelle':'Rose',phone=onlyNails?PHONE.rochelle:PHONE.rose,total=lines.reduce((sum,{p,v,qty})=>sum+cents(p,v)*qty,0);
- const list=lines.map(({p,v,qty})=>'• '+qty+' × '+p.name+(p.sku?' ('+p.sku+')':'')+(v?' ('+p.variantLabel+': '+v.name+')':'')+' — '+format(cents(p,v)*qty));
+ const list=lines.map(({p,v,qty})=>'• '+qty+' × '+p.name+(p.sku?' (SKU: '+p.sku+')':'')+(v?' ('+p.variantLabel+': '+v.name+')':'')+' — '+format(cents(p,v)*qty));
  if(custom.active){const item=custom.item==='__other__'?custom.other.trim():custom.item;list.push('• Custom design request: '+(item||'[choose product type]')+' — Price to be confirmed'+(custom.description.trim()?'\n  Design details: '+custom.description.trim():''))}
  const courier=delivery==='Locker'?'Locker delivery (R69–R119)':delivery==='Door delivery'?'Door delivery (R89–R186)':'[select courier option]';
  const hasItems=lines.length>0||custom.active,ref=stats.api&&hasItems&&statsAllowed()?orderRef():'';
- const message='Hello '+recipient+',\n\nI would like to order the following products please:\n\n'+list.join('\n')+'\n\nSub-Total: '+format(total)+(custom.active?' (excluding custom design quote)':'')+'\nCourier option: '+courier+(ref?'\nOrder ref: '+ref:'')+'\n\nThank you!';
+ const message='Hello '+recipient+',\n\nI would like to order the following products please:\n\n'+list.join('\n')+'\n\n*Sub-Total:* '+format(total)+(custom.active?' (excluding custom design quote)':'')+'\n\n*Courier Option:* '+courier+(ref?'\n\n*Order ref:* '+ref:'')+'\n\nThank you!';
  return {ref,lines,custom,recipient,phone,total,message,demo:preview||lines.some(({p})=>p.demo),hasItems:lines.length>0||custom.active,ready:(lines.length>0||custom.active)&&!!delivery&&customValid(custom)};
 }
 function renderCheckoutState(){
@@ -3832,6 +3845,8 @@ if(matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: n
 $('year').textContent=new Date().getFullYear();
 /* Shop statistics. Anonymous counts only: no names, numbers, cookies or visitor IDs are sent. */
 const ORDER_KEY='rose-order-ref-v1',STATS_URL=/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/;
+// Opening roseprinting.co.za/?mydevice once stops this browser from being counted.
+if(new URLSearchParams(location.search).has('mydevice')){writeStore('rose-no-track',true);setTimeout(()=>toast('This device is no longer counted in your dashboard.'),800)}
 const stats={api:'',queue:new Map(),seen:new Set()};
 function statsAllowed(){return location.protocol!=='file:'&&!navigator.webdriver&&readStore('rose-no-track',false)!==true}
 function track(p,kind,count=1){
