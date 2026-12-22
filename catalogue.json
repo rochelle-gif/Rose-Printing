@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f3ea7ff5-e80e-46d1-8d9f-107256d3e90f",
+  "revision": "release-eb87645e-4edf-4fb5-b447-3e0d778093ab",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -574,6 +574,33 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/e309281a745eafa525be426bb68bf9e98df06ee2.png",
       "frontImage": "catalogue-images/bd54e07642cf6f00d767a55f21f2c1ff9f4ff33f.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-2377f25e-a62c-4d22-b539-a3a0b50ec5ba",
+      "name": "Faith Lights the Way",
+      "sku": "101",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Florals",
+        "Gifts",
+        "Women",
+        "Girl",
+        "English"
+      ],
+      "description": "One Glass Can with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/0408c2a769844263518d907c43a804c0ed7b9041.png",
+      "frontImage": "catalogue-images/0ea62762316fa50445452b61c7c9ec47e9ce2679.png",
       "backImage": "",
       "active": true,
       "demo": false,
