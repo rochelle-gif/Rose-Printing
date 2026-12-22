@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b5fd9dfe-a71f-4230-a600-d49bd92a592b",
+  "revision": "release-c0b926f6-e176-43b3-8db1-1e632a718706",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -748,6 +748,29 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/d0878d82fd5c95fb36fc655dac60ddfe82ee98f5.png",
       "frontImage": "catalogue-images/5331f1d15e7e4b2b224c62453121ed2f21c6177a.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-fd55c5db-34b7-495c-a654-77323e97a79f",
+      "name": "Run Little Stranger",
+      "sku": "3",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/ec6c1683003a5ebb9829dded35fcce19fc944ef2.png",
+      "frontImage": "catalogue-images/113509c07f178fbbe21e6237a7a139fadcb1eeb8.png",
       "backImage": "",
       "active": true,
       "demo": false,
