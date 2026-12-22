@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-499bcf01-49dc-4038-a505-ee78a3d80e63",
+  "revision": "release-39ffa20f-b0b5-4218-b08e-1fe6135dcbba",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -650,6 +650,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/24c219aabaf0cc9c24996d9d11199d790e2d81e4.png",
       "frontImage": "catalogue-images/e27ac8b1db2f9d9e6e19de598c3459ee5901ff5c.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-4cfe8ed9-f098-4d5f-97a3-614d0960298c",
+      "name": "Kom Rus ñ Rukkie",
+      "sku": "26",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts",
+        "Women",
+        "Girl"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/2000f84ba79b2f3bb36603fc76901d1bc46aa549.png",
+      "frontImage": "catalogue-images/8c0a7c227567390a8fbb0c7494b8b4da53d9b9e5.png",
       "backImage": "",
       "active": true,
       "demo": false,
