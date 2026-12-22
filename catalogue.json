@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-83833093-f9da-48f4-91e7-0e10835c85d8",
+  "revision": "release-4e54fd6d-c1b8-493d-bfc7-0faed35d6b63",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -452,7 +452,7 @@
   ],
   "products": [
     {
-      "id": "p-16a1fbd6-1bc9-4d9b-b872-e69c6df07bdd",
+      "id": "p-1418833e-409e-4539-86fc-c09a70eef05c",
       "name": "Positive Reminders",
       "sku": "6",
       "price": 150,
@@ -467,9 +467,9 @@
         "Girl",
         "English"
       ],
-      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 16oz 470ml",
-      "image": "catalogue-images/7f72088df68c9c08b66e0b17016b1255ab80364a.png",
-      "frontImage": "catalogue-images/13d05b7d14c833abadc4d8533cd68018ba4f2a14.png",
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 200z 480ml",
+      "image": "catalogue-images/55cf943f16551f56e38264754542fa9df1024b2b.png",
+      "frontImage": "catalogue-images/7aedbc3be70d1165a475c40fdef6a1784bd421c0.png",
       "backImage": "",
       "active": true,
       "demo": false,
