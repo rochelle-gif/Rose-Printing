@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-016bf4fa-170a-4bc0-b32c-271c408751c2",
+  "revision": "release-cb856a7a-190c-4d46-9db9-ca65cca31319",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -475,6 +475,60 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-d2555b47-cefe-4c77-bb17-8a9c116a3c98",
+      "name": "Bookstore",
+      "sku": "",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts",
+        "Women",
+        "Girl",
+        "English"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/9c8d5eb0cc8e66517b7e1845c82975ad82772da1.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-28c5c92b-a138-4dcb-87df-25a8affe4ed5",
+          "name": "Bookstore Yellow & Blue",
+          "sku": "76",
+          "color": "#fee161",
+          "price": 150,
+          "image": "catalogue-images/280c8cb2198c24d93e85354663ed58773fe9cc4c.png",
+          "active": true
+        },
+        {
+          "id": "v-44202e34-500b-40ad-9ba1-695ebad232f5",
+          "name": "Bookstore Pink & Blue",
+          "sku": "79",
+          "color": "#f63c86",
+          "price": 150,
+          "image": "catalogue-images/3ce8b44e5d5e5f20a091584d36eb7aed852a5934.png",
+          "active": true
+        },
+        {
+          "id": "v-7b149435-1747-4d26-9ebc-8ee7fcae0537",
+          "name": "Bookstore Purple",
+          "sku": "81",
+          "color": "#8364a0",
+          "price": 150,
+          "image": "catalogue-images/de9fbd43ca799874018a2194333c3f216b71f7b2.png",
+          "active": true
+        }
+      ]
     }
   ],
   "siteContent": {
