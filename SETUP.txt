@@ -12,12 +12,12 @@ ONE-TIME WEBSITE UPDATE
 ONE-TIME GITHUB ACCESS TOKEN
 1. Sign in at https://github.com/settings/personal-access-tokens/new
 2. Create a fine-grained personal access token for your own account; give it a name such as Rose Printing Catalogue. Choose an expiration date suitable for your needs.
-3. Repository access: Only select repositories — select the repository hosting roseprinting.co.za (previously rochelle-gif/roseprinttest). Repository permissions: Contents — Read and write. Leave other permissions at their minimum defaults.
+3. Repository access: Only select repositories — select the repository hosting roseprinting.co.za (rochelle-gif/Rose-Printing). Repository permissions: Contents — Read and write. Leave other permissions at their minimum defaults.
 4. Generate the token and keep it private. Store it in your own password manager if you wish. Do not email it, send it in chat, place it in HTML, or commit it to GitHub.
-5. In the admin page, confirm the repository name and publishing branch (usually main), paste the token into the sign-in form, and connect. The token is used only for requests to GitHub's API and stays in the current page's memory. Re-enter it when you reload/sign in again. If it expires, create a new fine-grained token and revoke the old one.
+5. In the admin page, paste the token and choose a passcode for this device, then connect. From then on you sign in on that device with only the passcode. The token is stored encrypted in that browser only; leave the passcode empty on a shared computer and nothing is stored. Each new phone or computer needs the token once. If the token expires, create a new one and use Reset this device on the sign-in screen.
 
 EVERYDAY PRODUCT MANAGEMENT
-- Open /admin.html and connect using your token.
+- Open /admin and sign in with your passcode.
 - Add or edit products, photos, variations, categories, filter options, promotions and FAQ/About content.
 - Save to your private draft; preview if desired. Click Publish changes when ready.
 - A single GitHub commit updates catalogue.json and any newly uploaded photos in catalogue-images/. It does not change either HTML file or the domain/routing files.

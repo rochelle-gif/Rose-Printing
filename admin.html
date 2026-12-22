@@ -1448,11 +1448,16 @@ body.admin-console.admin-preview #githubPanel{display:none}
 <div class="dialog-head"><h2 id="ownerLoginHeading">Owner login</h2><button class="close" data-close="ownerLoginDialog" aria-label="Close login">×</button></div>
 <div class="dialog-body"><form id="ownerLoginForm" class="admin-form">
 <p id="ownerLoginIntro" class="quiet"></p>
-<div class="admin-field"><label for="githubRepository">GitHub repository</label><input id="githubRepository" required value="rochelle-gif/roseprinttest" autocomplete="off" placeholder="owner/repository"></div>
-<div class="admin-field"><label for="githubBranch">Publishing branch</label><input id="githubBranch" required value="main" autocomplete="off"></div>
-<div class="admin-field"><label for="ownerPassword">GitHub access token</label><input id="ownerPassword" type="password" required minlength="20" autocomplete="current-password" spellcheck="false" placeholder="github_pat_…"></div>
+<div class="admin-field hide" id="unlockField"><label for="unlockPasscode">Passcode</label><input id="unlockPasscode" type="password" maxlength="128" autocomplete="current-password"></div>
+<div id="connectFields" class="admin-form">
+<div class="admin-field"><label for="ownerPassword">GitHub access token</label><input id="ownerPassword" type="password" required minlength="20" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></div>
+<div class="admin-field"><label for="newPasscode">Choose a passcode for this device (optional)</label><input id="newPasscode" type="password" minlength="8" maxlength="128" autocomplete="new-password" placeholder="At least 8 characters"><small class="quiet">Next time you sign in here with only this passcode. Leave it empty on a shared computer.</small></div>
+<details><summary class="quiet">Website repository settings</summary><div class="admin-field"><label for="githubRepository">GitHub repository</label><input id="githubRepository" required value="rochelle-gif/Rose-Printing" autocomplete="off" placeholder="owner/repository"></div>
+<div class="admin-field"><label for="githubBranch">Publishing branch</label><input id="githubBranch" required value="main" autocomplete="off"></div></details>
+</div>
 <p id="ownerLoginError" class="form-error" role="alert"></p><button type="submit" class="btn btn-main full" id="ownerLoginSubmit">Connect to GitHub</button>
-<p class="quiet">Your fine-grained token must have Contents: Read and write access to this repository. It stays in the current tab's memory and is never saved in the website. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Create a token on GitHub</a>.</p>
+<p class="quiet" id="connectHelp">The token needs Contents: Read and write access to the Rose-Printing repository. With a passcode it is stored encrypted in this browser only; without one it is not stored. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Create a token on GitHub</a>.</p>
+<button type="button" class="text-btn hide" id="forgetDevice">Forgot passcode or new token? Reset this device</button>
 </form></div></dialog>
 <dialog id="adminDialog" class="admin" aria-labelledby="adminHeading">
   <div class="dialog-head"><div><h2 id="adminHeading">Catalogue manager</h2><p class="quiet">Manage both shops in one place. Publish changes straight to GitHub.</p></div><div class="owner-admin-actions"><button class="btn btn-main btn-small" id="publishTop">Publish changes</button><button class="close" data-close="adminDialog" aria-label="Close catalogue manager">×</button></div></div>
@@ -3201,7 +3206,7 @@ function routeHref(route){
  const [base,...parts]=route.split('/');
  return SITE_BASE+'/'+[PUBLIC_ROUTES[base],...parts].filter(Boolean).map(encodeURIComponent).join('/');
 }
-function assetSrc(v){if(!v||v.startsWith('data:')||v.startsWith('demo:')||/^https:\/\//i.test(v)||location.protocol==='file:')return v;return SITE_BASE+'/'+v.replace(/^\.\//,'').split('/').map(encodeURIComponent).join('/')}
+function assetSrc(v){if(localPhotos.has(v))return localPhotos.get(v);if(!v||v.startsWith('data:')||v.startsWith('demo:')||/^https:\/\//i.test(v)||location.protocol==='file:')return v;return SITE_BASE+'/'+v.replace(/^\.\//,'').split('/').map(encodeURIComponent).join('/')}
 function routeFromPath(path){
  if(SITE_BASE&&path!==SITE_BASE&&!path.startsWith(SITE_BASE+'/'))return null;
  return parseRoute(path.slice(SITE_BASE.length));
@@ -3543,28 +3548,60 @@ function persistDraft(){
 function status(message,error=false){const el=$('adminStatus');el.textContent=message;el.classList.toggle('hide',!message);el.classList.toggle('error',error);if(error)el.scrollIntoView?.({block:'nearest'})}
 async function draftSaved(message){if(preview)refreshCurrentView();status(message+' Saving draft…');const ok=await persistDraft();status(message+(ok?' Draft saved on this device. Click Publish changes when ready.':' Storage unavailable or full. Publish or download a backup before closing.'),!ok);return ok}
 let ownerUnlocked=false,pendingOwnerAction=null;
+const DEVICE_KEY='rose-admin-device-v1';
+const toB64=bytes=>btoa(String.fromCharCode(...new Uint8Array(bytes))),fromB64=text=>Uint8Array.from(atob(text),c=>c.charCodeAt(0));
+async function deviceKey(passcode,salt){
+ const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(passcode),'PBKDF2',false,['deriveKey']);
+ return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+}
+async function lockToken(token,passcode){
+ const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+ const data=await crypto.subtle.encrypt({name:'AES-GCM',iv},await deviceKey(passcode,salt),new TextEncoder().encode(token));
+ return writeStore(DEVICE_KEY,{salt:toB64(salt),iv:toB64(iv),data:toB64(data)});
+}
+async function unlockToken(saved,passcode){
+ try{return new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:fromB64(saved.iv)},await deviceKey(passcode,fromB64(saved.salt)),fromB64(saved.data)))}
+ catch{throw Error('That passcode is not correct.')}
+}
+function showLogin(){
+ const saved=!!readStore(DEVICE_KEY,null),settings=readStore('rose-github-settings',GH_DEFAULT);
+ $('githubRepository').value=settings.repo||GH_DEFAULT.repo;$('githubBranch').value=settings.branch||GH_DEFAULT.branch;
+ $('ownerLoginHeading').textContent=saved?'Sign in':'Connect to your catalogue';
+ $('ownerLoginIntro').textContent=saved?'Enter your passcode to manage your shops.':'Connect this device once with your GitHub publishing token.';
+ $('unlockField').classList.toggle('hide',!saved);$('unlockPasscode').required=saved;
+ $('connectFields').classList.toggle('hide',saved);$('connectHelp').classList.toggle('hide',saved);
+ // A hidden required field would block the form, so switch the unused group off.
+ for(const el of $('connectFields').querySelectorAll('input'))el.disabled=saved;
+ $('forgetDevice').classList.toggle('hide',!saved);
+ $('ownerLoginSubmit').textContent=saved?'Sign in':'Connect to GitHub';
+ $('ownerPassword').value='';$('newPasscode').value='';$('unlockPasscode').value='';$('ownerLoginError').textContent='';
+}
+$('forgetDevice').onclick=()=>{if(!confirm('Reset sign-in on this device? You will need your GitHub token to connect again. Your drafts are kept.'))return;removeStore(DEVICE_KEY);showLogin()};
 function requireOwner(action){
  if(!OWNER_LOCAL)return false;
  if(ownerUnlocked&&ghSession)return true;
- pendingOwnerAction=action;
- const settings=readStore('rose-github-settings',GH_DEFAULT);
- $('githubRepository').value=settings.repo||GH_DEFAULT.repo;$('githubBranch').value=settings.branch||GH_DEFAULT.branch;
- $('ownerLoginHeading').textContent='Connect to your catalogue';
- $('ownerLoginIntro').textContent='Sign in with your GitHub publishing token. Only authorised repository owners can publish changes.';
- $('ownerPassword').value='';$('ownerLoginError').textContent='';
- openDialog('ownerLoginDialog');return false;
+ pendingOwnerAction=action;showLogin();openDialog('ownerLoginDialog');return false;
+}
+function loginError(err){
+ if(err.status===404)return 'Could not open '+$('githubRepository').value.trim()+'. Check the name under Website repository settings, and that your token was given access to that repository.';
+ if(err.status===401)return 'GitHub did not accept this token. It may have expired or been deleted. Create a new one and connect again.';
+ if(err.status===403)return 'GitHub refused this request. Check that the token has Contents: Read and write. ('+err.message+')';
+ return err.message;
 }
 $('ownerLoginForm').onsubmit=async e=>{
  e.preventDefault();if(!OWNER_LOCAL)return;
- const submit=$('ownerLoginSubmit'),token=$('ownerPassword').value.trim();
+ const submit=$('ownerLoginSubmit'),saved=readStore(DEVICE_KEY,null),passcode=$('newPasscode').value;
  try{
-  submit.disabled=true;$('ownerLoginError').textContent='Connecting to GitHub…';
+  submit.disabled=true;$('ownerLoginError').textContent='Connecting…';
+  const token=saved?await unlockToken(saved,$('unlockPasscode').value):$('ownerPassword').value.trim();
   await ghSignIn($('githubRepository').value.trim(),$('githubBranch').value.trim(),token);
-  $('ownerPassword').value='';ownerUnlocked=true;draft=null;restorePromise=null;preview=false;
+  let remembered=true;if(!saved&&passcode){try{remembered=await lockToken(token,passcode)}catch{remembered=false}}
+  $('ownerPassword').value='';$('newPasscode').value='';$('unlockPasscode').value='';ownerUnlocked=true;draft=null;restorePromise=null;preview=false;
   closeDialog('ownerLoginDialog');$('githubProgress').textContent='Connected to '+ghSession.repo+' · '+ghSession.branch;
+  if(!remembered)toast('Connected, but this browser could not remember your passcode.');
   $('githubLogout').hidden=false;const action=pendingOwnerAction;pendingOwnerAction=null;
   if(action)await action();
- }catch(err){$('ownerLoginError').textContent=err.message+' Check the selected repository, branch and token permissions.'}
+ }catch(err){$('ownerLoginError').textContent=loginError(err)}
  finally{submit.disabled=false}
 };
 async function adminOpen(){
@@ -3689,7 +3726,8 @@ function previewSavedProduct(p){
  startDraftPreview(route,p.id);return true;
 }
 // GitHub is the only publishing backend. Credentials exist only in this page's memory.
-const GH_DEFAULT={repo:'rochelle-gif/roseprinttest',branch:'main'};
+const GH_DEFAULT={repo:'rochelle-gif/Rose-Printing',branch:'main'};
+const localPhotos=new Map(); // photos just published, shown from memory until the live site has them
 let ghSession=null,ghBusy=false,ghCatalogueSha='';
 class GithubError extends Error{constructor(message,status){super(message);this.status=status}}
 const ghRepoPath=()=>'/repos/'+ghSession.repo.split('/').map(encodeURIComponent).join('/');
@@ -3747,6 +3785,7 @@ async function ghPrepareImages(c,tree,publishedStatus){
   if(!/^[a-f0-9]{40,64}$/.test(blob.sha))throw Error('Invalid photo upload response.');
   const path='catalogue-images/'+blob.sha+'.'+item.ext;
   tree.push({path,mode:'100644',type:'blob',sha:blob.sha});
+  localPhotos.set(path,'data:image/'+(item.ext==='jpg'?'jpeg':item.ext)+';base64,'+item.base64);
   for(const [obj,k] of item.fields)obj[k]=path;
  }
 }
@@ -3791,6 +3830,16 @@ function githubLogout(){
  closeDialog('productEditor');closeDialog('taxonomyDialog');closeDialog('adminDialog');
  $('githubProgress').textContent='Signed out.';applyRoute('home');adminOpen();
 }
+let liveWatch=0;
+async function watchLive(revision){
+ const run=++liveWatch,until=Date.now()+600000;
+ while(run===liveWatch&&Date.now()<until){
+  await new Promise(r=>setTimeout(r,5000));if(run!==liveWatch||!ghSession)return;
+  try{const r=await fetch(SITE_BASE+'/catalogue.json?t='+Date.now(),{cache:'no-store'});
+   if(r.ok&&(await r.json()).revision===revision){if(run!==liveWatch)return;ghProgress('Your changes are live on the website.');toast('Your changes are live!');return}}catch{}
+ }
+ if(run===liveWatch&&ghSession)ghProgress('Published to GitHub, but the website has not updated yet. Refresh it in a few minutes. If it still shows old products, check the Actions tab on GitHub.');
+}
 async function exportWebsite(){
  if(!OWNER_LOCAL||!ownerUnlocked||!draft||ghBusy)return;
  if(draft.products.some(p=>p.active&&p.demo)&&!confirm('Your draft contains sample products. Publish them as well?'))return;
@@ -3805,8 +3854,8 @@ async function exportWebsite(){
   preview=false;writeStore(KEY.preview,false);await persistDraft();
   applyRoute(routeFromLocation());
   renderAdmin('publish');
-  ghProgress('Published to GitHub successfully! The live site will update after deployment. No HTML upload needed.');
-  toast('Catalogue published to GitHub.');
+  ghProgress('Published. Waiting for the live website to update, usually a minute or two…');
+  watchLive(snapshot.revision);
  }catch(err){ghProgress('Publishing did not complete: '+err.message+' Your draft has not been discarded.',true)}
  finally{ghSetBusy(false)}
 }
