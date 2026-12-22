@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-39ffa20f-b0b5-4218-b08e-1fe6135dcbba",
+  "revision": "release-1ec05a7a-a375-4b00-bcac-90e95aa85a8b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -676,6 +676,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/2000f84ba79b2f3bb36603fc76901d1bc46aa549.png",
       "frontImage": "catalogue-images/8c0a7c227567390a8fbb0c7494b8b4da53d9b9e5.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-406d4e98-be2b-434c-a81a-8e660018ab39",
+      "name": "Na Die Reën Kom Seën",
+      "sku": "27",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts",
+        "Women",
+        "Girl"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/3952f0d302b19e0616ebab8772959a89493b7052.png",
+      "frontImage": "catalogue-images/ea17ad727674884ab786a58376d1a5d8d551e0e3.png",
       "backImage": "",
       "active": true,
       "demo": false,
