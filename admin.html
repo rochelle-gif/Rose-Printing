@@ -1305,7 +1305,7 @@ body.admin-console.admin-preview #githubPanel{display:none}
 @media(max-width:700px){.dash-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.dash-tile{padding:11px}.dash-tile strong{font-size:20px}.dash-order{grid-template-columns:minmax(0,1fr) 125px}.dash-order>div{grid-column:1/-1}}
 /* Shop name at the top of each home page card */
 #homePage .portal{display:flex;flex-direction:column}
-#homePage .portal .portal-info{order:-1;flex:0 0 auto;margin:2px 12px -24px}
+#homePage .portal .portal-info{order:-1;flex:0 0 auto;margin:0 0 10px;box-shadow:none;border:0}
 /* Larger product window and photo */
 .detail-dialog{width:min(1240px,calc(100% - 26px));max-height:calc(100dvh - 20px)}
 .detail-dialog #detailPhoto>.photo{width:100%;max-width:max(440px,calc(100dvh - 215px));margin:0 auto}
@@ -1313,7 +1313,7 @@ body.admin-console.admin-preview #githubPanel{display:none}
 .detail-dialog .tiny-tag{font-size:13px;padding:5px 10px}
 .detail-dialog .product-photo-thumb{width:86px;padding:5px}
 @media(min-width:721px){.detail-dialog .detail-layout{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:32px}.detail-dialog .detail-layout h3{font-size:40px}.detail-dialog .detail-price{font-size:28px}}
-@media(max-width:720px){#homePage .portal .portal-info{margin:2px 9px -19px}.detail-dialog{width:calc(100% - 12px)}.detail-dialog #detailPhoto>.photo{max-width:100%}.detail-dialog .detail-description{font-size:16px}}
+@media(max-width:720px){#homePage .portal .portal-info{margin:0 0 8px}.detail-dialog{width:calc(100% - 12px)}.detail-dialog #detailPhoto>.photo{max-width:100%}.detail-dialog .detail-description{font-size:16px}}
 </style></head>
 <body data-page="home" class="admin-console">
 <section class="owner-console" id="githubPanel"><div class="owner-card"><div class="owner-kicker">Rose Printing × Nail It</div><h1>Catalogue manager</h1><p>Manage your two shops, preview your products and publish directly to your live website.</p><div class="owner-buttons"><button class="btn btn-main" id="consoleManage">Manage catalogue</button><a href="./" class="btn btn-outline" target="_blank" rel="noopener">Open live website</a><button class="btn btn-outline" id="githubLogout" hidden>Sign out</button></div><p id="githubProgress" role="status" aria-live="polite">Connect to GitHub to start.</p></div></section><div class="site">
