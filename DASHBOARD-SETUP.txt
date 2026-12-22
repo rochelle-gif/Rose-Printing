@@ -1,0 +1,32 @@
+ROSE PRINTING x NAIL IT - DASHBOARD SETUP (once, about 10 minutes)
+
+A. UPLOAD THE WEBSITE FILES
+1. In the Rose-Printing repository on GitHub: Add file > Upload files.
+2. Upload index.html and admin.html to the main list of files, then Commit changes.
+   Do not upload Code.gs or this file.
+
+B. MAKE THE GOOGLE SHEET
+1. Open sheets.new and name the Sheet "Rose Printing stats". Use a new, separate Sheet.
+2. Choose Extensions > Apps Script.
+3. Delete what is there and paste in everything from Code.gs.
+4. Near the top, change CHANGE-ME to your own dashboard code of at least 8 characters.
+   Keep the quote marks. Do not reuse a password. Click Save.
+5. Next to Run, choose "setup" and click Run. Allow access when Google asks.
+   Google may say the app is not verified, because it is your own script:
+   choose Advanced > Go to (project name) > Allow.
+6. Choose Deploy > New deployment > gear icon > Web app.
+   Execute as: Me.   Who has access: Anyone.   Click Deploy.
+7. Copy the Web app URL. It ends in /exec.
+
+C. CONNECT IT
+1. Open roseprinting.co.za/admin, sign in and open the Dashboard tab.
+2. Paste the Web app URL and your dashboard code, then Connect dashboard.
+3. Wait a few minutes, then open the shop and look at a product.
+   Switch away from the shop tab, then press Refresh in the Dashboard.
+
+GOOD TO KNOW
+- Counting starts when you connect. Earlier visits cannot be recovered.
+- Another device needs the dashboard code once.
+- Keep the Google Sheet private. Do not rename its tabs or move its columns.
+- If you change the script or code later: Deploy > Manage deployments > pencil >
+  Version: New version > Deploy. The address stays the same.

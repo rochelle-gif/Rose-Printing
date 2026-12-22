@@ -1287,6 +1287,22 @@ body.admin-console.admin-preview #githubPanel{display:none}
 #adminDialog .dialog-head{gap:12px}
 #adminDialog.github-busy .admin-tabs,#adminDialog.github-busy #adminContent{pointer-events:none;opacity:.65}
 @media(max-width:600px){#adminDialog .dialog-head{flex-wrap:wrap}.owner-buttons>.btn{width:100%}}
+.dash-filters{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}.dash-filters label{display:grid;gap:4px;font-size:12px;font-weight:600;color:var(--muted)}.dash-filters .select{max-width:none;font-size:14px}
+.dash-loading{opacity:.5}#dashBody{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-bottom:14px}
+.dash-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.dash-tile,.dash-card{background:#fffdfb;border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.dash-tile{display:grid;gap:2px}.dash-tile span{font-size:13px;font-weight:600}.dash-tile strong{font-size:25px;line-height:1.2;overflow-wrap:anywhere}.dash-tile small{font-size:12px;color:var(--muted)}
+.dash-card-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.dash-card h4{margin:0;font-size:16px}
+.dash-switch{display:flex;flex-wrap:wrap;gap:6px}.dash-switch .chip[aria-pressed=true]{background:#a53660;border-color:#a53660;color:#fff}
+.dash-plot{position:relative;padding-top:20px}.dash-max{position:absolute;top:0;left:0;font-size:12px;color:var(--muted)}
+.dash-bars{display:flex;height:170px;border-top:1px solid #eee4de;border-bottom:1px solid #b9aaa3}
+.dash-bar{flex:1 1 0;min-width:0;display:flex;align-items:flex-end;justify-content:center;padding:0 1px;position:relative;outline:none}.dash-bar i{display:block;width:100%;max-width:34px;background:#a53660;border-radius:4px 4px 0 0}
+.dash-bar:hover,.dash-bar:focus{background:#f6ebee}.dash-tip{display:none;position:absolute;bottom:calc(100% - 46px);left:50%;transform:translateX(-50%);background:#302b2c;color:#fff;border-radius:4px;padding:5px 9px;font-size:12px;white-space:nowrap;z-index:3;pointer-events:none}.dash-tip b{display:block}
+.dash-bar:hover .dash-tip,.dash-bar:focus .dash-tip{display:block}.dash-bar:nth-child(-n+3) .dash-tip{left:0;transform:none}.dash-bar:nth-last-child(-n+3) .dash-tip{left:auto;right:0;transform:none}
+.dash-axis{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:5px}
+.dash-scroll{overflow-x:auto}.dash-table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}.dash-table th,.dash-table td{padding:9px 8px;text-align:right;border-bottom:1px solid #eee4de;white-space:nowrap}.dash-table th:first-child{text-align:left;white-space:normal;min-width:150px}.dash-table thead th{vertical-align:bottom;white-space:normal}.dash-table thead button{border:0;background:none;padding:0;font:inherit;font-size:12px;font-weight:600;color:var(--muted);cursor:pointer;text-align:inherit}.dash-table thead [aria-sort] button{color:var(--ink)}.dash-table small{display:block;font-weight:400;color:var(--muted)}
+.dash-order{display:grid;grid-template-columns:minmax(0,1fr) auto 135px;gap:12px;align-items:center;padding:12px 0;border-top:1px solid #eee4de;font-size:14px}.dash-order .select{min-width:0;max-width:none;width:100%;font-size:13px}.dash-quote{display:flex;align-items:center;gap:8px;font-size:12px;margin-top:6px}.dash-quote .select{width:150px;padding:6px 8px;min-height:0}.dash-sum{white-space:nowrap}
+@media(max-width:700px){.dash-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.dash-tile{padding:11px}.dash-tile strong{font-size:20px}.dash-order{grid-template-columns:minmax(0,1fr) 125px}.dash-order>div{grid-column:1/-1}}
 </style></head>
 <body data-page="home" class="admin-console">
 <section class="owner-console" id="githubPanel"><div class="owner-card"><div class="owner-kicker">Rose Printing × Nail It</div><h1>Catalogue manager</h1><p>Manage your two shops, preview your products and publish directly to your live website.</p><div class="owner-buttons"><button class="btn btn-main" id="consoleManage">Manage catalogue</button><a href="./" class="btn btn-outline" target="_blank" rel="noopener">Open live website</a><button class="btn btn-outline" id="githubLogout" hidden>Sign out</button></div><p id="githubProgress" role="status" aria-live="polite">Connect to GitHub to start.</p></div></section><div class="site">
@@ -1461,7 +1477,7 @@ body.admin-console.admin-preview #githubPanel{display:none}
 </form></div></dialog>
 <dialog id="adminDialog" class="admin" aria-labelledby="adminHeading">
   <div class="dialog-head"><div><h2 id="adminHeading">Catalogue manager</h2><p class="quiet">Manage both shops in one place. Publish changes straight to GitHub.</p></div><div class="owner-admin-actions"><button class="btn btn-main btn-small" id="publishTop">Publish changes</button><button class="close" data-close="adminDialog" aria-label="Close catalogue manager">×</button></div></div>
-  <div class="admin-tabs"><button class="chip" data-admin-tab="products" aria-pressed="true">Products</button><button class="chip" data-admin-tab="collections" aria-pressed="false">Categories / subcategories</button><button class="chip" data-admin-tab="categories" aria-pressed="false">Filter options</button><button class="chip" data-admin-tab="promotions" aria-pressed="false">Promotions</button><button class="chip" data-admin-tab="pages" aria-pressed="false">Website pages</button><button class="chip" data-admin-tab="publish" aria-pressed="false">Preview &amp; publish</button></div>
+  <div class="admin-tabs"><button class="chip" data-admin-tab="dashboard" aria-pressed="false">Dashboard</button><button class="chip" data-admin-tab="products" aria-pressed="true">Products</button><button class="chip" data-admin-tab="collections" aria-pressed="false">Categories / subcategories</button><button class="chip" data-admin-tab="categories" aria-pressed="false">Filter options</button><button class="chip" data-admin-tab="promotions" aria-pressed="false">Promotions</button><button class="chip" data-admin-tab="pages" aria-pressed="false">Website pages</button><button class="chip" data-admin-tab="publish" aria-pressed="false">Preview &amp; publish</button></div>
   <div class="dialog-body"><div id="adminStatus" class="status hide" role="status"></div><div id="adminContent" class="admin-panel"></div></div>
 </dialog>
 
@@ -3696,6 +3712,7 @@ function renderAdmin(tab=adminTab){
   $('addCategoryForm').onsubmit=e=>{e.preventDefault();const name=$('newCategory').value.trim();if(!name||draft.categories.some(c=>c.toLowerCase()===name.toLowerCase())){status('Choose a unique category name.',true);return}draft.categories.push(name);renderAdmin('categories');draftSaved('Filter option added.')};
  }else if(tab==='promotions'){renderPromotionAdmin();
  }else if(tab==='pages'){renderPagesAdmin();
+ }else if(tab==='dashboard'){renderDashboard();
  }else{
   area.innerHTML='<h3 class="admin-title">Preview & publish</h3><div class="admin-box"><h3>Preview your private draft</h3><p>Preview either shop with the draft products and variants, or preview the updated website pages. Preview orders can open WhatsApp after confirmation, and your real shopping bag stays separate.</p><div class="admin-actions"><button class="btn btn-outline" id="previewPrint">Preview Rose Printing</button><button class="btn btn-outline" id="previewNail">Preview Nail It</button><button class="btn btn-outline" id="previewAbout">Preview About Us</button><button class="btn btn-outline" id="previewFaqs">Preview FAQs</button></div></div><div class="admin-box"><h3>Publish the live catalogue</h3><p>Publish your saved products, images, categories and website content directly to GitHub. The storefront updates after GitHub has deployed the catalogue. No HTML downloads or uploads are required.</p><button class="btn btn-main" id="exportWebsite">Publish changes</button><p>Remove sample products before launch. Publishing never changes your HTML, domain settings or routing files.</p></div><div class="admin-box"><h3>Backup and restore</h3><p>Import a previous downloaded HTML or catalogue JSON to restore your products. This changes only your draft.</p><div class="admin-actions"><button class="btn btn-outline btn-small" id="exportBackup">Download catalogue backup</button><button class="btn btn-outline btn-small" id="importButton">Import HTML / JSON</button><input id="importFile" type="file" class="hide" accept=".html,.htm,.json,application/json,text/html"><button class="btn btn-danger btn-small" id="discardDraft">Reset draft</button></div></div><p class="admin-tip">Your GitHub token controls publishing access. A draft is private to this browser until you publish. Sign out when finished; tokens are never stored in the catalogue.</p>';
   const showPreview=route=>{startDraftPreview(route);toast('Private draft preview is on')};
@@ -3826,10 +3843,118 @@ function ghSetBusy(on){
 function githubLogout(){
  if(ghBusy)return;
  if(!confirm('Sign out? Saved private drafts stay in this browser.'))return;
- ghSession=null;ownerUnlocked=false;$('githubLogout').hidden=true;draft=null;restorePromise=null;preview=false;
+ ghSession=null;ownerUnlocked=false;dash.api=null;dash.data=null;$('githubLogout').hidden=true;draft=null;restorePromise=null;preview=false;
  closeDialog('productEditor');closeDialog('taxonomyDialog');closeDialog('adminDialog');
  $('githubProgress').textContent='Signed out.';applyRoute('home');adminOpen();
 }
+/* Dashboard: reads the statistics Google Sheet. The code is remembered on this device, like the floorplans. */
+const DASH_CODE='rose-dash-code',DASH_URL=/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/;
+const dash={api:null,code:readStore(DASH_CODE,''),range:'30',from:'',to:'',shop:'all',metric:'v',sort:'potential',data:null,run:0};
+const dayText=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const rand=n=>'R '+n.toLocaleString('en-ZA',{minimumFractionDigits:2,maximumFractionDigits:2}).replace(/,(\d\d)$/,'.$1');
+function dashDates(){
+ const now=new Date(),ago=n=>dayText(new Date(now.getFullYear(),now.getMonth(),now.getDate()-n)),r=dash.range;
+ if(r==='custom')return [dash.from,dash.to];if(r==='all')return ['',''];if(r==='0')return [ago(0),ago(0)];if(r==='yesterday')return [ago(1),ago(1)];
+ if(r==='month')return [dayText(new Date(now.getFullYear(),now.getMonth(),1)),ago(0)];
+ if(r==='last')return [dayText(new Date(now.getFullYear(),now.getMonth()-1,1)),dayText(new Date(now.getFullYear(),now.getMonth(),0))];
+ return [ago(Number(r)-1),ago(0)];
+}
+async function dashCall(body,api=dash.api,code=dash.code){
+ let data;try{const r=await fetch(api,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({...body,code}),referrerPolicy:'no-referrer'});data=await r.json()}
+ catch{throw Error('Could not reach the Google Sheet. Check the web app address, and that it is deployed with access for Anyone.')}
+ if(data.error)throw Error({wrong_code:'That dashboard code is not correct.',setup_code:'Set your own DASHBOARD_CODE of at least 8 characters in the Google script, then deploy a new version.',not_found:'That order is no longer in the Sheet.'}[data.error]||'The Google Sheet reported: '+data.error);
+ return data;
+}
+async function dashReadApi(){
+ try{const f=await ghRequest('/contents/tracking.json?ref='+encodeURIComponent(ghSession.branch));const c=JSON.parse(atob(f.content.replace(/\s/g,'')));return DASH_URL.test(c.api)?c.api:''}
+ catch(e){if(e.status===404)return '';throw e}
+}
+async function dashSaveApi(api){
+ const head=(await ghRef()).object.sha,commit=await ghRequest('/git/commits/'+encodeURIComponent(head));
+ const blob=await ghRequest('/git/blobs','POST',{encoding:'utf-8',content:JSON.stringify({api},null,2)+'\n'});
+ const tree=await ghRequest('/git/trees','POST',{base_tree:commit.tree.sha,tree:[{path:'tracking.json',mode:'100644',type:'blob',sha:blob.sha}]});
+ const next=await ghRequest('/git/commits','POST',{message:'Connect shop statistics',tree:tree.sha,parents:[head]});
+ await ghRequest('/git/refs/heads/'+ghBranchPath(),'PATCH',{sha:next.sha,force:false});
+}
+async function renderDashboard(){
+ const area=$('adminContent');area.innerHTML='<p class="quiet">Loading your dashboard…</p>';
+ try{if(dash.api===null)dash.api=await dashReadApi()}catch(e){if(adminTab==='dashboard')status('Could not check the dashboard connection: '+e.message,true);return}
+ if(adminTab!=='dashboard')return;
+ if(!dash.api||!dash.code)return dashConnect();
+ const opt=(list,v)=>list.map(([k,t])=>'<option value="'+k+'"'+(k===v?' selected':'')+'>'+t+'</option>').join('');
+ area.innerHTML='<div class="admin-actions"><h3 class="admin-title">Dashboard</h3><span class="spacer"></span><button class="btn btn-outline btn-small" id="dashRefresh">Refresh</button></div><div class="dash-filters"><label>Dates<select id="dashRange" class="select">'+opt([['0','Today'],['yesterday','Yesterday'],['7','Last 7 days'],['30','Last 30 days'],['month','This month'],['last','Last month'],['all','All time'],['custom','Choose dates']],dash.range)+'</select></label><label class="dash-custom">From<input type="date" id="dashFrom" class="select"></label><label class="dash-custom">To<input type="date" id="dashTo" class="select"></label><label>Shop<select id="dashShop" class="select">'+opt([['all','Both shops'],['printing','Rose Printing'],['nail-it','Nail It']],dash.shop)+'</select></label></div><div id="dashBody"></div><div class="admin-box"><label class="check-label"><input type="checkbox" id="dashSkip"> Don’t count my own visits and orders from this browser</label><div class="admin-actions"><button class="text-btn" id="dashReset">Change dashboard code or Google Sheet</button></div></div>';
+ const dates=()=>{const custom=dash.range==='custom';area.querySelectorAll('.dash-custom').forEach(x=>x.classList.toggle('hide',!custom));$('dashFrom').value=dash.from;$('dashTo').value=dash.to};
+ $('dashRange').onchange=e=>{if(e.target.value==='custom'){const [a,b]=dashDates();dash.from=a||dayText(new Date());dash.to=b||dayText(new Date())}dash.range=e.target.value;dates();dashLoad()};
+ for(const [el,k] of [['dashFrom','from'],['dashTo','to']])$(el).onchange=e=>{if(!e.target.value)return;dash[k]=e.target.value;if(dash.from>dash.to)dash[k==='from'?'to':'from']=dash[k];dates();dashLoad()};
+ $('dashShop').onchange=e=>{dash.shop=e.target.value;dashPaint()};
+ $('dashRefresh').onclick=dashLoad;$('dashReset').onclick=dashConnect;
+ $('dashSkip').checked=readStore('rose-no-track',false)===true;
+ $('dashSkip').onchange=e=>{if(e.target.checked)writeStore('rose-no-track',true);else removeStore('rose-no-track')};
+ dates();await dashLoad();
+}
+function dashConnect(){
+ $('adminContent').innerHTML='<h3 class="admin-title">Connect your dashboard</h3><form id="dashForm" class="admin-form admin-box"><p class="quiet">Paste the web app address from your Google Sheet script and your dashboard code. The steps are in DASHBOARD-SETUP.txt.</p><div class="admin-field"><label for="dashUrl">Web app address</label><input id="dashUrl" required placeholder="https://script.google.com/macros/s/…/exec" autocomplete="off"></div><div class="admin-field"><label for="dashCode">Dashboard code</label><input id="dashCode" type="password" required autocomplete="off"></div><p id="dashError" class="form-error" role="alert"></p><button class="btn btn-main" id="dashSubmit">Connect dashboard</button></form>';
+ $('dashUrl').value=dash.api||'';
+ $('dashForm').onsubmit=async e=>{e.preventDefault();const api=$('dashUrl').value.trim(),code=$('dashCode').value,err=$('dashError'),btn=$('dashSubmit');
+  if(!DASH_URL.test(api)){err.textContent='Use the web app address that starts with https://script.google.com/macros/s/ and ends with /exec.';return}
+  btn.disabled=true;err.textContent='Connecting…';
+  try{const today=dayText(new Date());await dashCall({action:'stats',from:today,to:today},api,code);if(api!==dash.api)await dashSaveApi(api);dash.api=api;dash.code=code;writeStore(DASH_CODE,code);if(adminTab==='dashboard')renderDashboard()}
+  catch(x){err.textContent=x.message;btn.disabled=false}};
+}
+async function dashLoad(){
+ const run=++dash.run,[from,to]=dashDates(),body=$('dashBody');if(body)body.classList.add('dash-loading');status('');
+ try{const data=await dashCall({action:'stats',from,to});if(run!==dash.run||adminTab!=='dashboard')return;dash.data=data;dashPaint()}
+ catch(e){if(run===dash.run&&adminTab==='dashboard')status(e.message,true)}
+ finally{if(run===dash.run)$('dashBody')?.classList.remove('dash-loading')}
+}
+function dashSums(){
+ const shop=s=>dash.shop==='all'||dash.shop===s,products=new Map(),days=new Map(),total={v:0,c:0,b:0,orders:0,confirmed:0,potential:0,revenue:0};
+ const day=d=>{if(!days.has(d))days.set(d,{v:0,c:0,o:0,r:0});return days.get(d)};
+ const get=(id,n,s)=>{if(!products.has(id))products.set(id,{id,n,s,v:0,c:0,b:0,asked:0,sold:0,potential:0,revenue:0});return products.get(id)};
+ for(const p of published.products){const s=p.department==='printing'?'printing':'nail-it';if(shop(s)&&p.active)get(p.id,p.name,s)}
+ for(const r of dash.data.daily){if(!shop(r.s))continue;const p=get(r.id,r.n,r.s);for(const k of ['v','c','b']){p[k]+=r[k];total[k]+=r[k]}day(r.d).v+=r.v;day(r.d).c+=r.c}
+ for(const o of dash.data.orders){
+  const items=o.items.filter(i=>shop(i.s)).map(i=>({id:i.id,n:i.n,s:i.s,q:i.q,a:Math.round(i.q*i.p*100)/100}));
+  if(o.custom&&shop('printing'))items.push({id:'*custom',n:'Custom designs',s:'printing',q:1,a:o.customAmount});
+  if(!items.length||o.status==='Cancelled')continue;
+  const sold=o.status==='Confirmed',sum=items.reduce((t,i)=>t+i.a,0);
+  total.orders++;total.potential+=sum;day(o.d).o++;day(o.d).r+=sum;if(sold){total.confirmed++;total.revenue+=sum}
+  for(const i of items){const p=get(i.id,i.n,i.s);p.asked+=i.q;p.potential+=i.a;if(sold){p.sold+=i.q;p.revenue+=i.a}}
+ }
+ return {products:[...products.values()],days,total};
+}
+const DASH_METRICS={v:'Views',c:'Clicks',o:'Order requests',r:'Potential revenue'};
+function dashChart(days){
+ let [from,to]=dashDates();const known=[...days.keys()].sort();
+ if(!from)from=known[0]||dayText(new Date());if(!to)to=dayText(new Date());
+ const at=s=>new Date(Number(s.slice(0,4)),Number(s.slice(5,7))-1,Number(s.slice(8,10))),k=dash.metric,groups=new Map();
+ const byMonth=(at(to)-at(from))/864e5>62;
+ for(let d=at(from),end=at(to),n=0;d<=end&&n<4000;d.setDate(d.getDate()+1),n++){const key=dayText(d),g=byMonth?key.slice(0,7):key;groups.set(g,(groups.get(g)||0)+(days.get(key)?.[k]||0))}
+ const rows=[...groups],max=Math.max(...rows.map(r=>r[1]),0),show=n=>k==='r'?rand(n):n.toLocaleString('en-ZA');
+ const name=g=>byMonth?at(g+'-01').toLocaleDateString('en-ZA',{month:'short',year:'numeric'}):at(g).toLocaleDateString('en-ZA',{day:'numeric',month:'short'});
+ const bars=rows.map(([g,n])=>'<div class="dash-bar" tabindex="0" aria-label="'+esc(name(g)+': '+show(n))+'"><i style="height:'+(max?Math.max(n/max*100,n?2:0):0)+'%"></i><span class="dash-tip"><b>'+esc(show(n))+'</b>'+esc(name(g))+'</span></div>').join('');
+ return '<div class="dash-card"><div class="dash-card-head"><h4>'+DASH_METRICS[k]+(byMonth?' per month':' per day')+'</h4><div class="dash-switch" role="group" aria-label="Chart shows">'+Object.entries(DASH_METRICS).map(([m,t])=>'<button type="button" class="chip" data-dash-metric="'+m+'" aria-pressed="'+(m===k)+'">'+t+'</button>').join('')+'</div></div>'+(max?'<div class="dash-plot"><span class="dash-max">'+esc(show(max))+'</span><div class="dash-bars">'+bars+'</div><div class="dash-axis"><span>'+esc(name(rows[0][0]))+'</span>'+(rows.length>1?'<span>'+esc(name(rows[rows.length-1][0]))+'</span>':'')+'</div></div>':'<p class="quiet">Nothing recorded for these dates yet.</p>')+'</div>';
+}
+function dashPaint(){
+ if(!dash.data||!$('dashBody'))return;
+ const {products,days,total:t}=dashSums(),num=n=>n.toLocaleString('en-ZA'),pct=(a,b)=>b?Math.round(a/b*100)+'%':'–';
+ const cols=[['n','Product'],['v','Views'],['c','Clicks'],['rate','Click rate'],['b','Added to bag'],['asked','Units requested'],['sold','Units confirmed'],['potential','Potential revenue'],['revenue','Confirmed revenue']];
+ const val=p=>dash.sort==='rate'?(p.v?p.c/p.v:0):p[dash.sort];
+ products.sort((a,b)=>dash.sort==='n'?a.n.localeCompare(b.n):val(b)-val(a)||b.v-a.v||a.n.localeCompare(b.n));
+ const tile=(name,value,note)=>'<div class="dash-tile"><span>'+name+'</span><strong>'+value+'</strong><small>'+note+'</small></div>';
+ const orders=dash.data.orders.filter(o=>dash.shop==='all'||o.items.some(i=>i.s===dash.shop)||o.custom&&dash.shop==='printing').reverse().sort((a,b)=>(b.d+b.t).localeCompare(a.d+a.t));
+ $('dashBody').innerHTML='<div class="dash-tiles">'+tile('Views',num(t.v),'Product seen in the shop')+tile('Clicks',num(t.c),pct(t.c,t.v)+' of views')+tile('Order requests',num(t.orders),'Sent to WhatsApp')+tile('Confirmed orders',num(t.confirmed),pct(t.confirmed,t.orders)+' of requests')+tile('Potential revenue',rand(t.potential),'New and confirmed orders')+tile('Confirmed revenue',rand(t.revenue),'Confirmed orders only')+'</div>'+dashChart(days)+
+ '<div class="dash-card"><div class="dash-card-head"><h4>Products</h4></div><div class="dash-scroll"><table class="dash-table"><thead><tr>'+cols.map(([k,n])=>'<th'+(k===dash.sort?' aria-sort="'+(k==='n'?'ascending':'descending')+'"':'')+'><button type="button" data-dash-sort="'+k+'">'+n+(k===dash.sort?' ↓':'')+'</button></th>').join('')+'</tr></thead><tbody>'+products.map(p=>{const c=p.id==='*custom';return '<tr><th scope="row">'+esc(p.n)+'<small>'+(p.s==='printing'?'Rose Printing':'Nail It')+'</small></th>'+(c?'<td>–</td><td>–</td><td>–</td><td>–</td>':'<td>'+num(p.v)+'</td><td>'+num(p.c)+'</td><td>'+pct(p.c,p.v)+'</td><td>'+num(p.b)+'</td>')+'<td>'+num(p.asked)+'</td><td>'+num(p.sold)+'</td><td>'+rand(p.potential)+'</td><td>'+rand(p.revenue)+'</td></tr>'}).join('')+'</tbody></table></div></div>'+
+ '<div class="dash-card"><div class="dash-card-head"><h4>Orders</h4></div><p class="quiet">Every time a customer presses Send order on WhatsApp it appears here as New. Match the order ref to your WhatsApp message, then mark it Confirmed or Cancelled. Courier fees are not included.</p>'+(orders.length?orders.map(o=>{const sum=o.items.reduce((s,i)=>s+i.q*i.p,0)+o.customAmount;return '<div class="dash-order"><div><strong>'+esc(o.ref)+'</strong><span class="quiet"> · '+esc(o.d)+' '+esc(o.t)+' · to '+esc(o.to)+' · '+esc(o.courier)+'</span><div>'+esc([...o.items.map(i=>i.q+' × '+i.n+(i.v?' ('+i.v+')':'')),...(o.custom?['Custom: '+o.custom]:[])].join(', '))+'</div>'+(o.custom?'<label class="dash-quote">Custom design price (R) <input type="number" min="0" step="0.01" class="select" data-dash-custom="'+esc(o.ref)+'" value="'+(o.customAmount||'')+'" placeholder="Not quoted yet"></label>':'')+'</div><strong class="dash-sum">'+rand(sum)+'</strong><select class="select" data-dash-status="'+esc(o.ref)+'" aria-label="Status of order '+esc(o.ref)+'">'+['New','Confirmed','Cancelled'].map(s=>'<option'+(s===o.status?' selected':'')+'>'+s+'</option>').join('')+'</select></div>'}).join(''):'<p class="quiet">No orders for these dates yet.</p>')+'</div>';
+}
+$('adminContent').addEventListener('click',e=>{const m=e.target.closest('[data-dash-metric]'),s=e.target.closest('[data-dash-sort]');if(m){dash.metric=m.dataset.dashMetric;dashPaint()}else if(s){dash.sort=s.dataset.dashSort;dashPaint()}});
+$('adminContent').addEventListener('change',async e=>{
+ const st=e.target.dataset.dashStatus,cu=e.target.dataset.dashCustom,ref=st||cu;if(!ref)return;
+ const o=dash.data.orders.find(x=>x.ref===ref);if(!o)return;
+ const change=st?{status:e.target.value}:{customAmount:Math.max(0,Number(e.target.value)||0)};e.target.disabled=true;
+ try{await dashCall({action:'status',ref,...change});Object.assign(o,change);if(adminTab==='dashboard'){dashPaint();toast('Order '+ref+' updated')}}
+ catch(x){if(adminTab==='dashboard'){dashPaint();status('Order not updated. '+x.message,true)}}
+});
 let liveWatch=0;
 async function watchLive(revision){
  const run=++liveWatch,until=Date.now()+600000;
