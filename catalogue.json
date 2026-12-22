@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f62dbc7f-037c-40b7-8ab1-c413102a7233",
+  "revision": "release-f3ea7ff5-e80e-46d1-8d9f-107256d3e90f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -549,6 +549,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/2c96188cf922acd72c7421084a5c6d4769f6cb89.png",
       "frontImage": "catalogue-images/23655627fcf9b67c6f3da80a21fe093921f57b5f.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-d98a5333-1ff6-440f-b0b1-073711670ea2",
+      "name": "Peacock",
+      "sku": "71",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Florals",
+        "Gifts",
+        "Women",
+        "Girl"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/e309281a745eafa525be426bb68bf9e98df06ee2.png",
+      "frontImage": "catalogue-images/bd54e07642cf6f00d767a55f21f2c1ff9f4ff33f.png",
       "backImage": "",
       "active": true,
       "demo": false,
