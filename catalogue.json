@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-c68af62d-a0a3-4afe-84cc-ce9fb6193d55",
+  "revision": "release-8164703f-f581-4653-a11c-73151ea2e369",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -807,8 +807,7 @@
       "promotion": false,
       "categories": [
         "Christian",
-        "Gifts",
-        "Women"
+        "Gifts"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/9ff77e2c20d37745422a0a7d537bbb86a72187df.png",
@@ -832,8 +831,7 @@
       "promotion": false,
       "categories": [
         "Christian",
-        "Gifts",
-        "Women"
+        "Gifts"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/8d1f6422e61eb8c2ce1cc1f467b1fed21691edce.png",
@@ -857,9 +855,7 @@
       "promotion": false,
       "categories": [
         "Christian",
-        "Afrikaans",
-        "Gifts",
-        "Women"
+        "Afrikaans"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/b1374ae68feb483e7ae86e8c785c48ac2fbbcb8a.png",
@@ -883,10 +879,7 @@
       "promotion": false,
       "categories": [
         "Book merch",
-        "Gifts",
-        "Kids",
-        "Girl",
-        "Boy"
+        "Gifts"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/543b532d2e38da06aca62c9bc47daccf5f5e0885.png",
@@ -1093,7 +1086,8 @@
       "promotion": false,
       "categories": [
         "Gifts",
-        "Women"
+        "Women",
+        "Girl"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/99b024565894b05ce5f88ecc0beffd524b396bff.png",
@@ -1117,8 +1111,7 @@
       "promotion": false,
       "categories": [
         "Book merch",
-        "Gifts",
-        "Women"
+        "Gifts"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/67c206980397880ba87f87a546e06fc1ffa22a8f.png",
