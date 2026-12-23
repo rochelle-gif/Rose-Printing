@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e8204f17-291e-4a6c-8a18-a65492138c80",
+  "revision": "release-1c00e631-1341-41ab-9ee4-f0dfe7189a04",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1074,6 +1074,18 @@
           "image": "catalogue-images/d0522709f7cfa9ad47e1e3242aa20baf192a8cf9.png",
           "images": [
             "catalogue-images/17213e2dff8b03e20576f29151fe935a883e3290.png"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-653dc652-7c12-4cc8-8f36-1172da33a941",
+          "name": "The Grinch Snowflake",
+          "sku": "2.23",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/36407a68369f38e712ade386bd2b705d7aabf19a.png",
+          "images": [
+            "catalogue-images/87f3366d635fe70df0376059289999b978c5ea81.png"
           ],
           "active": true
         }
