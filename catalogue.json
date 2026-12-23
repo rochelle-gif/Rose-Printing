@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-7b162a11-d8d3-4d01-8d7a-4f829c88afd0",
+  "revision": "release-d9adf06e-46a4-4aa2-8ea6-d09fe4309493",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2486,6 +2486,71 @@
           "image": "catalogue-images/b069a6f130d5b6f0ca5e26c2f120ce2fc61d0388.png",
           "images": [
             "catalogue-images/a5b47b0607507ae5380e72bba043eade26f2c07e.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-fbdf6b6f-6813-4ac5-a136-3bf8ea405743",
+      "name": "Oupa Christmas",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Christmas"
+      ],
+      "description": "Drawstring Bag",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-c61a578e-e51f-43c9-a662-cd4ad4387cca",
+          "name": "Oupa Stones",
+          "sku": "5.26",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/3df7b7540dcc0a814f22f2965ec7eeeb3f78cf7f.png",
+          "images": [
+            "catalogue-images/601043e9c1756168c15d3dc97c2d64f231c25755.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-549d53bd-cd0f-4f77-a539-8df9c1d287dd",
+          "name": "Oupa Heart",
+          "sku": "5.27",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/be582878285f4eac12a7a0110e773f4b4c501d63.png",
+          "images": [
+            "catalogue-images/2ea937a5e2ae4a62485ef6f31b8a069ff0bbc03c.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-5c958c2b-a68d-4a50-82a9-e196691a7d53",
+          "name": "Oupa Fishing",
+          "sku": "5.28",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/7f112785d38b2f07c64d403d12644368aae397f6.png",
+          "images": [
+            "catalogue-images/526de7fc5617dfe5fbcf785d419fe214b2997853.png"
           ],
           "stock": null,
           "active": true
