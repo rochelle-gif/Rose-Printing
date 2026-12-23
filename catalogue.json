@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-2e91018b-70ba-4bd8-acf9-22a419e80a3d",
+  "revision": "release-4f2c568b-d5f9-4797-9267-713d05a8e4e3",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3567,6 +3567,57 @@
           "image": "catalogue-images/22fe4c437c4f51ba526b77e47bb8b083c4e6e505.png",
           "images": [
             "catalogue-images/c5ca87367585f5c9e63f20956b789e4befd5c8e9.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-4eb390d1-1a85-4027-b581-7cac650732c5",
+      "name": "Good Vibes",
+      "sku": "",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/fd439b6f7b240e466f84bac551f8899140c10dd2.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-a8e44988-a30a-4ee0-90b1-db2117113fad",
+          "name": "Good Vibes Purple",
+          "sku": "45",
+          "color": "#d87dfb",
+          "price": 150,
+          "image": "catalogue-images/fd439b6f7b240e466f84bac551f8899140c10dd2.png",
+          "images": [
+            "catalogue-images/6583b7b5f535bffdb1891090870de33b3bb252aa.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-72083393-ced9-4eb1-bc9e-c86ae5f1b93f",
+          "name": "Good Vibes Red",
+          "sku": "46",
+          "color": "#fc807f",
+          "price": 150,
+          "image": "catalogue-images/97427f71838ff3f9aa286ba6ee8a612650626b74.png",
+          "images": [
+            "catalogue-images/37864e8ac543a6b641dc0c40f30655a43c1d384e.png"
           ],
           "stock": null,
           "active": true
