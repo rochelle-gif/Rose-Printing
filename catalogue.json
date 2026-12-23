@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f4bd12e4-772a-4c8d-80fb-91315df69e0a",
+  "revision": "release-d2c906c4-1ddf-4fcc-864c-e86daadcd0a9",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2226,6 +2226,136 @@
           "image": "catalogue-images/01c22e79bc4746a7b4da5e1c5739731b843f6576.png",
           "images": [
             "catalogue-images/f4c803b635d81cf98012b81e68ab2e56467c37d5.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-bb6a01e4-84c1-4399-9ced-850d41ea7681",
+      "name": "Ouma Christmas",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans",
+        "Christmas"
+      ],
+      "description": "Drawstring Bag",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-11bd7517-074d-430b-9c82-d5fbc2363f2e",
+          "name": "Ouma Sunflower Boots",
+          "sku": "5.11",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/915bf7c285aed0912f83bddcf10915cc4434d366.png",
+          "images": [
+            "catalogue-images/1e717b22dcf069e3538f3462391b9024abbb31fb.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-0f3c6243-5d20-44f7-931e-92879abff4d8",
+          "name": "Ouma Lantern",
+          "sku": "5.12",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/904971cd9cad7caaa57283bc98ba005f4e94c98f.png",
+          "images": [
+            "catalogue-images/7257d46114a50a5c7670eed7f991c5ae88886f6d.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-235af73a-0364-4cb2-8f56-45521bfe8fd5",
+          "name": "Ouma Cow",
+          "sku": "5.13",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/e6413c7fb128d4cbc336ce527cd270884e3cb2b8.png",
+          "images": [
+            "catalogue-images/730d9ec8206a74e830ede871c0434a1a79af634e.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-f31735ca-5a9b-449d-9511-be475ddb6816",
+          "name": "Ouma Tea Cups",
+          "sku": "5.14",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/72ea990a115185f0e161908f8a359fd5057f71b2.png",
+          "images": [
+            "catalogue-images/7486ad8a3b1fdc2082087186bf94e37c8963fe21.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-1ae1eefa-ae4a-4d74-8930-678bff30e8f8",
+          "name": "Ouma Gift Box",
+          "sku": "5.15",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/9caf6181fe3893fe5a5e9a47f4ec205f417121eb.png",
+          "images": [
+            "catalogue-images/9aedb9ec41faa038d31429791011cfa39bfd3911.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-d7ef55d3-b73a-40fb-9f03-05b28c77969e",
+          "name": "Ouma Teapot",
+          "sku": "5.16",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/17ad949d1aaf836a66c881a0d33ccdd22d8fd19e.png",
+          "images": [
+            "catalogue-images/1e2bdf64fe008375214e6d9e8c41804a97596678.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-4541c5d9-6111-4b87-8d46-540337aac7c6",
+          "name": "Ouma Protea",
+          "sku": "5.17",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/09ea796c1c228ac950d00ef074cf568c1f1619b4.png",
+          "images": [
+            "catalogue-images/ed83dcf85b41d18349102075dbd7e2a5701ca550.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-a5ad42b5-4a09-4f79-b149-16737169e7d3",
+          "name": "Ouma Cupcakes",
+          "sku": "5.18",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/4d53aecd0525538dcc6f33d27235d725b8eb22cc.png",
+          "images": [
+            "catalogue-images/126622b93b4a34b4e84712692729ae43262cdb37.png"
           ],
           "stock": null,
           "active": true
