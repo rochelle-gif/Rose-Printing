@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-aecdd6a4-3799-462a-816f-1ab8ff822bd3",
+  "revision": "release-edda20c7-9075-47ee-827b-50bf46bea501",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1520,6 +1520,30 @@
       "description": "Jute Tote Bag",
       "image": "catalogue-images/10d8ac074761e702a6a8647c98e8d8826c31f200.png",
       "frontImage": "catalogue-images/acf0776eb33a322f37cdeb71dd1928fced1688c6.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-adbd1056-86f8-45b5-8f40-a1619f3501dd",
+      "name": "Lemon Bee",
+      "sku": "3.6",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "Jute Tote Bag",
+      "image": "catalogue-images/731e38dd848d9ed610fb70bd179e136ed3866e71.png",
+      "frontImage": "catalogue-images/57c1873c0160a34d458427f39aa6492786474abf.png",
       "backImage": "",
       "active": true,
       "demo": false,
