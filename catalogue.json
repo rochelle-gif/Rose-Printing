@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-90986174-08a9-47f2-8d2f-a537f1529a97",
+  "revision": "release-42a47db6-cfdb-4210-9dbe-1be9e44e3792",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1908,7 +1908,7 @@
     },
     {
       "id": "p-7f975987-6453-4593-b2aa-ea8f4f5ab6c0",
-      "name": "Sunflower",
+      "name": "Floral Christmas",
       "sku": "5.1",
       "price": 40,
       "department": "printing",
@@ -2158,7 +2158,7 @@
     },
     {
       "id": "p-8dc5b1f6-0931-4421-b3cf-3e106444eecf",
-      "name": "Meerkat",
+      "name": "Animal Christmas",
       "sku": "5.3",
       "price": 40,
       "department": "printing",
