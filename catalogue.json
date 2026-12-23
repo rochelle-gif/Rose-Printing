@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fa4b4440-79cb-49fc-b1ca-7477c8bea16a",
+  "revision": "release-2d8412f5-ff0d-4bd6-9b2e-660aa97b86d7",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -893,6 +893,30 @@
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/b4bbb5d5f610ac642b033c31dc1aa68a26681b55.png",
       "frontImage": "catalogue-images/4aa737f79e1d27cd736a3cbbbc7c943a100182bb.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-62efa199-c11d-449d-b9b9-b0f22ef88ea6",
+      "name": "Book & Cofee",
+      "sku": "3.12",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts",
+        "Women"
+      ],
+      "description": "Jute Tote Bag",
+      "image": "catalogue-images/fb0172f26bda6152efce0abd0a828ddffa2e0417.png",
+      "frontImage": "catalogue-images/2973f22ba6f999d8931f4b375cd17ce448d63dd5.png",
       "backImage": "",
       "active": true,
       "demo": false,
