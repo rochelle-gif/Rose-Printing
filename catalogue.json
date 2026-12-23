@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-40734600-1b4e-47b5-ba5d-c8e3ad5af43d",
+  "revision": "release-8ccd36d8-c018-45e3-b8d3-3fad1bd74f65",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1255,6 +1255,29 @@
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/92b4fe0ca046ac493918661d8b7ea662554474bb.png",
       "frontImage": "catalogue-images/e4895edfcd931c7339fadb599f0d451e4bdc133d.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-5f3cfe70-8608-47fa-966f-e0e4ac5e4ed6",
+      "name": "Little Stranger",
+      "sku": "2.18",
+      "price": 120,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/73fdbdc217d2585b83b4077b893f1c2d70caefb2.png",
+      "frontImage": "catalogue-images/ef7006e9891e072148741b13f7efb3d8d08493b5.png",
       "backImage": "",
       "active": true,
       "demo": false,
