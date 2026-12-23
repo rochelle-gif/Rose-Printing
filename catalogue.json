@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ea89bd3a-18e6-430f-8280-d5f7d63a943f",
+  "revision": "release-8c0f2709-db2c-4606-940b-402d878bd399",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3481,6 +3481,97 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-78d214fd-41e4-4a99-89de-f1d6c6ab764d",
+      "name": "Off Campus",
+      "sku": "",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/c3d97897936acf4e02ec9ccafe8a48538d7da9b9.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-1c53b3a8-f856-4b15-9eaa-78a5de4263cf",
+          "name": "Off Campus",
+          "sku": "43",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/c3d97897936acf4e02ec9ccafe8a48538d7da9b9.png",
+          "images": [
+            "catalogue-images/94b9b74f020d202d0e6e3605c49ac766d6ad7295.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-063517fe-49e0-40bb-8607-9325abe3852e",
+          "name": "Team Graham",
+          "sku": "39",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/c9284a4c14ff54c016ddc0f52a36d697e5cdc962.png",
+          "images": [
+            "catalogue-images/3fd1bcbb7160c750bb15bfa9ab826db13ea5e2c3.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-b41791f1-3e9b-40ea-b703-8157b6e9f48a",
+          "name": "Team DiLourentis",
+          "sku": "40",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/9c15cf67fe2738b28338263b75a01c4c20197f9a.png",
+          "images": [
+            "catalogue-images/0026934460df7fab40af90c9a2a645c3754413f4.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-41775ae9-e821-489b-8b22-4b3cd002fefd",
+          "name": "Team Logan",
+          "sku": "41",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/abdbbbf439ee79860de3f37072834efbe50bea41.png",
+          "images": [
+            "catalogue-images/a305fcddcd8e99b836e47b24463c884c70d917f3.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-7c538c04-da96-4e42-a4ca-302c8320ab73",
+          "name": "Team Tucker",
+          "sku": "42",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/22fe4c437c4f51ba526b77e47bb8b083c4e6e505.png",
+          "images": [
+            "catalogue-images/c5ca87367585f5c9e63f20956b789e4befd5c8e9.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
