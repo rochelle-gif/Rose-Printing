@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-c9deb415-9802-4ef9-8be7-7de3cecc85e2",
+  "revision": "release-cc8a7cc0-488f-46b7-8361-1814c4ad74f2",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2855,6 +2855,32 @@
       "description": "Drawstring Bag",
       "image": "catalogue-images/c32439c3cad3ba1908de60eec2f6bdee98c599fa.png",
       "frontImage": "catalogue-images/fd05a80cf617b70253913dffd1ae8f15f1039094.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-797a3bbc-566a-4804-a7cd-000debaed2ec",
+      "name": "Pa, Geliefd, Geseënd, Gekoester",
+      "sku": "5.37",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans",
+        "Gifts",
+        "Men"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/736cf3ab5c8f9103c90f8b523f0bab7ed3e63010.png",
+      "frontImage": "catalogue-images/afa30deb64f128603de938b78f4768980e0b553e.png",
       "backImage": "",
       "active": true,
       "demo": false,
