@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f93a566c-da21-4a25-a109-0b8b4b77760c",
+  "revision": "release-60d69ab1-6363-4b17-9bc6-0b65dd3fdc8b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1569,6 +1569,30 @@
       "description": "Jute Tote Bag",
       "image": "catalogue-images/bf62941c05d0332645d8429ed0994c9a80d58566.png",
       "frontImage": "catalogue-images/d59b9a8505d4ca7b1516e0f4e227b68d3daae1ce.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-e173683b-5bbd-4804-83a7-75285ded085a",
+      "name": "Packed With Love",
+      "sku": "3.8",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "Jute Tote Bag",
+      "image": "catalogue-images/7f0baab5768c601a640ef99343ba1783410aefee.png",
+      "frontImage": "catalogue-images/b625000b871252b3e0590c90d860faa3688c0b50.png",
       "backImage": "",
       "active": true,
       "demo": false,
