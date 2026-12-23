@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-38611cde-8e1c-474d-844d-a45d9f2e761e",
+  "revision": "release-c5603263-00b7-42ff-9309-d9c04517f86f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3352,6 +3352,32 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-527cc8da-27bd-4b1f-a817-162610a3943a",
+      "name": "Read Relax Repeat",
+      "sku": "34",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/9d4457a945f4a33ca368406ca249c522b3c41fe3.png",
+      "frontImage": "catalogue-images/5ab8669d752b364dbda0a7c8cd498ffa4431ac22.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
