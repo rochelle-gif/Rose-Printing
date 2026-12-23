@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b38d000e-88b8-4a4b-bf66-fd805555bcaa",
+  "revision": "release-f1a66cb2-3a1e-461e-bf1e-dbdae657d9d9",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -819,6 +819,31 @@
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/8d1f6422e61eb8c2ce1cc1f467b1fed21691edce.png",
       "frontImage": "catalogue-images/96567a2402129c87346c9b5ec59bfc15c77196d1.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-b43d18ee-bd68-4d7b-8b51-55677d6c33aa",
+      "name": "Die Here Is My Herder",
+      "sku": "2.15",
+      "price": 130,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts",
+        "Women"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/b1374ae68feb483e7ae86e8c785c48ac2fbbcb8a.png",
+      "frontImage": "catalogue-images/7a1d46ca06b1943ad992df017fa3e88b2dd0beeb.png",
       "backImage": "",
       "active": true,
       "demo": false,
