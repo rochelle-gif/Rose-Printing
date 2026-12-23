@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-aeba3450-e6bb-4e19-8b09-5ea9dad935c8",
+  "revision": "release-7232c9c9-e594-4432-ae9b-29dc291aae22",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1424,6 +1424,30 @@
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/11b6b0f0f1403234cd477dd89ba2dbc9a3fe3208.png",
       "frontImage": "catalogue-images/c29f3e0196f84e49a2161b9347b35853deda333a.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-7beff24e-f2b4-4561-ac1d-09fd15179e83",
+      "name": "Garden Bird",
+      "sku": "3.1",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "Jute Tote Bag",
+      "image": "catalogue-images/3dbcd7b0c9bc28f7e126df425895618d2a2df845.png",
+      "frontImage": "catalogue-images/ca4c2c2b02efaa6f75511dfcd7fae444bddb8b8a.png",
       "backImage": "",
       "active": true,
       "demo": false,
