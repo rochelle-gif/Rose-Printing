@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e009c5aa-154e-4940-8dd7-34be65d423d8",
+  "revision": "release-a2fd0b71-7103-4b3e-86c7-c78b9ae35e4f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2907,6 +2907,32 @@
       "description": "Drawstring Bag",
       "image": "catalogue-images/0601311d102cc305b78966ca6a5457fae3a61e4a.png",
       "frontImage": "catalogue-images/dc79d28e5f2081f15442723b3a8c41793cb12427.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-f871b342-1042-4c95-b2cf-ab8c32f20764",
+      "name": "Pappa Avonture",
+      "sku": "5.35",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans",
+        "Gifts",
+        "Men"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/7d195efa68b3ec4ed57700f64d283ca7c2a6fbc8.png",
+      "frontImage": "catalogue-images/2da4fc266b76f0c58a87258ad2cd4749ec34ba1f.png",
       "backImage": "",
       "active": true,
       "demo": false,
