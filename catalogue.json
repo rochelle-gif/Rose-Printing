@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b4fe29a9-6131-447b-a2d7-03d28bf1654a",
+  "revision": "release-7b162a11-d8d3-4d01-8d7a-4f829c88afd0",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2421,6 +2421,71 @@
           "image": "catalogue-images/558836ba9f1b55baadc3d4b7d4ee4646dca598a3.png",
           "images": [
             "catalogue-images/f251e07f6b6c78ee5b1bb3d48c313dd63bac8b71.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-d5de4903-066f-47f6-9892-3a5f429a89d7",
+      "name": "Grandpa Christmas",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Christmas"
+      ],
+      "description": "Drawstring Bag",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-df734407-1ddb-41f3-9ae7-1656b1aa5d92",
+          "name": "Grandpa Coffee",
+          "sku": "5.23",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/ca71b1db74a1fa2495e3d1d105e66d3713371863.png",
+          "images": [
+            "catalogue-images/c57505790a279a6cc0f9b54ca70f41215e9d8c32.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-42f25e5e-6312-4b42-8f43-9b5196860597",
+          "name": "Grandpa Fishing",
+          "sku": "4.24",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/223101a9d85f960a2981db61bc334f5c5adb0230.png",
+          "images": [
+            "catalogue-images/1e2ed59636a11fb11ab7d1768ce8b16a051b85cb.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-45b7577c-2b1b-4403-b048-c5c19f231f7f",
+          "name": "Grandpa Garden",
+          "sku": "5.25",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/b069a6f130d5b6f0ca5e26c2f120ce2fc61d0388.png",
+          "images": [
+            "catalogue-images/a5b47b0607507ae5380e72bba043eade26f2c07e.png"
           ],
           "stock": null,
           "active": true
