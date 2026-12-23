@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f0b5c188-3ebf-4ecf-a9df-e674c78646b6",
+  "revision": "release-bfa86a76-cbfe-4435-bb2c-690d4525f1a9",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3217,6 +3217,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/5f1f88313cfa2cf8c1649f073754dfae64bafb2c.png",
       "frontImage": "catalogue-images/be41f72efb6e3f3419fcb81543a9fe2a78d62ebb.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-bd7cc3b0-9517-49fd-8f3e-b5d1b1c22845",
+      "name": "Bee With Daisy & Lemons",
+      "sku": "29",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/df63baa206c0a982165505c842de5b29b2c5c9b2.png",
+      "frontImage": "catalogue-images/ffd440cdaefb89bf3f7142bd7692a221980e7766.png",
       "backImage": "",
       "active": true,
       "demo": false,
