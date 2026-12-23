@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b4ac0b6c-944c-4419-83ba-3541d56643ee",
+  "revision": "release-b686e162-ada8-431a-9b3b-4fa97e3cfb85",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1836,6 +1836,30 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/c200bbeccde5a361752f3cc8cd907bea42a70e34.png",
       "frontImage": "catalogue-images/feb0a7d3c0977ecdc8c0bf2ce5a05f0fb91f6c1b.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-7f975987-6453-4593-b2aa-ea8f4f5ab6c0",
+      "name": "Sunflower",
+      "sku": "5.1",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans",
+        "Christmas"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/c72c1c5ad65dcbe7b515b342c906a728dd5eb190.png",
+      "frontImage": "catalogue-images/58ae502336fab2717ed9c71bcd42720b95fcc000.png",
       "backImage": "",
       "active": true,
       "demo": false,
