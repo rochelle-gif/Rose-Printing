@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-48d962b4-142c-4b35-9564-8b1622dbb517",
+  "revision": "release-1235d1c7-e93f-4cc8-ab0b-22dfedba05a8",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3424,6 +3424,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/a7503ef2d39d61678e07e4605e60ee6c58b53549.png",
       "frontImage": "catalogue-images/9ce96e13d7274e4e0dc2f112faa4d944f38d64b3.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-5ece282a-53ad-4ae8-beeb-e1bae42d095b",
+      "name": "Wandel In Geloof",
+      "sku": "37",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/2c69dc3b69af239ac81c7793aa8e904db4d0e29d.png",
+      "frontImage": "catalogue-images/bf43116bcaa8a86159ae1bde9dfc993911047221.png",
       "backImage": "",
       "active": true,
       "demo": false,
