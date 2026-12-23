@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fa621361-5d58-48c9-b3ba-921e552c66b9",
+  "revision": "release-70dfc421-d858-4c9c-b799-f7eaa2f20953",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -907,7 +907,20 @@
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
-      "variants": []
+      "variants": [
+        {
+          "id": "v-e84bf993-42d2-4e9c-ab68-53bd3829eb58",
+          "name": "Fourth Wing",
+          "sku": "2.25",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/7f9c9e182aa3e97b513caecf1ea007e86c20cd3a.png",
+          "images": [
+            "catalogue-images/eae759228e0e3b865f2f03a4b23496b9c22a72b9.png"
+          ],
+          "active": true
+        }
+      ]
     },
     {
       "id": "p-62efa199-c11d-449d-b9b9-b0f22ef88ea6",
