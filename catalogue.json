@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6889babe-f3e3-446c-b6b4-4ba0a5b472b4",
+  "revision": "release-66728db9-921f-4e77-8451-228a7d3f65de",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2966,8 +2966,8 @@
     },
     {
       "id": "p-1c671e82-a089-41e6-8aca-a162b4218497",
-      "name": "The Grinch Red",
-      "sku": "18",
+      "name": "The Grinch",
+      "sku": "",
       "price": 150,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -2989,10 +2989,23 @@
       "variantLabel": "Colour",
       "variants": [
         {
+          "id": "v-9881b29a-9701-4329-81be-dadbfc8f0927",
+          "name": "The Grinch Red",
+          "sku": "18",
+          "color": "#f5382d",
+          "price": 150,
+          "image": "catalogue-images/557acc9da403c75a653297880934c21c7108b2c0.png",
+          "images": [
+            "catalogue-images/de2da17bd4346c3199d07aea17ec3516501b0dbb.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
           "id": "v-71f6bd8d-2b93-463f-be13-be1bd810ca55",
           "name": "The Grinch Pink",
           "sku": "17",
-          "color": "",
+          "color": "#f93a80",
           "price": 150,
           "image": "catalogue-images/a9e9b79a7d17955a08af1d7cb94dd261f8e7319f.png",
           "images": [
