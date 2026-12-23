@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4a31fdec-aeb1-4471-bcec-9b4d8d86cc34",
+  "revision": "release-c9deb415-9802-4ef9-8be7-7de3cecc85e2",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2829,6 +2829,32 @@
       "description": "Drawstring Bag",
       "image": "catalogue-images/748c7e0a6e163f8bb3e9e2b404e8e9e68c83dde2.png",
       "frontImage": "catalogue-images/7e285fac16b1c53d9b0cfd85a23020837ed4b178.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-4bf55365-18a9-41a0-861a-ba5339a999b3",
+      "name": "Koning Van Die Braai",
+      "sku": "5.38",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans",
+        "Gifts",
+        "Men"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/c32439c3cad3ba1908de60eec2f6bdee98c599fa.png",
+      "frontImage": "catalogue-images/fd05a80cf617b70253913dffd1ae8f15f1039094.png",
       "backImage": "",
       "active": true,
       "demo": false,
