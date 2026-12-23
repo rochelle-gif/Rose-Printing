@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-447a34b9-94dc-4d69-912b-4f115b02b6fb",
+  "revision": "release-38611cde-8e1c-474d-844d-a45d9f2e761e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3299,6 +3299,59 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-6b62eeaa-e223-4ed8-83a3-009013b81d13",
+      "name": "Book Flower",
+      "sku": "32",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/ed99138e32b9ac383c736c62784aa17397bdab7b.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-a2afb637-e846-408f-bf1f-266e40370274",
+          "name": "Book Flower Pink",
+          "sku": "32",
+          "color": "#fcbbc1",
+          "price": 150,
+          "image": "catalogue-images/ed99138e32b9ac383c736c62784aa17397bdab7b.png",
+          "images": [
+            "catalogue-images/18c04eaff4fb5018fab1d202b75a61dce551d605.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-d4850ed2-622f-4743-8fe0-d041c72669ce",
+          "name": "Book Flower Brown",
+          "sku": "33",
+          "color": "#d5bf9c",
+          "price": 150,
+          "image": "catalogue-images/8a3d5e10cf4dc0af8e145e52eb0ee25228ec0d61.png",
+          "images": [
+            "catalogue-images/d3fea7db65e42eef2093a667f2a9d344c3422b5f.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
