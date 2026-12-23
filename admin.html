@@ -1051,6 +1051,7 @@ body[data-page="printing"] #shopBrandPlate{display:none!important}
 }
 @media(prefers-reduced-motion:reduce){.mobile-menu-icon i,.mobile-filter-chevron{transition:none}}
 
+.desc-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:8px 0}.desc-actions .pf-hint{flex-basis:100%;margin:0}.desc-actions .pf-hint:empty{display:none}
 </style>
 <style id="rose-update-styles">
 .nav-shell .nav-links a[data-route-link]{font-size:15px;letter-spacing:.045em}
@@ -1586,7 +1587,8 @@ details.pf-section{display:block}details.pf-section>summary{display:flex;align-i
   </section>
   <section class="pf-section"><h3><b>3</b> Description</h3>
     <div class="admin-field"><label for="descriptionPick">Use a saved description</label><select id="descriptionPick"></select></div>
-    <div class="admin-field"><label for="productDescription">Description shown to customers</label><textarea id="productDescription" maxlength="2000" rows="3" placeholder="Choose a saved description above, or type one here."></textarea></div>
+    <div class="admin-field"><label for="productDescription">Description shown to customers</label><textarea id="productDescription" maxlength="2000" rows="3" placeholder="Choose a category and subcategory above and this fills in, or type here."></textarea></div>
+    <div class="desc-actions" id="descActions"><button type="button" class="btn btn-main btn-small hide" id="descKeep">Save this text for next time</button><button type="button" class="text-btn hide" id="descReset">Use the saved text</button><button type="button" class="text-btn hide" id="descUndo">Put my text back</button><p class="quiet pf-hint" id="descHint" role="status"></p></div>
     <details class="pf-more" id="descriptionSaveBox"><summary>+ Add a new description to the list</summary><p class="quiet pf-hint">Type the text in the box above, give it a heading and save it.</p><div class="inline-form"><div class="admin-field"><label for="descriptionHeading">Heading (only you see this)</label><input id="descriptionHeading" maxlength="80" placeholder="e.g. Glass Can Cup"></div><button type="button" class="btn btn-outline btn-small" id="descriptionSave">Save description</button></div></details>
   </section>
   <section class="pf-section"><h3><b>4</b> Photos</h3>
@@ -4289,25 +4291,42 @@ function descriptionGroups(){
  const own=draft.descriptions.filter(d=>!d.link);if(own.length)groups.unshift({name:'My own descriptions',items:own});
  return groups.filter(g=>g.items.length);
 }
+// The saved description for the chosen subcategory. Without one, the subcategory that is the category itself (tote-bags/tote-bags).
+function formDescription(){
+ const c=categoryById($('productCollection').value,draft),same=c&&!$('productSubcategory').value?c.subcategories.find(s=>s.id===c.id):null,link=same?c.id+'/'+same.id:formLink();
+ return draft.descriptions.find(d=>d.link===link);
+}
+let replacedText='';
+function updateDescriptionActions(note=''){
+ const d=draft.descriptions.find(x=>x.id===$('descriptionPick').value),now=$('productDescription').value.trim(),changed=!!d&&now!==d.text;
+ $('descKeep').classList.toggle('hide',!changed||!now);$('descReset').classList.toggle('hide',!changed);$('descUndo').classList.toggle('hide',!replacedText);
+ $('descHint').textContent=note||(changed&&now?'This text is only for this product. Save it to fill it in whenever you choose “'+d.title+'”.':'');
+}
 function matchDescription(text){return draft.descriptions.find(d=>d.link===formLink()&&d.text===text)||draft.descriptions.find(d=>d.text===text)}
 function renderDescriptionPick(){
  $('descriptionPick').innerHTML='<option value="">Choose a description…</option><option value="+new">+ Add a new description…</option>'+descriptionGroups().map(g=>'<optgroup label="'+esc(g.name)+'">'+g.items.map(d=>'<option value="'+esc(d.id)+'">'+esc(d.title)+'</option>').join('')+'</optgroup>').join('');
- $('descriptionPick').value=matchDescription($('productDescription').value.trim())?.id||'';
+ $('descriptionPick').value=(matchDescription($('productDescription').value.trim())||formDescription())?.id||'';updateDescriptionActions();
 }
-// Choosing a category fills in its description, unless you typed your own.
+// Choosing a category or subcategory always fills in its description. Text you typed yourself can be put back.
 function applyDescriptionDefault(){
- const now=$('productDescription').value.trim();descriptionGroups();
- if(!now||draft.descriptions.some(d=>d.text===now))$('productDescription').value=draft.descriptions.find(d=>d.link===formLink())?.text||'';
- applyUsualPrice(draft.descriptions.find(d=>d.link===formLink()));renderDescriptionPick();
+ const now=$('productDescription').value.trim();descriptionGroups();const d=formDescription();
+ if(now&&!draft.descriptions.some(x=>x.text===now))replacedText=now;
+ $('productDescription').value=d?.text||'';applyUsualPrice(d);renderDescriptionPick();if(d)$('descriptionPick').value=d.id;updateDescriptionActions();
 }
 $('descriptionPick').addEventListener('change',e=>{
  const now=$('productDescription').value.trim(),saved=draft.descriptions.some(x=>x.text===now);
- if(e.target.value==='+new'){if(saved)$('productDescription').value='';$('descriptionSaveBox').open=true;$('productDescription').focus();return}
- const d=draft.descriptions.find(x=>x.id===e.target.value);if(!d)return;
+ if(e.target.value==='+new'){if(saved)$('productDescription').value='';updateDescriptionActions();$('descriptionSaveBox').open=true;$('productDescription').focus();return}
+ const d=draft.descriptions.find(x=>x.id===e.target.value);if(!d){updateDescriptionActions();return}
  if(now&&!saved&&!confirm('Replace the description you typed with “'+d.title+'”?')){renderDescriptionPick();return}
- $('productDescription').value=d.text;applyUsualPrice(d);
+ $('productDescription').value=d.text;applyUsualPrice(d);updateDescriptionActions();
 });
-$('productDescription').addEventListener('input',()=>{if($('descriptionPick').value!=='+new')$('descriptionPick').value=matchDescription($('productDescription').value.trim())?.id||''});
+$('productDescription').addEventListener('input',()=>{replacedText='';if(!$('descriptionPick').value)$('descriptionPick').value=formDescription()?.id||'';updateDescriptionActions()});
+$('descKeep').onclick=()=>{
+ const d=draft.descriptions.find(x=>x.id===$('descriptionPick').value),text=$('productDescription').value.trim();if(!d||!text)return;
+ d.text=text;updateDescriptionActions('Saved. This text now fills in whenever you choose “'+d.title+'”. Products you already have keep their own text.');draftSaved('Description saved.');
+};
+$('descReset').onclick=()=>{const d=draft.descriptions.find(x=>x.id===$('descriptionPick').value);if(!d)return;const now=$('productDescription').value.trim();if(now)replacedText=now;$('productDescription').value=d.text;updateDescriptionActions()};
+$('descUndo').onclick=()=>{$('productDescription').value=replacedText;replacedText='';updateDescriptionActions()};
 function checkDescription(title,text,id=''){
  if(!title||title.length>80)throw Error('Give the description a heading under 80 characters.');
  if(!text||text.length>2000)throw Error('Type the description text first.');
@@ -4320,7 +4339,7 @@ $('descriptionSave').onclick=()=>{
 };
 $('descriptionHeading').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('descriptionSave').click()}});
 function setupProductForm(p){
- priceAuto=!p;$('productStock').value=cleanStock(p?.stock)??'';
+ replacedText='';priceAuto=!p;$('productStock').value=cleanStock(p?.stock)??'';
  printTypeTouched=false;applyPrintDefault();if(p)$('productPrintType').value=p.printType;
  if(p)renderDescriptionPick();else applyDescriptionDefault();$('descriptionHeading').value='';$('nextNote').classList.add('hide');$('saveProductNext').disabled=false;
  $('productForm').querySelectorAll('details').forEach(d=>d.open=false);
