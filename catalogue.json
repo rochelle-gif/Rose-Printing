@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-c3bf1b7f-9c17-478a-b7db-dc59f3a653df",
+  "revision": "release-aeba3450-e6bb-4e19-8b09-5ea9dad935c8",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -902,7 +902,7 @@
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/b4bbb5d5f610ac642b033c31dc1aa68a26681b55.png",
-      "frontImage": "catalogue-images/4aa737f79e1d27cd736a3cbbbc7c943a100182bb.png",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -917,6 +917,18 @@
           "image": "catalogue-images/7f9c9e182aa3e97b513caecf1ea007e86c20cd3a.png",
           "images": [
             "catalogue-images/eae759228e0e3b865f2f03a4b23496b9c22a72b9.png"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-7bc93bb7-2cdf-424f-b8b5-a16ef8d1a4c8",
+          "name": "Fourth Wing 2",
+          "sku": "2.1",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/9d3b382a8f10879cab3df3c6c31c8d26748f86f3.png",
+          "images": [
+            "catalogue-images/0f2c84f519150a8672ef4c4e26f3d4dbb6f626da.png"
           ],
           "active": true
         }
