@@ -1355,6 +1355,14 @@ details.pf-section{display:block}details.pf-section>summary{display:flex;align-i
 @media(max-width:720px){.footer-column:has(.footer-role){grid-column:1/-1}.footer-column a:has(.footer-role){padding:6px 0}}
 .hold-flag{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:3px;background:#fbe8cf;color:#7a4a10;margin-left:4px}.admin-row.filter-row{grid-template-columns:minmax(0,1fr) auto}.filter-row.is-held{background:#fffaf2;border-color:#ecd3ac}
 @media(max-width:720px){.admin-row.filter-row{grid-template-columns:minmax(0,1fr)}}
+.stock-line{text-align:right;font-size:12.5px;font-weight:700;color:#2f6b5a}.stock-line.is-out{color:#a23c1f}
+.product .stock-line{margin-top:auto}.product .options-line+.stock-line,.product .stock-line+.product-bottom{margin-top:0}
+.detail-layout .stock-line{text-align:left;font-size:15px;margin:6px 0 0}.variant-stock{display:block;font-size:11.5px;font-weight:600;color:#2f6b5a}.variant-choice:disabled .variant-stock{color:#a23c1f}.cart-short{color:#a23c1f;font-weight:700;font-size:13px;margin-top:4px}
+@media(max-width:720px){.product .stock-line{text-align:left;font-size:12px}}
+.nail-only{display:none!important}.pf.is-nail .nail-only{display:grid!important}.pf.has-variants #stockField{display:none!important}
+.variant-editor-row{grid-template-columns:34px minmax(110px,1.2fr) minmax(110px,1.2fr) minmax(92px,.9fr) minmax(76px,.65fr) auto}.pf.is-nail .variant-editor-row{grid-template-columns:34px minmax(100px,1.2fr) minmax(100px,1.1fr) minmax(92px,.9fr) minmax(70px,.6fr) minmax(62px,.5fr) auto}
+.variant-move{grid-column:1;grid-row:1/span 2;align-self:center;display:grid;gap:6px}.variant-move button{width:34px;height:38px;border:1px solid var(--line);border-radius:4px;background:#fdf6f8;color:#8b3557;font-size:15px;line-height:1;cursor:pointer;padding:0}.variant-move button:hover:not(:disabled){background:#f3dfe6}.variant-move button:disabled{opacity:.3;cursor:default}.variant-editor-row .variant-row-bottom{grid-column:2/-1}
+@media(max-width:720px){.variant-editor-row,.pf.is-nail .variant-editor-row{grid-template-columns:34px repeat(2,minmax(0,1fr))}.variant-move{grid-row:1/span 4}}
 /* Larger product window and photo */
 .detail-dialog{width:min(1240px,calc(100% - 26px));max-height:calc(100dvh - 20px)}
 .detail-dialog #detailPhoto>.photo{width:100%;max-width:max(440px,calc(100dvh - 215px));margin:0 auto}
@@ -1537,7 +1545,7 @@ details.pf-section{display:block}details.pf-section>summary{display:flex;align-i
 </form></div></dialog>
 <dialog id="adminDialog" class="admin" aria-labelledby="adminHeading">
   <div class="dialog-head"><div><h2 id="adminHeading">Catalogue manager</h2><p class="quiet">Manage both shops in one place. Publish changes straight to GitHub.</p></div><div class="owner-admin-actions"><button class="btn btn-main btn-small" id="publishTop">Publish changes</button><button class="close" data-close="adminDialog" aria-label="Close catalogue manager">×</button></div></div>
-  <div class="admin-tabs"><button class="chip" data-admin-tab="dashboard" aria-pressed="false">Dashboard</button><button class="chip" data-admin-tab="products" aria-pressed="true">Products</button><button class="chip" data-admin-tab="collections" aria-pressed="false">Categories / subcategories</button><button class="chip" data-admin-tab="categories" aria-pressed="false">Filter options</button><button class="chip" data-admin-tab="descriptions" aria-pressed="false">Descriptions</button><button class="chip" data-admin-tab="promotions" aria-pressed="false">Promotions</button><button class="chip" data-admin-tab="pages" aria-pressed="false">Website pages</button><button class="chip" data-admin-tab="publish" aria-pressed="false">Preview &amp; publish</button></div>
+  <div class="admin-tabs"><button class="chip" data-admin-tab="dashboard" aria-pressed="false">Dashboard</button><button class="chip" data-admin-tab="products" aria-pressed="true">Products</button><button class="chip" data-admin-tab="collections" aria-pressed="false">Categories / subcategories</button><button class="chip" data-admin-tab="categories" aria-pressed="false">Filter options</button><button class="chip" data-admin-tab="descriptions" aria-pressed="false">Descriptions &amp; prices</button><button class="chip" data-admin-tab="promotions" aria-pressed="false">Promotions</button><button class="chip" data-admin-tab="pages" aria-pressed="false">Website pages</button><button class="chip" data-admin-tab="publish" aria-pressed="false">Preview &amp; publish</button></div>
   <div class="dialog-body"><div id="adminStatus" class="status hide" role="status"></div><div id="adminContent" class="admin-panel"></div></div>
 </dialog>
 
@@ -1570,9 +1578,11 @@ details.pf-section{display:block}details.pf-section>summary{display:flex;align-i
       <div class="admin-field pf-wide"><label for="productName">Product name *</label><input id="productName" required maxlength="120" placeholder="e.g. Positive Reminders"></div>
       <div class="admin-field"><label for="productSku">SKU</label><input id="productSku" maxlength="100" placeholder="e.g. 102 or 2.16"></div>
       <div class="admin-field"><label for="productPrice">Price (R) *</label><input id="productPrice" type="number" min="0" max="999999" step="0.01" required placeholder="150.00"></div>
+      <div class="admin-field nail-only" id="stockField"><label for="productStock">Stock available</label><input id="productStock" type="number" step="1" max="99999" min="0" placeholder="e.g. 12"></div>
       <div class="admin-field" id="printTypeField"><label for="productPrintType">Type of print</label><select id="productPrintType"></select></div>
     </div>
     <p class="quiet pf-hint">The shop shows the highest SKU first. If you add variations, each one has its own SKU and you can leave this SKU empty.</p>
+    <p class="quiet pf-hint nail-only" id="stockHint"></p>
   </section>
   <section class="pf-section"><h3><b>3</b> Description</h3>
     <div class="admin-field"><label for="descriptionPick">Use a saved description</label><select id="descriptionPick"></select></div>
@@ -3261,6 +3271,8 @@ const skuOrder=new Intl.Collator('en',{numeric:true}).compare;
 function sortSku(p){return p.variants.map(v=>v.sku).concat(p.variants.length?[]:p.sku).filter(Boolean).sort(skuOrder).pop()||p.sku}
 function highestSkuFirst(a,b){const x=sortSku(a),y=sortSku(b);return x&&y?skuOrder(y,x):x?-1:y?1:0}
 const STARTER_DESCRIPTIONS=[['d-glass-can-cup','Glass Can Cup','One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml'],['d-canvas-tote-bag','Canvas Tote Bag','Canvas Tote Bag'],['d-jute-tote-bag','Jute Tote Bag','Jute Tote Bag']].map(([id,title,text])=>({id,title,text}));
+const USUAL_PRICES={'glass-can-cups':150,'tote-bags/tote-bags':120,'tote-bags/jute-tote-bags':90,'tote-bags/drawstring-bags':40};
+const GIFT_SETS=[['d-gift-cup-tote','Gift Set: Glass Can Cup + Tote Bag','Gift Set with One Glass Can Cup and One Tote Bag',260],['d-gift-cup-tote-bookmark','Gift Set: Glass Can Cup + Tote Bag + Acrylic Bookmark','Gift Set with One Glass Can Cup, One Tote Bag and One Acrylic Bookmark',300]].map(([id,title,text,price])=>({id,title,text,price}));
 const STARTER_LINKS={'d-glass-can-cup':'glass-can-cups','d-canvas-tote-bag':'tote-bags/tote-bags','d-jute-tote-bag':'tote-bags/jute-tote-bags'};
 // Every subcategory, and every category without subcategories, has its own description.
 // New ones are added by themselves; "auto" remembers the text we filled in, so edited text is never replaced.
@@ -3280,9 +3292,12 @@ function syncDescriptions(list,collections){
  }
  return [...leaves.map(l=>linked.get(l.link)),...own];
 }
-function normalizeDescriptions(list,collections){
- const ids=new Set(),clean=(Array.isArray(list)?list:clone(STARTER_DESCRIPTIONS)).filter(d=>d&&safeId(d.id)&&!ids.has(d.id)&&typeof d.title==='string'&&d.title.trim()&&typeof d.text==='string'&&d.text.trim()&&ids.add(d.id)).map(d=>({id:d.id,title:d.title.trim().slice(0,120),text:d.text.trim().slice(0,2000),...(typeof d.link==='string'?{link:d.link}:{}),...(typeof d.auto==='string'?{auto:d.auto}:{})}));
- return syncDescriptions(clean,collections);
+function normalizeDescriptions(list,collections,priced){
+ const ids=new Set(),clean=(Array.isArray(list)?list:clone(STARTER_DESCRIPTIONS)).filter(d=>d&&safeId(d.id)&&!ids.has(d.id)&&typeof d.title==='string'&&d.title.trim()&&typeof d.text==='string'&&d.text.trim()&&ids.add(d.id)).map(d=>({id:d.id,title:d.title.trim().slice(0,120),text:d.text.trim().slice(0,2000),...(typeof d.link==='string'?{link:d.link}:{}),...(typeof d.auto==='string'?{auto:d.auto}:{}),...(typeof d.price==='number'&&validPrice(d.price)?{price:roundPrice(d.price)}:{})}));
+ const all=syncDescriptions(clean,collections);
+ // First time only: fill in the usual prices and add the gift sets.
+ if(!priced){for(const d of all)if(d.price===undefined&&USUAL_PRICES[d.link])d.price=USUAL_PRICES[d.link];for(const g of GIFT_SETS)if(!all.some(d=>d.id===g.id))all.push({...g})}
+ return all;
 }
 function normalizeCatalog(raw){
  if(!raw||!Array.isArray(raw.categories)||!Array.isArray(raw.products))throw Error('Catalogue must contain categories and products.');
@@ -3305,12 +3320,12 @@ function normalizeCatalog(raw){
    const n=v.name.trim(),lk=n.toLowerCase(),color=normalizeHex(v.color);
    if(variantNames.has(lk)||color===null||v.price!==null&&v.price!==undefined&&!validPrice(v.price))throw Error('Invalid or duplicate variation on '+p.name+'.');
    variantIds.add(v.id);variantNames.add(lk);
-   return {id:v.id,name:n,sku:typeof v.sku==='string'?v.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',color,price:v.price==null?null:roundPrice(v.price),image:validImage(v.image)?v.image:'',images:(Array.isArray(v.images)?v.images:[]).filter(validImage).slice(0,5),active:v.active!==false};
+   return {id:v.id,name:n,sku:typeof v.sku==='string'?v.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',color,price:v.price==null?null:roundPrice(v.price),image:validImage(v.image)?v.image:'',images:(Array.isArray(v.images)?v.images:[]).filter(validImage).slice(0,5),stock:p.department==='printing'?null:cleanStock(v.stock),active:v.active!==false};
   });
   const collectionId=defaultCollectionFor(p,collections),collection=collections.find(c=>c.id===collectionId);
-  return {id:p.id,name:p.name.trim().slice(0,120),sku:typeof p.sku==='string'?p.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',price:roundPrice(p.price),department:p.department,collectionId,subcategoryId:defaultSubcategoryFor(p,collection),printType:printTypeFor(p,collectionId),launchingSoon:p.launchingSoon===true,promotion:p.department==='printing'&&p.promotion===true,categories:[...new Set((Array.isArray(p.categories)?p.categories:[]).filter(c=>categories.includes(c)))],description:typeof p.description==='string'?p.description.slice(0,2000):'',image:validImage(p.image)?p.image:'',frontImage:validImage(p.frontImage)?p.frontImage:'',backImage:validImage(p.backImage)?p.backImage:'',active:p.active!==false,demo:p.demo===true,variantLabel:!isPressOnSize(p.department,p.variantLabel)&&typeof p.variantLabel==='string'&&p.variantLabel.trim()?p.variantLabel.trim().slice(0,60):'Colour',variants};
+  return {id:p.id,name:p.name.trim().slice(0,120),sku:typeof p.sku==='string'?p.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',price:roundPrice(p.price),department:p.department,collectionId,subcategoryId:defaultSubcategoryFor(p,collection),printType:printTypeFor(p,collectionId),stock:p.department==='printing'?null:cleanStock(p.stock),launchingSoon:p.launchingSoon===true,promotion:p.department==='printing'&&p.promotion===true,categories:[...new Set((Array.isArray(p.categories)?p.categories:[]).filter(c=>categories.includes(c)))],description:typeof p.description==='string'?p.description.slice(0,2000):'',image:validImage(p.image)?p.image:'',frontImage:validImage(p.frontImage)?p.frontImage:'',backImage:validImage(p.backImage)?p.backImage:'',active:p.active!==false,demo:p.demo===true,variantLabel:!isPressOnSize(p.department,p.variantLabel)&&typeof p.variantLabel==='string'&&p.variantLabel.trim()?p.variantLabel.trim().slice(0,60):'Colour',variants};
  });
- return {version:7,collections,promotionImage:validImage(raw.promotionImage)&&!raw.promotionImage.startsWith('demo:')?raw.promotionImage:'',revision:typeof raw.revision==='string'?raw.revision:'legacy',categories,pausedFilters:categories.filter(c=>Array.isArray(raw.pausedFilters)&&raw.pausedFilters.includes(c)),products,descriptions:normalizeDescriptions(raw.descriptions,collections),siteContent:normalizeSiteContent(raw.siteContent)};
+ return {version:7,collections,promotionImage:validImage(raw.promotionImage)&&!raw.promotionImage.startsWith('demo:')?raw.promotionImage:'',revision:typeof raw.revision==='string'?raw.revision:'legacy',categories,pausedFilters:categories.filter(c=>Array.isArray(raw.pausedFilters)&&raw.pausedFilters.includes(c)),products,descriptions:normalizeDescriptions(raw.descriptions,collections,raw.usualPrices===true),usualPrices:true,siteContent:normalizeSiteContent(raw.siteContent)};
 }
 let published=normalizeCatalog(JSON.parse($('embeddedCatalog').textContent));
 let draft=null,preview=false,page='home',department='printing',selectedCollection='',selectedSubcategory='',selectedAudience='',themes=new Set(),search='',sorting='default',delivery='',adminTab='products',editingId=null,editingImage='',editingExtraImages={front:'',back:''},editingExtraTokens={front:0,back:0},editingVariants=[],editingSession=0,imageBusy=0,selectedDetail=null,selectedVariant=null,selectedVariants=new Set(),selectedPhotoView='main',variantQuery='',draftNotice='';
@@ -3329,7 +3344,17 @@ const cents=(p,v)=>Math.round(variantPrice(p,v)*100);
 const format=n=>'R '+(n/100).toFixed(2);
 function priceRange(p){const vs=activeVariants(p),ps=vs.length?vs.map(v=>cents(p,v)):[cents(p)];return {min:Math.min(...ps),max:Math.max(...ps)}}
 function priceLabel(p){if(p.launchingSoon)return '';const {min,max}=priceRange(p);return (min!==max?'<small>From </small>':'')+format(min)}
-function canBuy(p){return !p.launchingSoon&&(!p.variants.length||activeVariants(p).length>0)}
+/* Nail It stock. The owner sets it in the admin and publishes it; orders never change it. Empty means it is not shown. */
+function cleanStock(n){return typeof n==='number'&&Number.isInteger(n)&&n>=0&&n<=99999?n:null}
+function stockOf(p,v){return p.department==='printing'||p.launchingSoon?null:cleanStock((v||p).stock)}
+function productStock(p){if(!p.variants.length)return stockOf(p);const all=activeVariants(p).map(v=>stockOf(p,v));return !all.length||all.includes(null)?null:all.reduce((a,b)=>a+b,0)}
+const soldOut=p=>productStock(p)===0;
+const stockText=n=>n===null?'':n?n+' in stock':'Out of stock';
+const stockLine=n=>n===null?'':'<div class="stock-line'+(n?'':' is-out')+'">'+stockText(n)+'</div>';
+const stockLimit=(p,v)=>stockOf(p,v)??Infinity;
+const stockRoom=(p,v)=>stockLimit(p,v)-(chosenBag()[lineKey(p.id,v?.id)]||0);
+function tellStock(p,v){const n=stockLimit(p,v),name=v?v.name:p.name,text=n?'Only '+n+' of '+name+' in stock.'+($('cartDialog').open?'':' You already have '+(chosenBag()[lineKey(p.id,v?.id)]||0)+' in your bag.'):name+' is out of stock.';if($('cartDialog').open)$('checkoutNote').textContent=text;else if($('detailDialog').open)$('detailOptionNote').textContent=text;else toast(text)}
+function canBuy(p){return !p.launchingSoon&&!soldOut(p)&&(!p.variants.length||activeVariants(p).length>0)}
 function firstVariantImage(p){return p.variants?.find(v=>v.active&&v.image)?.image||''}
 function photo(p,v,catalogue=source()){const image=v?.image||p.image||firstVariantImage(p)||(p.collectionId?subcategoryFor(p,catalogue)?.image||collectionFor(p,catalogue)?.image:'')||'',name=p.name+(v?' — '+v.name:'');if(/^demo:(?:[0-5]|gel|mug|apparel|water-bottles|gift-packs|kitchenware|baby|key-chains|stationery|button-pins|3d-prints|bags|mugs-new|bookmarks-new|book-accessories|sub-[a-z0-9-]+)$/.test(image))return '<div class="photo demo-'+image.slice(5)+'" role="img" aria-label="'+esc(name)+'"></div>';if(validImage(image))return '<div class="photo"><img loading="lazy" src="'+esc(assetSrc(image))+'" alt="'+esc(name)+'"></div>';return '<div class="photo"><div class="missing" aria-label="No product photo">♡</div></div>'}
 document.addEventListener('error',e=>{if(e.target.tagName==='IMG'&&e.target.closest('.photo'))e.target.parentElement.innerHTML='<div class="missing" aria-label="Photo unavailable">♡</div>'},true);
@@ -3527,8 +3552,8 @@ function updateShop(){
  $('productGrid').innerHTML=items.length?items.map((p,i)=>{
   const vs=activeVariants(p),has=p.variants.length>0;const badgeText=vs.length+' '+optionLabel(p.variantLabel,vs.length);const badge=has?'<span class="options-available">'+badgeText+' available</span>':'';
   
-  const action=p.launchingSoon?'<span class="launch-status">'+LAUNCH_MESSAGE+'</span>':!canBuy(p)?'<button class="add" disabled>Choose options</button>':has?'<button class="add" data-detail="'+esc(p.id)+'">Choose options</button>':'<button class="add" data-add="'+esc(p.id)+'">+ Add to bag</button>';
-  return '<article class="product" id="product-'+esc(p.id)+'" style="animation-delay:'+Math.min(i,9)*40+'ms"><button class="product-image-btn" data-detail="'+esc(p.id)+'" aria-label="View '+esc(p.name)+'">'+photo(p)+(p.demo?'<span class="image-caption">Sample</span>':!p.image&&!firstVariantImage(p)&&collectionFor(p)?.image?'<span class="image-caption">Illustration</span>':'')+'</button><div class="product-content"><div class="listing-meta"><div class="dept">'+esc(singular(subcategoryFor(p)?.name||collectionFor(p)?.name||DEPT[p.department]))+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div>'+(p.printType?'<span class="print-type">'+esc(p.printType)+'</span>':'')+'</div><button class="product-name" data-detail="'+esc(p.id)+'">'+esc(p.name)+'</button>'+(p.description?'<p class="product-description">'+esc(p.description)+'</p>':'')+(has?'<div class="options-line">'+swatchMarkup(p)+badge+'</div>':'')+'<div class="product-bottom"><span class="price">'+priceLabel(p)+'</span>'+action+'</div></div></article>';
+  const action=p.launchingSoon?'<span class="launch-status">'+LAUNCH_MESSAGE+'</span>':!canBuy(p)?'<button class="add" disabled>'+(soldOut(p)?'Out of stock':'Choose options')+'</button>':has?'<button class="add" data-detail="'+esc(p.id)+'">Choose options</button>':'<button class="add" data-add="'+esc(p.id)+'">+ Add to bag</button>';
+  return '<article class="product" id="product-'+esc(p.id)+'" style="animation-delay:'+Math.min(i,9)*40+'ms"><button class="product-image-btn" data-detail="'+esc(p.id)+'" aria-label="View '+esc(p.name)+'">'+photo(p)+(p.demo?'<span class="image-caption">Sample</span>':!p.image&&!firstVariantImage(p)&&collectionFor(p)?.image?'<span class="image-caption">Illustration</span>':'')+'</button><div class="product-content"><div class="listing-meta"><div class="dept">'+esc(singular(subcategoryFor(p)?.name||collectionFor(p)?.name||DEPT[p.department]))+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div>'+(p.printType?'<span class="print-type">'+esc(p.printType)+'</span>':'')+'</div><button class="product-name" data-detail="'+esc(p.id)+'">'+esc(p.name)+'</button>'+(p.description?'<p class="product-description">'+esc(p.description)+'</p>':'')+(has?'<div class="options-line">'+swatchMarkup(p)+badge+'</div>':'')+stockLine(productStock(p))+'<div class="product-bottom"><span class="price">'+priceLabel(p)+'</span>'+action+'</div></div></article>';
  }).join(''):(selectedCollection===PROMOTIONS&&!relevant.length?'<div class="empty launch-empty"><h3>New promotions coming soon</h3><p>Check back for our next special offer.</p></div>':!relevant.length?'<div class="empty launch-empty"><h3>'+LAUNCH_MESSAGE+'</h3></div>':'<div class="empty"><h3>No products found</h3><p>Try another theme or search term.</p><button class="btn btn-outline" data-reset>Clear filters</button></div>');
  updateBagCount();
 }
@@ -3569,16 +3594,23 @@ function selectProductPhoto(key){
 function openProduct(id,preselect=''){
  const p=productById(id);if(!p)return;selectedDetail=p.id;selectedPhotoView='main';selectedVariant=p.variants.find(v=>v.id===preselect&&v.active)?.id||null;selectedVariants=new Set(selectedVariant?[selectedVariant]:[]);variantQuery='';
  $('detailHeading').textContent=p.name;
- $('detailContent').innerHTML='<div class="detail-layout"><div class="detail-photo-gallery"><div id="detailPhoto" aria-live="polite"></div><div id="detailPhotoThumbs" class="product-photo-thumbs hide" role="group" aria-label="Product photo views"></div></div><div><div class="dept">'+esc(DEPT[p.department])+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div><h3>'+esc(p.name)+'</h3><div id="detailPrice" class="detail-price"></div><p class="detail-description">'+esc(p.description||'Contact us for more product details.')+'</p>'+(p.variants.length?'<div id="selectedOption" class="selected-option"></div>'+(p.variants.length>10?'<input type="search" id="variantSearch" class="search variant-search" placeholder="Search '+esc(p.variantLabel.toLowerCase())+' options…" aria-label="Search options">':'')+'<div id="variantChoices" class="variant-choice-grid'+(multiVariantProduct(p)?' multi-choice-grid':'')+'" aria-label="Product options"></div>':'')+'<button class="btn btn-main full detail-add" id="detailAdd">+ Add to bag</button><p class="detail-option-note" id="detailOptionNote"></p></div></div>';
+ $('detailContent').innerHTML='<div class="detail-layout"><div class="detail-photo-gallery"><div id="detailPhoto" aria-live="polite"></div><div id="detailPhotoThumbs" class="product-photo-thumbs hide" role="group" aria-label="Product photo views"></div></div><div><div class="dept">'+esc(DEPT[p.department])+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div><h3>'+esc(p.name)+'</h3><div id="detailPrice" class="detail-price"></div><div id="detailStock"></div><p class="detail-description">'+esc(p.description||'Contact us for more product details.')+'</p>'+(p.variants.length?'<div id="selectedOption" class="selected-option"></div>'+(p.variants.length>10?'<input type="search" id="variantSearch" class="search variant-search" placeholder="Search '+esc(p.variantLabel.toLowerCase())+' options…" aria-label="Search options">':'')+'<div id="variantChoices" class="variant-choice-grid'+(multiVariantProduct(p)?' multi-choice-grid':'')+'" aria-label="Product options"></div>':'')+'<button class="btn btn-main full detail-add" id="detailAdd">+ Add to bag</button><p class="detail-option-note" id="detailOptionNote" role="status"></p></div></div>';
  if($('variantSearch'))$('variantSearch').oninput=e=>{variantQuery=e.target.value.toLowerCase().trim();renderVariantChoices(p)};
- $('detailAdd').onclick=()=>{if((multiVariantProduct(p)?addSelectedVariants(p.id,[...selectedVariants]):addProduct(p.id,selectedVariant))){closeDialog('detailDialog')}};
+ $('detailAdd').onclick=()=>{if((multiVariantProduct(p)?addSelectedVariants(p.id,[...selectedVariants]):addProduct(p.id,selectedVariant))){if(p.variants.length)optionAdded(p);else closeDialog('detailDialog')}};
  renderDetailSelection(p);if(p.variants.length)renderVariantChoices(p);openDialog('detailDialog');
 }
 function renderVariantChoices(p){
  const v=activeVariants(p).filter(v=>!variantQuery||v.name.toLowerCase().includes(variantQuery));
- $('variantChoices').innerHTML=v.length?v.map(x=>'<button class="variant-choice" '+(!x.active?'disabled':'')+' aria-pressed="'+(variantIsSelected(p,x.id))+'" data-choose="'+esc(x.id)+'" title="'+esc(x.name)+'">'+(x.color?'<span class="variant-dot" style="--swatch:'+x.color+'"></span>':'')+'<span>'+esc(x.name)+'</span></button>').join(''):'<p class="quiet">No matching options.</p>';
+ $('variantChoices').innerHTML=v.length?v.map(x=>'<button class="variant-choice" '+(!x.active||stockOf(p,x)===0?'disabled':'')+' aria-pressed="'+(variantIsSelected(p,x.id))+'" data-choose="'+esc(x.id)+'" title="'+esc(x.name)+'">'+(x.color?'<span class="variant-dot" style="--swatch:'+x.color+'"></span>':'')+'<span>'+esc(x.name)+(stockOf(p,x)===null?'':'<span class="variant-stock">'+stockText(stockOf(p,x))+'</span>')+'</span></button>').join(''):'<p class="quiet">No matching options.</p>';
 }
-function multiVariantProduct(p){return p.department==='nailproduct'&&p.variants.length>0}
+// Products with options stay open after adding, so another option can be added.
+let addedTimer=0;
+function optionAdded(p){
+ const v=p.variants.find(v=>v.id===selectedVariant),b=$('detailAdd');clearTimeout(addedTimer);b.textContent='✓ Added to bag';
+ $('detailOptionNote').textContent=v.name+' is in your bag. Choose another option to add more, or close this window when you are done.';
+ addedTimer=setTimeout(()=>{if($('detailDialog').open&&b.isConnected&&b.textContent.startsWith('✓'))b.textContent='+ Add to bag'},1800);
+}
+function multiVariantProduct(){return false} // customers choose one option at a time, in both shops
 function variantIsSelected(p,id){return multiVariantProduct(p)?selectedVariants.has(id):selectedVariant===id}
 function selectedOptions(p){return activeVariants(p).filter(v=>selectedVariants.has(v.id))}
 function toggleProductVariant(p,id){
@@ -3595,6 +3627,7 @@ function renderDetailSelection(p){
  const v=p.variants.find(v=>v.id===selectedVariant&&v.active);
  const multi=multiVariantProduct(p),chosen=multi?selectedOptions(p):[];
  renderProductGallery(p,v);
+ $('detailStock').innerHTML=stockLine(v&&!multi?stockOf(p,v):productStock(p));
  $('detailPrice').innerHTML=multi&&chosen.length?format(chosen.reduce((sum,x)=>sum+cents(p,x),0))+' <small class="selected-price-label">selected total</small>':v?format(cents(p,v)):priceLabel(p);
  $('detailAdd').disabled=!canBuy(p)||!!p.variants.length&&(multi?!chosen.length:!v);
  if(p.launchingSoon){$('detailAdd').textContent=LAUNCH_MESSAGE;$('detailOptionNote').textContent='';if(p.variants.length)$('selectedOption').textContent=LAUNCH_MESSAGE;return;}
@@ -3604,7 +3637,7 @@ function renderDetailSelection(p){
   $('detailAdd').textContent=chosen.length?'+ Add '+chosen.length+' '+noun+(chosen.length===1?'':'s')+' to bag':'+ Add to bag';
   $('detailOptionNote').textContent='Tap options to select. Tap a selected option again to remove it. All selected options will be added together.';
  }else{
-  $('detailAdd').textContent='+ Add to bag';
+  $('detailAdd').textContent=soldOut(p)?'Out of stock':'+ Add to bag';
   if(p.variants.length){$('selectedOption').textContent=p.variantLabel+': '+(v?v.name:'Select an option');$('detailOptionNote').textContent=v?'Selected: '+v.name:canBuy(p)?'Select a '+p.variantLabel.toLowerCase()+' before adding.':'Choose an option.'}else $('detailOptionNote').textContent='';
  }
 }
@@ -3627,18 +3660,20 @@ $('customDesignAdd').onclick=addCustomDesign;
 function chosenBag(){return preview?previewBag:bag}
 function lineKey(id,vid){return vid?id+'::'+vid:id}
 function cartLines(){
- return Object.entries(chosenBag()).map(([key,qty])=>{const [id,vid]=key.split('::'),p=productById(id),v=p?.variants.find(x=>x.id===vid&&x.active);if(!p||!canBuy(p)||p.variants.length&&!v||!p.variants.length&&vid||qty<=0)return null;return {key,p,v,qty}}).filter(Boolean);
+ return Object.entries(chosenBag()).map(([key,qty])=>{const [id,vid]=key.split('::'),p=productById(id),v=p?.variants.find(x=>x.id===vid&&x.active);if(!p||p.launchingSoon||p.variants.length&&!v||!p.variants.length&&vid||qty<=0)return null;return {key,p,v,qty}}).filter(Boolean);
 }
 function updateBagCount(){$('bagCount').textContent=cartLines().reduce((sum,x)=>sum+x.qty,0)+Number(currentCustom().active)}
 function saveBag(){if(!preview)writeStore(KEY.cart,bag);updateBagCount();if($('cartDialog').open)renderCart()}
 function addProduct(id,vid=null){
  const p=productById(id);if(!p||!canBuy(p))return false;
  let v=null;if(p.variants.length){v=p.variants.find(x=>x.id===vid&&x.active);if(!v){openProduct(id);return false}}else if(vid)return false;
+ if(stockRoom(p,v)<1){tellStock(p,v);return false}
  const b=chosenBag(),key=lineKey(id,v?.id);b[key]=Math.min(999,(b[key]||0)+1);saveBag();bounceBag();toast(p.name+(v?' · '+v.name:'')+' added to bag');return true;
 }
 function addSelectedVariants(id,ids){
  const p=productById(id);if(!p||!multiVariantProduct(p)||!canBuy(p)||!Array.isArray(ids)||!ids.length)return false;
  const unique=[...new Set(ids)],choices=unique.map(vid=>activeVariants(p).find(v=>v.id===vid));if(choices.some(v=>!v))return false;
+ const short=choices.find(v=>stockRoom(p,v)<1);if(short){tellStock(p,short);return false}
  const b=chosenBag();for(const v of choices){const key=lineKey(id,v.id);b[key]=Math.min(999,(b[key]||0)+1)}
  saveBag();bounceBag();toast(choices.length+' option'+(choices.length===1?'':'s')+' added to bag');return true;
 }
@@ -3648,16 +3683,16 @@ function cartOrder(){
  if(custom.active){const item=custom.item==='__other__'?custom.other.trim():custom.item;list.push('• Custom design request: '+(item||'[choose product type]')+' — Price to be confirmed'+(custom.description.trim()?'\n  Design details: '+custom.description.trim():''))}
  const courier=delivery==='Locker'?'Locker delivery (R69–R119)':delivery==='Door delivery'?'Door delivery (R89–R186)':'[select courier option]';
  const message='Hello '+recipient+',\n\nI would like to order the following products please:\n\n'+list.join('\n')+'\n\n*Sub-Total:* '+format(total)+(custom.active?' (excluding custom design quote)':'')+'\n\n*Courier Option:* '+courier+'\n\nThank you!';
- return {lines,custom,recipient,phone,total,message,demo:preview||lines.some(({p})=>p.demo),hasItems:lines.length>0||custom.active,ready:(lines.length>0||custom.active)&&!!delivery&&customValid(custom)};
+ return {lines,custom,recipient,phone,total,message,demo:preview||lines.some(({p})=>p.demo),hasItems:lines.length>0||custom.active,short:lines.some(({p,v,qty})=>qty>stockLimit(p,v)),ready:(lines.length>0||custom.active)&&!lines.some(({p,v,qty})=>qty>stockLimit(p,v))&&!!delivery&&customValid(custom)};
 }
 function renderCheckoutState(){
  const o=cartOrder();$('cartSummary').classList.toggle('hide',!o.hasItems);$('cartTotal').textContent=format(o.total);$('recipient').textContent='Your order will go to '+o.recipient+'.';$('messagePreview').textContent=o.message;
  const link=$('checkoutButton');link.setAttribute('aria-disabled',String(!o.ready));if(o.ready)link.href='https://wa.me/'+o.phone+'?text='+encodeURIComponent(o.message);else link.removeAttribute('href');
  $('copyOrder').disabled=!o.ready;
- $('checkoutNote').textContent=!o.hasItems?'':!customValid(o.custom)?'Please select the custom product type and specify the item if Other is selected.':!delivery?'Choose a courier option to continue.':o.demo?'This is a sample or draft order. You can test the actual WhatsApp link; check the message before sending.':o.custom.active?'Custom design pricing will be confirmed separately.':'';
+ $('checkoutNote').textContent=!o.hasItems?'':o.short?'Some items are out of stock or have fewer left. Please change them to continue.':!customValid(o.custom)?'Please select the custom product type and specify the item if Other is selected.':!delivery?'Choose a courier option to continue.':o.demo?'This is a sample or draft order. You can test the actual WhatsApp link; check the message before sending.':o.custom.active?'Custom design pricing will be confirmed separately.':'';
 }
 function renderCart(){
- const o=cartOrder();$('cartItems').innerHTML=o.hasItems?o.lines.map(({key,p,v,qty})=>'<div class="cart-item">'+photo(p,v)+'<div><strong>'+esc(p.name)+'</strong><div class="quiet">'+esc(p.department==='printing'?'Rose Printing':'Nail It')+(v?' · '+esc(p.variantLabel)+': '+esc(v.name):'')+'</div><div class="item-cost">'+format(cents(p,v))+' each</div><div class="stepper"><button data-qty="'+esc(key)+'" data-delta="-1" aria-label="Decrease quantity">−</button><span>'+qty+'</span><button data-qty="'+esc(key)+'" data-delta="1" aria-label="Increase quantity">+</button></div></div><div style="text-align:right"><strong>'+format(cents(p,v)*qty)+'</strong><button class="remove" data-remove="'+esc(key)+'">Remove</button></div></div>').join('')+(o.custom.active?'<div class="custom-request-line"><div><strong>Custom design request</strong><p>Rose Printing · price to be confirmed</p></div><button class="remove" data-remove-custom>Remove</button></div>':''):'<div class="empty"><h3>Your bag is empty</h3><p>Find your favourites in either shop.</p><button class="btn btn-main" data-close="cartDialog">Continue shopping</button></div>';
+ const o=cartOrder();$('cartItems').innerHTML=o.hasItems?o.lines.map(({key,p,v,qty})=>'<div class="cart-item">'+photo(p,v)+'<div><strong>'+esc(p.name)+'</strong><div class="quiet">'+esc(p.department==='printing'?'Rose Printing':'Nail It')+(v?' · '+esc(p.variantLabel)+': '+esc(v.name):'')+'</div><div class="item-cost">'+format(cents(p,v))+' each</div>'+(qty>stockLimit(p,v)?'<div class="cart-short">'+(stockLimit(p,v)?'Only '+stockLimit(p,v)+' left. Please lower the quantity.':'Out of stock. Please remove this item.')+'</div>':'')+'<div class="stepper"><button data-qty="'+esc(key)+'" data-delta="-1" aria-label="Decrease quantity">−</button><span>'+qty+'</span><button data-qty="'+esc(key)+'" data-delta="1" aria-label="Increase quantity">+</button></div></div><div style="text-align:right"><strong>'+format(cents(p,v)*qty)+'</strong><button class="remove" data-remove="'+esc(key)+'">Remove</button></div></div>').join('')+(o.custom.active?'<div class="custom-request-line"><div><strong>Custom design request</strong><p>Rose Printing · price to be confirmed</p></div><button class="remove" data-remove-custom>Remove</button></div>':''):'<div class="empty"><h3>Your bag is empty</h3><p>Find your favourites in either shop.</p><button class="btn btn-main" data-close="cartDialog">Continue shopping</button></div>';
  $('customRequestFields').classList.toggle('hide',!o.custom.active);$('customItem').required=o.custom.active;$('customOther').required=o.custom.active&&o.custom.item==='__other__';
  if(o.custom.active){const options=customTypes();$('customItem').innerHTML='<option value="">Select a product type</option>'+options.map(t=>'<option value="'+esc(t)+'">'+esc(t)+'</option>').join('')+'<option value="__other__">Other</option>';$('customItem').value=o.custom.item;$('customOther').value=o.custom.other;$('customDescription').value=o.custom.description;$('customOtherField').classList.toggle('hide',o.custom.item!=='__other__');}
  renderCheckoutState();
@@ -3677,7 +3712,7 @@ document.addEventListener('click',e=>{
  const c=e.target.closest('[data-choose]');if(c&&selectedDetail){const p=productById(selectedDetail);if(p)toggleProductVariant(p,c.dataset.choose)}
  const cr=e.target.closest('[data-remove-custom]');if(cr){const c=currentCustom();Object.assign(c,cleanCustom(null));saveCustom();renderCart();return}
  const r=e.target.closest('[data-remove]');if(r){delete chosenBag()[r.dataset.remove];saveBag()}
- const q=e.target.closest('[data-qty]');if(q){const b=chosenBag(),key=q.dataset.qty;if(b[key]){b[key]=Math.min(999,b[key]+Number(q.dataset.delta));if(b[key]<=0)delete b[key];saveBag()}}
+ const q=e.target.closest('[data-qty]');if(q){const b=chosenBag(),key=q.dataset.qty;if(b[key]){const line=cartLines().find(x=>x.key===key);if(Number(q.dataset.delta)>0&&line&&stockRoom(line.p,line.v)<1){tellStock(line.p,line.v);return}b[key]=Math.min(999,b[key]+Number(q.dataset.delta));if(b[key]<=0)delete b[key];saveBag()}}
 });
 
 // Catalogue drafts are kept locally. IndexedDB handles image-heavy catalogues; localStorage is a fallback.
@@ -3858,10 +3893,11 @@ function productGroups(){
  });
 }
 function groupCard(g){return '<button type="button" class="group-card" data-group="'+esc(g.key)+'">'+photo({image:g.image,name:g.name})+'<span class="group-card-text">'+(g.parent?'<small>'+esc(g.parent)+'</small>':'')+'<strong>'+esc(g.name)+'</strong><span>'+g.count+' '+(g.count===1?'product':'products')+'</span></span></button>'}
+function tileStock(p){if(p.department==='printing')return '';const n=productStock(p);return '<div class="tile-line">'+(n===null?'<span>No stock filled in</span>':'<span class="'+(n?'tile-stock':'tile-missing')+'">'+stockText(n)+'</span>')+'</div>'}
 function canPreview(p){const before=heldPreviewId;heldPreviewId=p.id;const ok=productVisible(p,draft);heldPreviewId=before;return ok}
 function productTile(p){
  const held=holdsOn(p,draft),shown=canPreview(p),flags=[held.length?'On hold: '+esc(held.join(', ')):'',p.active&&!shown?'Category hidden':!p.active?'Hidden':'',p.promotion?'Promotion':'',p.launchingSoon?'Launching soon':'',p.demo?'Sample':''].filter(Boolean),sku=p.variants.length?p.variants.map(v=>v.sku).filter(Boolean).sort(skuOrder).reverse().join(', '):p.sku;
- return '<article class="product-tile">'+photo(p,null,draft)+'<div class="tile-main"><h4>'+esc(p.name)+'</h4><div class="tile-line"><span class="'+(sku?'':'tile-missing')+'">'+(sku?'SKU '+esc(sku):'No SKU')+'</span><strong>'+(p.launchingSoon?'–':priceLabel(p))+'</strong></div><div class="tile-tags">'+flags.map(f=>'<span class="tile-flag">'+f+'</span>').join('')+p.categories.map(c=>'<span class="tiny-tag">'+esc(c)+'</span>').join('')+'</div></div><div class="tile-actions"><button class="btn btn-outline btn-small" data-edit="'+esc(p.id)+'">Edit</button><details class="tile-menu"><summary aria-label="More actions for '+esc(p.name)+'">⋯</summary><div><button data-preview-product="'+esc(p.id)+'" '+(!shown?'disabled':'')+'>Preview</button><button data-toggle="'+esc(p.id)+'">'+(p.active?'Hide':'Show')+'</button><button class="tile-delete" data-delete="'+esc(p.id)+'">Delete</button></div></details></div></article>';
+ return '<article class="product-tile">'+photo(p,null,draft)+'<div class="tile-main"><h4>'+esc(p.name)+'</h4><div class="tile-line"><span class="'+(sku?'':'tile-missing')+'">'+(sku?'SKU '+esc(sku):'No SKU')+'</span><strong>'+(p.launchingSoon?'–':priceLabel(p))+'</strong></div>'+tileStock(p)+'<div class="tile-tags">'+flags.map(f=>'<span class="tile-flag">'+f+'</span>').join('')+p.categories.map(c=>'<span class="tiny-tag">'+esc(c)+'</span>').join('')+'</div></div><div class="tile-actions"><button class="btn btn-outline btn-small" data-edit="'+esc(p.id)+'">Edit</button><details class="tile-menu"><summary aria-label="More actions for '+esc(p.name)+'">⋯</summary><div><button data-preview-product="'+esc(p.id)+'" '+(!shown?'disabled':'')+'>Preview</button><button data-toggle="'+esc(p.id)+'">'+(p.active?'Hide':'Show')+'</button><button class="tile-delete" data-delete="'+esc(p.id)+'">Delete</button></div></details></div></article>';
 }
 function renderProductsAdmin(){
  const area=$('adminContent');
@@ -4222,7 +4258,7 @@ function updateSubcategorySelect(selected=''){
 }
 function updateCollectionSelect(selected='',sub=''){const dept=$('productDepartment').value,choices=draft.collections.filter(c=>c.department===dept);$('productCollection').innerHTML=choices.map(c=>'<option value="'+esc(c.id)+'">'+esc(c.name)+(c.active?'':' (hidden)')+'</option>').join('');$('productCollection').value=choices.some(c=>c.id===selected)?selected:(choices[0]?.id||'');updateSubcategorySelect(sub);applyPrintDefault();}
 function updatePromotionEditor(){const print=$('productDepartment').value==='printing';$('promotionField').classList.toggle('hide',!print);$('productPromotion').disabled=!print;if(!print)$('productPromotion').checked=false;}
-$('productDepartment').addEventListener('change',()=>{updateCollectionSelect();updatePromotionEditor();applyDescriptionDefault()});
+$('productDepartment').addEventListener('change',()=>{showStockState();updateCollectionSelect();updatePromotionEditor();applyDescriptionDefault()});
 $('productCollection').addEventListener('change',()=>{updateSubcategorySelect();applyPrintDefault();applyDescriptionDefault()});
 $('productSubcategory').addEventListener('change',()=>applyDescriptionDefault());
 $('quickNewCategory').onclick=()=>openTaxonomy('category','', '',true);
@@ -4231,6 +4267,13 @@ function renderEditorTags(selected=[]){$('editorTags').innerHTML=draft.categorie
 $('quickAddFilter').onclick=()=>{const name=$('quickFilterName').value.trim();if(!name||name.length>80){editorMessage('Enter a filter name under 80 characters.');return}const selected=[...$('editorTags').querySelectorAll('input:checked')].map(x=>x.value);let existing=draft.categories.find(x=>x.toLowerCase()===name.toLowerCase());if(!existing){draft.categories.push(name);existing=name;draftSaved('Filter option added.')}renderEditorTags([...selected,existing]);$('quickFilterName').value='';editorMessage('Filter option selected.')};
 function updateLaunchEditor(){$('productPrice').required=!$('productLaunchingSoon').checked}
 $('productLaunchingSoon').onchange=updateLaunchEditor;
+/* Usual prices: fill in with the category or description, until you type your own price. */
+let priceAuto=false;
+function applyUsualPrice(d){if(priceAuto)$('productPrice').value=typeof d?.price==='number'?d.price:''}
+$('productPrice').addEventListener('input',e=>{priceAuto=e.target.value===''});
+/* Nail It stock on the product form */
+function showStockState(){const form=$('productForm');form.classList.toggle('is-nail',$('productDepartment').value!=='printing');form.classList.toggle('has-variants',editingVariants.length>0);$('stockHint').textContent=(editingVariants.length?'Fill in the stock for each variation below.':'Leave the stock empty if you don’t want to show it.')+' You update stock yourself: orders don’t change it. Publish to show it on the website.'}
+function readStock(value,name=''){const text=String(value??'').trim();if(text==='')return null;const n=cleanStock(Number(text));if(n===null)throw Error('Stock must be a whole number, like 0 or 12'+(name?' (“'+name+'”)':'')+'.');return n}
 /* Type of print, saved descriptions and quick repeat entry on the product form */
 let printTypeTouched=false;
 function applyPrintDefault(){
@@ -4255,14 +4298,14 @@ function renderDescriptionPick(){
 function applyDescriptionDefault(){
  const now=$('productDescription').value.trim();descriptionGroups();
  if(!now||draft.descriptions.some(d=>d.text===now))$('productDescription').value=draft.descriptions.find(d=>d.link===formLink())?.text||'';
- renderDescriptionPick();
+ applyUsualPrice(draft.descriptions.find(d=>d.link===formLink()));renderDescriptionPick();
 }
 $('descriptionPick').addEventListener('change',e=>{
  const now=$('productDescription').value.trim(),saved=draft.descriptions.some(x=>x.text===now);
  if(e.target.value==='+new'){if(saved)$('productDescription').value='';$('descriptionSaveBox').open=true;$('productDescription').focus();return}
  const d=draft.descriptions.find(x=>x.id===e.target.value);if(!d)return;
  if(now&&!saved&&!confirm('Replace the description you typed with “'+d.title+'”?')){renderDescriptionPick();return}
- $('productDescription').value=d.text;
+ $('productDescription').value=d.text;applyUsualPrice(d);
 });
 $('productDescription').addEventListener('input',()=>{if($('descriptionPick').value!=='+new')$('descriptionPick').value=matchDescription($('productDescription').value.trim())?.id||''});
 function checkDescription(title,text,id=''){
@@ -4277,15 +4320,17 @@ $('descriptionSave').onclick=()=>{
 };
 $('descriptionHeading').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('descriptionSave').click()}});
 function setupProductForm(p){
+ priceAuto=!p;$('productStock').value=cleanStock(p?.stock)??'';
  printTypeTouched=false;applyPrintDefault();if(p)$('productPrintType').value=p.printType;
  if(p)renderDescriptionPick();else applyDescriptionDefault();$('descriptionHeading').value='';$('nextNote').classList.add('hide');$('saveProductNext').disabled=false;
  $('productForm').querySelectorAll('details').forEach(d=>d.open=false);
  $('variationSection').open=!!p?.variants.length;$('moreOptions').open=!!(p&&(p.promotion||p.launchingSoon||p.demo));
+ showStockState();
 }
 function addNextProduct(last){
  editProduct(null);
  $('productDepartment').value=last.department;updateCollectionSelect(last.collectionId,last.subcategoryId);updatePromotionEditor();
- $('productPrintType').value=last.printType;$('productPrice').value=last.price;$('productDescription').value=last.description;renderDescriptionPick();
+ $('productPrintType').value=last.printType;$('productPrice').value=last.price;priceAuto=true;showStockState();$('productDescription').value=last.description;renderDescriptionPick();
  $('nextNote').classList.remove('hide');$('productEditor').scrollTop=0;$('productName').focus({preventScroll:true});
 }
 /* Descriptions tab */
@@ -4293,12 +4338,12 @@ let editingDescription='',lastDescription='';
 function renderDescriptionsAdmin(){
  const d=draft.descriptions.find(x=>x.id===editingDescription);if(!d)editingDescription='';
  const groups=descriptionGroups(),used=x=>draft.products.filter(p=>p.description===x.text).length,openGroup=groups.find(g=>g.items.some(x=>x.id===(editingDescription||lastDescription)))?.name;
- $('adminContent').innerHTML='<h3 class="admin-title">Saved descriptions</h3><p class="admin-tip">Every category and subcategory has its own description here, and new ones are added by themselves. Edit the text once, and it fills in when you add a product. Customers never see the headings.</p><form id="descForm" class="admin-form admin-box"><div class="admin-field"><label for="descTitle">Heading</label><input id="descTitle" maxlength="80" required placeholder="e.g. Glass Can Cup"></div><div class="admin-field"><label for="descText">Description</label><textarea id="descText" rows="3" maxlength="2000" required placeholder="e.g. One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml"></textarea></div><div class="admin-actions"><button class="btn btn-main" type="submit">'+(d?'Save changes':'+ Add description')+'</button>'+(d?'<button class="btn btn-outline" type="button" data-desc-cancel>Cancel</button>':'')+'</div></form>'+groups.map(g=>'<details class="desc-group"'+(g.items.some(x=>used(x))||g.items.some(x=>!x.link)||openGroup===g.name?' open':'')+'><summary>'+esc(g.name)+' <span>('+g.items.length+')</span></summary><div class="admin-list">'+g.items.map(x=>{const n=used(x);return '<div class="admin-row desc-row"><div><h4>'+esc(x.title)+'</h4><div class="desc-text">'+esc(x.text)+'</div><div class="quiet">Used on '+n+' '+(n===1?'product':'products')+'</div></div><div class="admin-actions"><button class="btn btn-outline btn-small" data-desc-edit="'+esc(x.id)+'">Edit</button>'+(x.link?'':'<button class="btn btn-danger btn-small" data-desc-delete="'+esc(x.id)+'">Delete</button>')+'</div></div>'}).join('')+'</div></details>').join('');
- $('descTitle').value=d?.title||'';$('descText').value=d?.text||'';
+ $('adminContent').innerHTML='<h3 class="admin-title">Descriptions and usual prices</h3><p class="admin-tip">Every category and subcategory has its own description and usual price here, and new ones are added by themselves. Both fill in when you add a product, and you can still change them there. Changing a usual price doesn’t change products you already have. Customers never see the headings.</p><form id="descForm" class="admin-form admin-box"><div class="admin-field"><label for="descTitle">Heading</label><input id="descTitle" maxlength="80" required placeholder="e.g. Glass Can Cup"></div><div class="admin-field"><label for="descText">Description</label><textarea id="descText" rows="3" maxlength="2000" required placeholder="e.g. One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml"></textarea></div><div class="admin-field"><label for="descPrice">Usual price in R (optional)</label><input id="descPrice" type="number" min="0" max="999999" step="0.01" placeholder="e.g. 150"></div><div class="admin-actions"><button class="btn btn-main" type="submit">'+(d?'Save changes':'+ Add description')+'</button>'+(d?'<button class="btn btn-outline" type="button" data-desc-cancel>Cancel</button>':'')+'</div></form>'+groups.map(g=>'<details class="desc-group"'+(g.items.some(x=>used(x))||g.items.some(x=>!x.link)||openGroup===g.name?' open':'')+'><summary>'+esc(g.name)+' <span>('+g.items.length+')</span></summary><div class="admin-list">'+g.items.map(x=>{const n=used(x);return '<div class="admin-row desc-row"><div><h4>'+esc(x.title)+'</h4><div class="desc-text">'+esc(x.text)+'</div><div class="quiet">'+(x.price===undefined?'No usual price':'<b>'+rand(x.price)+'</b>')+' · Used on '+n+' '+(n===1?'product':'products')+'</div></div><div class="admin-actions"><button class="btn btn-outline btn-small" data-desc-edit="'+esc(x.id)+'">Edit</button>'+(x.link?'':'<button class="btn btn-danger btn-small" data-desc-delete="'+esc(x.id)+'">Delete</button>')+'</div></div>'}).join('')+'</div></details>').join('');
+ $('descTitle').value=d?.title||'';$('descText').value=d?.text||'';$('descPrice').value=d?.price??'';
  $('descForm').onsubmit=e=>{e.preventDefault();
-  try{const title=$('descTitle').value.trim(),text=$('descText').value.trim();checkDescription(title,text,editingDescription);let extra='';
-   if(d){const using=draft.products.filter(p=>p.description===d.text);if(text!==d.text&&using.length&&confirm('Also update the '+using.length+' '+(using.length===1?'product':'products')+' using this description?')){using.forEach(p=>p.description=text);extra=' '+using.length+' '+(using.length===1?'product':'products')+' updated.'}d.title=title;d.text=text}
-   else draft.descriptions.push({id:uid('d'),title,text});
+  try{const title=$('descTitle').value.trim(),text=$('descText').value.trim();checkDescription(title,text,editingDescription);let extra='';const priceText=$('descPrice').value.trim(),price=priceText===''?undefined:roundPrice(Number(priceText));if(price!==undefined&&!validPrice(price))throw Error('Enter a valid price.');
+   if(d){const using=draft.products.filter(p=>p.description===d.text);if(text!==d.text&&using.length&&confirm('Also update the '+using.length+' '+(using.length===1?'product':'products')+' using this description?')){using.forEach(p=>p.description=text);extra=' '+using.length+' '+(using.length===1?'product':'products')+' updated.'}d.title=title;d.text=text;if(price===undefined)delete d.price;else d.price=price}
+   else draft.descriptions.push({id:uid('d'),title,text,...(price===undefined?{}:{price})});
    lastDescription=editingDescription;editingDescription='';renderAdmin('descriptions');draftSaved('Description saved.'+extra);
   }catch(err){status(err.message,true)}};
 }
@@ -4375,10 +4420,11 @@ function variantPhotoStrip(v){
 }
 function renderVariantEditor(){
  $('variantCount').textContent=editingVariants.length+' '+(editingVariants.length===1?'variant':'variants');$('clearVariants').classList.toggle('hide',!editingVariants.length);
- $('variantEditorList').innerHTML=editingVariants.length?editingVariants.map(v=>{
+ $('variantEditorList').innerHTML=editingVariants.length?editingVariants.map((v,i)=>{
   const color=normalizeHex(v.color)||'#d9d9d9';
-  return '<div class="variant-editor-row" data-variant-row="'+esc(v.id)+'"><div class="admin-field"><label>Option name</label><input data-field="name" aria-label="Option name" maxlength="80" value="'+esc(v.name)+'" placeholder="e.g. Shade 01"></div><div class="admin-field"><label>SKU (required)</label><input data-field="sku" aria-label="Option SKU" aria-required="true" maxlength="100" value="'+esc(v.sku||'')+'" placeholder="e.g. RP-001-PINK"></div><div class="admin-field"><label>Hex colour (optional)</label><div class="variant-colour-box"><span class="variant-color-preview" style="--swatch:'+color+'"></span><input data-field="color" aria-label="Swatch hex colour" value="'+esc(v.color)+'" placeholder="#fd6698" maxlength="7"></div></div><div class="admin-field"><label>Price override</label><input data-field="price" aria-label="Variant price, blank uses base price" type="number" min="0" max="999999" step="0.01" value="'+esc(v.price)+'" placeholder="Base price"></div><button type="button" class="btn btn-danger btn-small" data-variant-remove="'+esc(v.id)+'">Remove</button><div class="variant-row-bottom">'+variantPhotoStrip(v)+'<label class="check-label"><input type="checkbox" data-field="active" '+(v.active?'checked':'')+'> Display option</label></div></div>';
+  return '<div class="variant-editor-row" data-variant-row="'+esc(v.id)+'"><div class="variant-move"><button type="button" data-variant-move="-1" aria-label="Move '+esc(v.name||'option')+' up" title="Move up" '+(i?'':'disabled')+'>▲</button><button type="button" data-variant-move="1" aria-label="Move '+esc(v.name||'option')+' down" title="Move down" '+(i<editingVariants.length-1?'':'disabled')+'>▼</button></div><div class="admin-field"><label>Option name</label><input data-field="name" aria-label="Option name" maxlength="80" value="'+esc(v.name)+'" placeholder="e.g. Shade 01"></div><div class="admin-field"><label>SKU (required)</label><input data-field="sku" aria-label="Option SKU" aria-required="true" maxlength="100" value="'+esc(v.sku||'')+'" placeholder="e.g. RP-001-PINK"></div><div class="admin-field"><label>Hex colour (optional)</label><div class="variant-colour-box"><span class="variant-color-preview" style="--swatch:'+color+'"></span><input data-field="color" aria-label="Swatch hex colour" value="'+esc(v.color)+'" placeholder="#fd6698" maxlength="7"></div></div><div class="admin-field"><label>Price override</label><input data-field="price" aria-label="Variant price, blank uses base price" type="number" min="0" max="999999" step="0.01" value="'+esc(v.price)+'" placeholder="Base price"></div><div class="admin-field nail-only"><label>Stock</label><input data-field="stock" aria-label="Stock available" type="number" min="0" step="1" max="99999" value="'+esc(v.stock??'')+'"></div><button type="button" class="btn btn-danger btn-small" data-variant-remove="'+esc(v.id)+'">Remove</button><div class="variant-row-bottom">'+variantPhotoStrip(v)+'<label class="check-label"><input type="checkbox" data-field="active" '+(v.active?'checked':'')+'> Display option</label></div></div>';
  }).join(''):'<p class="quiet">No variants yet. This product will be added directly to the bag.</p>';
+ showStockState();
 }
 $('addVariant').onclick=()=>{if(editingVariants.length>=500){editorMessage('Maximum 500 options per product.');return}editingVariants.push(newVariant());renderVariantEditor();$('variantEditorList').lastElementChild?.scrollIntoView({block:'nearest'});$('variantEditorList').lastElementChild?.querySelector('input')?.focus()};
 $('clearVariants').onclick=()=>{if(confirm('Remove all variants from this product?')){editingVariants=[];renderVariantEditor()}};
@@ -4395,7 +4441,9 @@ $('variantEditorList').addEventListener('change',async e=>{
  catch(err){error='Variation photo failed: '+err.message}
  finally{if(session===editingSession)renderVariantEditor();finishImage(session,error)}
 });
-$('variantEditorList').addEventListener('click',e=>{const r=e.target.closest('[data-variant-remove]');if(r){editingVariants=editingVariants.filter(v=>v.id!==r.dataset.variantRemove);renderVariantEditor()}const x=e.target.closest('[data-photo-remove],[data-photo-main]');if(x){const v=editingVariants.find(v=>v.id===x.closest('[data-variant-row]').dataset.variantRow);if(!v)return;const list=variantPhotos(v),n=Number(x.dataset.photoRemove??x.dataset.photoMain),[one]=list.splice(n,1);if(x.dataset.photoMain!==undefined)list.unshift(one);setVariantPhotos(v,list);renderVariantEditor()}});
+$('variantEditorList').addEventListener('click',e=>{
+ const mv=e.target.closest('[data-variant-move]');if(mv){const id=mv.closest('[data-variant-row]').dataset.variantRow,from=editingVariants.findIndex(v=>v.id===id),step=Number(mv.dataset.variantMove),to=from+step;if(from<0||to<0||to>=editingVariants.length)return;const top=mv.getBoundingClientRect().top;[editingVariants[from],editingVariants[to]]=[editingVariants[to],editingVariants[from]];renderVariantEditor();const row=$('variantEditorList').children[to],same=row.querySelector('[data-variant-move="'+step+'"]'),b=same.disabled?row.querySelector('[data-variant-move="'+(-step)+'"]'):same;$('productEditor').scrollTop+=b.getBoundingClientRect().top-top;b.focus({preventScroll:true});return}
+ const r=e.target.closest('[data-variant-remove]');if(r){editingVariants=editingVariants.filter(v=>v.id!==r.dataset.variantRemove);renderVariantEditor()}const x=e.target.closest('[data-photo-remove],[data-photo-main]');if(x){const v=editingVariants.find(v=>v.id===x.closest('[data-variant-row]').dataset.variantRow);if(!v)return;const list=variantPhotos(v),n=Number(x.dataset.photoRemove??x.dataset.photoMain),[one]=list.splice(n,1);if(x.dataset.photoMain!==undefined)list.unshift(one);setVariantPhotos(v,list);renderVariantEditor()}});
 function skuOwner(sku,productId){
  const key=sku.toLowerCase();
  for(const p of draft.products){if(p.id===productId)continue;if((p.sku||'').toLowerCase()===key&&!p.variants.length)return p.name;const v=p.variants.find(v=>(v.sku||'').toLowerCase()===key);if(v)return p.name+' ('+v.name+')'}
@@ -4413,7 +4461,7 @@ function finalVariants(variants){const names=new Set(),ids=new Set(),skus=new Se
  if(!sku)throw variantError('Add a SKU for the variation “'+name+'”. Every variation needs its own SKU.',v,'sku');
  if(skus.has(sku.toLowerCase()))throw variantError('SKU '+sku+' is used twice. “'+name+'” needs its own SKU.',v,'sku');
  const owner=skuOwner(sku,editingId);if(owner)throw variantError('SKU '+sku+' is already used by '+owner+'. “'+name+'” needs its own SKU.',v,'sku');
- skus.add(sku.toLowerCase());names.add(name.toLowerCase());ids.add(v.id);return {id:v.id,name,sku,color,price:price===''?null:roundPrice(Number(price)),image:v.image||'',images:(v.images||[]).slice(0,MAX_VARIANT_PHOTOS-1),active:v.active!==false};
+ skus.add(sku.toLowerCase());names.add(name.toLowerCase());ids.add(v.id);return {id:v.id,name,sku,color,price:price===''?null:roundPrice(Number(price)),image:v.image||'',images:(v.images||[]).slice(0,MAX_VARIANT_PHOTOS-1),stock:$('productDepartment').value==='printing'?null:readStock(v.stock,name),active:v.active!==false};
 })}
 $('productForm').onsubmit=e=>{
  e.preventDefault();if(!OWNER_LOCAL||!ownerUnlocked||!draft||imageBusy)return;
@@ -4424,7 +4472,7 @@ $('productForm').onsubmit=e=>{
   const variants=finalVariants(editingVariants),variantLabel=$('variantLabel').value.trim()||'Colour',id=editingId||uid('p');
   const collectionId=$('productCollection').value,department=$('productDepartment').value;if(!draft.collections.some(c=>c.id===collectionId&&c.department===department))throw Error('Choose a valid product collection.');if(variants.length&&isPressOnSize(department,variantLabel))throw Error('Ready-made press-on sets cannot have size options. List each finished set as a separate product.');
   const subcategoryId=$('productSubcategory').value;if(subcategoryId&&!categoryById(collectionId,draft).subcategories.some(s=>s.id===subcategoryId))throw Error('Choose a valid subcategory.');
-  const p={id,name,sku:$('productSku').value.replace(/[\r\n]/g,' ').trim().slice(0,100),price:roundPrice(price),printType:department==='printing'?$('productPrintType').value:'',launchingSoon,department,collectionId,subcategoryId,promotion:department==='printing'&&$('productPromotion').checked,categories:[...$('editorTags').querySelectorAll('input:checked')].map(x=>x.value),description:$('productDescription').value.trim(),image:url||editingImage,frontImage,backImage,active:$('productActive').checked,demo:$('productDemo').checked,variantLabel,variants};
+  const p={id,name,sku:$('productSku').value.replace(/[\r\n]/g,' ').trim().slice(0,100),price:roundPrice(price),printType:department==='printing'?$('productPrintType').value:'',launchingSoon,department,collectionId,subcategoryId,stock:department==='printing'||variants.length?null:readStock($('productStock').value),promotion:department==='printing'&&$('productPromotion').checked,categories:[...$('editorTags').querySelectorAll('input:checked')].map(x=>x.value),description:$('productDescription').value.trim(),image:url||editingImage,frontImage,backImage,active:$('productActive').checked,demo:$('productDemo').checked,variantLabel,variants};
   const i=draft.products.findIndex(x=>x.id===id);if(i>=0)draft.products[i]=p;else draft.products.push(p);
   if(i<0){adminQuery='';adminPromos=false}if(i<0||adminGroup)adminGroup=groupKey(p);
   closeDialog('productEditor');renderAdmin('products');
