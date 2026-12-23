@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b1ef6db5-d138-4f9c-b0fb-3fc11307fe02",
+  "revision": "release-48e5d395-ce11-43d1-84e3-4a9f3f1f8fbe",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1931,6 +1931,78 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-935a8f3e-2352-4a54-9728-e14dd46d09f4",
+      "name": "2 Tone Cuticle Oil",
+      "sku": "",
+      "price": 40,
+      "department": "nailproduct",
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-nail-care-removers",
+      "printType": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "30ml 2 Tone Cuticle Oil",
+      "image": "catalogue-images/642e8b65475cf1e34ed6cbe23625cc4b623e01de.webp",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-6bff34b3-2e7f-47f5-b4cf-7120ae9c181f",
+          "name": "Blue & Yellow",
+          "sku": "B&Y",
+          "color": "#a2cce3",
+          "price": null,
+          "image": "catalogue-images/d8e6d7ed79dcab51d259350f24d6bae24deef321.webp",
+          "images": [],
+          "active": true
+        },
+        {
+          "id": "v-815807f8-c00c-467b-9bda-fa471cfac436",
+          "name": "Red & Yellow",
+          "sku": "R&Y",
+          "color": "#f54937",
+          "price": null,
+          "image": "catalogue-images/052ac8cd3773a852bef69899149fb2839170b4f7.webp",
+          "images": [],
+          "active": true
+        },
+        {
+          "id": "v-070a3b11-a518-463a-9ea3-01ebcb14269b",
+          "name": "Purple & Yellow",
+          "sku": "P&Y",
+          "color": "#b68ac8",
+          "price": null,
+          "image": "catalogue-images/a74087d10b2411f771100221aecd26a8c53e9e25.webp",
+          "images": [],
+          "active": true
+        },
+        {
+          "id": "v-156c1604-9bc3-4435-86a2-41db0b79ce1a",
+          "name": "Orange & Yellow",
+          "sku": "O&Y",
+          "color": "#efa468",
+          "price": null,
+          "image": "catalogue-images/f0f2ab691264ac51ccb78b5c6aa0c02259c7ce6a.webp",
+          "images": [],
+          "active": true
+        },
+        {
+          "id": "v-cb98f8d9-c841-4b81-af55-4b6e7f76cd7a",
+          "name": "Blue & Orange",
+          "sku": "B&O",
+          "color": "#8eb8cd",
+          "price": null,
+          "image": "catalogue-images/663234affdb0ed0bb45a149a6da75781c9c25e4b.webp",
+          "images": [],
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
