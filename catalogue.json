@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-bd75cd70-3309-41d5-9261-fd723ec2040d",
+  "revision": "release-6175ba98-1ebf-4414-b687-950882efb712",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -449,6 +449,9 @@
     "Girl",
     "Boy",
     "English",
+    "Christmas"
+  ],
+  "pausedFilters": [
     "Christmas"
   ],
   "products": [
@@ -511,6 +514,7 @@
           "color": "#fee161",
           "price": 150,
           "image": "catalogue-images/280c8cb2198c24d93e85354663ed58773fe9cc4c.png",
+          "images": [],
           "active": true
         },
         {
@@ -520,6 +524,7 @@
           "color": "#f63c86",
           "price": 150,
           "image": "catalogue-images/3ce8b44e5d5e5f20a091584d36eb7aed852a5934.png",
+          "images": [],
           "active": true
         },
         {
@@ -529,6 +534,7 @@
           "color": "#8364a0",
           "price": 150,
           "image": "catalogue-images/de9fbd43ca799874018a2194333c3f216b71f7b2.png",
+          "images": [],
           "active": true
         }
       ]
@@ -1045,6 +1051,7 @@
           "color": "",
           "price": 130,
           "image": "catalogue-images/e0c81600f88560342a51ba91fbc93a693deae9e5.png",
+          "images": [],
           "active": true
         },
         {
@@ -1054,6 +1061,7 @@
           "color": "",
           "price": 130,
           "image": "catalogue-images/6f52e1808a0b334e526fa40ac4b9fa362b3b44b1.png",
+          "images": [],
           "active": true
         }
       ]
@@ -1063,17 +1071,373 @@
     {
       "id": "d-glass-can-cup",
       "title": "Glass Can Cup",
-      "text": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml"
+      "text": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "link": "glass-can-cups",
+      "auto": "Glass Can Cup"
     },
     {
       "id": "d-canvas-tote-bag",
       "title": "Canvas Tote Bag",
-      "text": "Canvas Tote Bag"
+      "text": "Canvas Tote Bag",
+      "link": "tote-bags/tote-bags",
+      "auto": "Tote Bag"
     },
     {
       "id": "d-jute-tote-bag",
       "title": "Jute Tote Bag",
-      "text": "Jute Tote Bag"
+      "text": "Jute Tote Bag",
+      "link": "tote-bags/jute-tote-bags",
+      "auto": "Jute Tote Bag"
+    },
+    {
+      "id": "d-tote-bags--drawstring-bags",
+      "title": "Drawstring Bag",
+      "text": "Drawstring Bag",
+      "link": "tote-bags/drawstring-bags",
+      "auto": "Drawstring Bag"
+    },
+    {
+      "id": "d-bookmarks--acrylic-bookmarks",
+      "title": "Acrylic Bookmark",
+      "text": "Acrylic Bookmark",
+      "link": "bookmarks/acrylic-bookmarks",
+      "auto": "Acrylic Bookmark"
+    },
+    {
+      "id": "d-bookmarks--magnetic-bookmarks",
+      "title": "Magnetic Bookmark",
+      "text": "Magnetic Bookmark",
+      "link": "bookmarks/magnetic-bookmarks",
+      "auto": "Magnetic Bookmark"
+    },
+    {
+      "id": "d-book-accessories--booksleeves",
+      "title": "Booksleeve",
+      "text": "Booksleeve",
+      "link": "book-accessories/booksleeves",
+      "auto": "Booksleeve"
+    },
+    {
+      "id": "d-book-accessories--kindle-inserts",
+      "title": "Kindle Insert",
+      "text": "Kindle Insert",
+      "link": "book-accessories/kindle-inserts",
+      "auto": "Kindle Insert"
+    },
+    {
+      "id": "d-stainless-steel-tumblers--skinny-20oz",
+      "title": "20oz Stainless Steel Skinny Tumbler",
+      "text": "20oz Stainless Steel Skinny Tumbler",
+      "link": "stainless-steel-tumblers/skinny-20oz",
+      "auto": "20oz Stainless Steel Skinny Tumbler"
+    },
+    {
+      "id": "d-stainless-steel-tumblers--skinny-15oz",
+      "title": "15oz Stainless Steel Skinny Tumbler",
+      "text": "15oz Stainless Steel Skinny Tumbler",
+      "link": "stainless-steel-tumblers/skinny-15oz",
+      "auto": "15oz Stainless Steel Skinny Tumbler"
+    },
+    {
+      "id": "d-stainless-steel-tumblers--wine-12oz",
+      "title": "12oz Stainless Steel Wine Tumbler",
+      "text": "12oz Stainless Steel Wine Tumbler",
+      "link": "stainless-steel-tumblers/wine-12oz",
+      "auto": "12oz Stainless Steel Wine Tumbler"
+    },
+    {
+      "id": "d-stainless-steel-tumblers--baby-jack-30oz",
+      "title": "30oz Stainless Steel Baby Jack Stanley Dube",
+      "text": "30oz Stainless Steel Baby Jack Stanley Dube",
+      "link": "stainless-steel-tumblers/baby-jack-30oz",
+      "auto": "30oz Stainless Steel Baby Jack Stanley Dube"
+    },
+    {
+      "id": "d-mugs--frosted-glass-mugs",
+      "title": "11oz Frosted Glass Mug",
+      "text": "11oz Frosted Glass Mug",
+      "link": "mugs/frosted-glass-mugs",
+      "auto": "11oz Frosted Glass Mug"
+    },
+    {
+      "id": "d-mugs--white-glass-mugs",
+      "title": "11oz White Glass Mug",
+      "text": "11oz White Glass Mug",
+      "link": "mugs/white-glass-mugs",
+      "auto": "11oz White Glass Mug"
+    },
+    {
+      "id": "d-mugs--ceramic-two-tone",
+      "title": "11oz Ceramic Two Tone Glass Mug",
+      "text": "11oz Ceramic Two Tone Glass Mug",
+      "link": "mugs/ceramic-two-tone",
+      "auto": "11oz Ceramic Two Tone Glass Mug"
+    },
+    {
+      "id": "d-apparel--t-shirts",
+      "title": "T-Shirt",
+      "text": "T-Shirt",
+      "link": "apparel/t-shirts",
+      "auto": "T-Shirt"
+    },
+    {
+      "id": "d-apparel--hoodies",
+      "title": "Hoodie",
+      "text": "Hoodie",
+      "link": "apparel/hoodies",
+      "auto": "Hoodie"
+    },
+    {
+      "id": "d-water-bottles--aluminium-750ml",
+      "title": "750ml Aluminium Forest Rope Water Bottle",
+      "text": "750ml Aluminium Forest Rope Water Bottle",
+      "link": "water-bottles/aluminium-750ml",
+      "auto": "750ml Aluminium Forest Rope Water Bottle"
+    },
+    {
+      "id": "d-water-bottles--frosted-glass-500ml",
+      "title": "500ml Frosted Glass Bottle",
+      "text": "500ml Frosted Glass Bottle",
+      "link": "water-bottles/frosted-glass-500ml",
+      "auto": "500ml Frosted Glass Bottle"
+    },
+    {
+      "id": "d-gift-packs--women",
+      "title": "Gift Pack for Women",
+      "text": "Gift Pack for Women",
+      "link": "gift-packs/women",
+      "auto": "Gift Pack for Women"
+    },
+    {
+      "id": "d-gift-packs--men",
+      "title": "Gift Pack for Men",
+      "text": "Gift Pack for Men",
+      "link": "gift-packs/men",
+      "auto": "Gift Pack for Men"
+    },
+    {
+      "id": "d-gift-packs--kids",
+      "title": "Gift Pack for Kids",
+      "text": "Gift Pack for Kids",
+      "link": "gift-packs/kids",
+      "auto": "Gift Pack for Kids"
+    },
+    {
+      "id": "d-kitchenware",
+      "title": "Kitchenware",
+      "text": "Kitchenware",
+      "link": "kitchenware",
+      "auto": "Kitchenware"
+    },
+    {
+      "id": "d-baby--polyester-dummy-clips",
+      "title": "Polyester Dummy Clip",
+      "text": "Polyester Dummy Clip",
+      "link": "baby/polyester-dummy-clips",
+      "auto": "Polyester Dummy Clip"
+    },
+    {
+      "id": "d-baby--car-shades",
+      "title": "Car Shade",
+      "text": "Car Shade",
+      "link": "baby/car-shades",
+      "auto": "Car Shade"
+    },
+    {
+      "id": "d-baby--baby-on-board-signs",
+      "title": "Aluminum Baby on Board Sign",
+      "text": "Aluminum Baby on Board Sign",
+      "link": "baby/baby-on-board-signs",
+      "auto": "Aluminum Baby on Board Sign"
+    },
+    {
+      "id": "d-baby--sippy-cups-320ml",
+      "title": "320ml Stainless Steel Baby Sippy Cup",
+      "text": "320ml Stainless Steel Baby Sippy Cup",
+      "link": "baby/sippy-cups-320ml",
+      "auto": "320ml Stainless Steel Baby Sippy Cup"
+    },
+    {
+      "id": "d-baby--milk-bottle-350ml",
+      "title": "350ml Stainless Steel Baby Milk Bottle",
+      "text": "350ml Stainless Steel Baby Milk Bottle",
+      "link": "baby/milk-bottle-350ml",
+      "auto": "350ml Stainless Steel Baby Milk Bottle"
+    },
+    {
+      "id": "d-key-chains",
+      "title": "Key Chain",
+      "text": "Key Chain",
+      "link": "key-chains",
+      "auto": "Key Chain"
+    },
+    {
+      "id": "d-stationery--mousepads",
+      "title": "Mousepad",
+      "text": "Mousepad",
+      "link": "stationery/mousepads",
+      "auto": "Mousepad"
+    },
+    {
+      "id": "d-stationery--books",
+      "title": "Book",
+      "text": "Book",
+      "link": "stationery/books",
+      "auto": "Book"
+    },
+    {
+      "id": "d-stationery--pens",
+      "title": "Pen",
+      "text": "Pen",
+      "link": "stationery/pens",
+      "auto": "Pen"
+    },
+    {
+      "id": "d-stationery--stickers",
+      "title": "Sticker",
+      "text": "Sticker",
+      "link": "stationery/stickers",
+      "auto": "Sticker"
+    },
+    {
+      "id": "d-button-pins",
+      "title": "Button Pin",
+      "text": "Button Pin",
+      "link": "button-pins",
+      "auto": "Button Pin"
+    },
+    {
+      "id": "d-3d-prints",
+      "title": "3D Print",
+      "text": "3D Print",
+      "link": "3d-prints",
+      "auto": "3D Print"
+    },
+    {
+      "id": "d-other-printed-goods",
+      "title": "Other Printed Goods",
+      "text": "Other Printed Goods",
+      "link": "other-printed-goods",
+      "auto": "Other Printed Goods"
+    },
+    {
+      "id": "d-hand-painted-press-ons",
+      "title": "Hand-painted Press-on Nails",
+      "text": "Hand-painted Press-on Nails",
+      "link": "hand-painted-press-ons",
+      "auto": "Hand-painted Press-on Nails"
+    },
+    {
+      "id": "d-nail-products--nail-uv-gels",
+      "title": "UV Gel",
+      "text": "UV Gel",
+      "link": "nail-products/nail-uv-gels",
+      "auto": "UV Gel"
+    },
+    {
+      "id": "d-nail-products--nail-tips",
+      "title": "Tip",
+      "text": "Tip",
+      "link": "nail-products/nail-tips",
+      "auto": "Tip"
+    },
+    {
+      "id": "d-nail-products--nail-tools",
+      "title": "Tool",
+      "text": "Tool",
+      "link": "nail-products/nail-tools",
+      "auto": "Tool"
+    },
+    {
+      "id": "d-nail-products--nail-stickers",
+      "title": "Sticker",
+      "text": "Sticker",
+      "link": "nail-products/nail-stickers",
+      "auto": "Sticker"
+    },
+    {
+      "id": "d-nail-products--nail-charms",
+      "title": "Charm",
+      "text": "Charm",
+      "link": "nail-products/nail-charms",
+      "auto": "Charm"
+    },
+    {
+      "id": "d-nail-products--nail-glitters",
+      "title": "Glitter",
+      "text": "Glitter",
+      "link": "nail-products/nail-glitters",
+      "auto": "Glitter"
+    },
+    {
+      "id": "d-nail-products--nail-chromes",
+      "title": "Chrome",
+      "text": "Chrome",
+      "link": "nail-products/nail-chromes",
+      "auto": "Chrome"
+    },
+    {
+      "id": "d-nail-products--nail-brushes",
+      "title": "Brush",
+      "text": "Brush",
+      "link": "nail-products/nail-brushes",
+      "auto": "Brush"
+    },
+    {
+      "id": "d-nail-products--nail-base-top-coats",
+      "title": "Base & Top Coat",
+      "text": "Base & Top Coat",
+      "link": "nail-products/nail-base-top-coats",
+      "auto": "Base & Top Coat"
+    },
+    {
+      "id": "d-nail-products--nail-nail-care-removers",
+      "title": "Nail Care & Remover",
+      "text": "Nail Care & Remover",
+      "link": "nail-products/nail-nail-care-removers",
+      "auto": "Nail Care & Remover"
+    },
+    {
+      "id": "d-nail-products--nail-files-buffers",
+      "title": "File & Buffer",
+      "text": "File & Buffer",
+      "link": "nail-products/nail-files-buffers",
+      "auto": "File & Buffer"
+    },
+    {
+      "id": "d-nail-products--nail-glue-adhesives",
+      "title": "Nail Glue & Adhesive",
+      "text": "Nail Glue & Adhesive",
+      "link": "nail-products/nail-glue-adhesives",
+      "auto": "Nail Glue & Adhesive"
+    },
+    {
+      "id": "d-nail-products--nail-stands-displays",
+      "title": "Nail Stand & Display",
+      "text": "Nail Stand & Display",
+      "link": "nail-products/nail-stands-displays",
+      "auto": "Nail Stand & Display"
+    },
+    {
+      "id": "d-nail-products--nail-foils-sponges",
+      "title": "Foil & Sponge",
+      "text": "Foil & Sponge",
+      "link": "nail-products/nail-foils-sponges",
+      "auto": "Foil & Sponge"
+    },
+    {
+      "id": "d-nail-products--nail-hygiene-disposables",
+      "title": "Hygiene & Disposable",
+      "text": "Hygiene & Disposable",
+      "link": "nail-products/nail-hygiene-disposables",
+      "auto": "Hygiene & Disposable"
+    },
+    {
+      "id": "d-nail-products--nail-lamps-equipment",
+      "title": "Lamp & Equipment",
+      "text": "Lamp & Equipment",
+      "link": "nail-products/nail-lamps-equipment",
+      "auto": "Lamp & Equipment"
     }
   ],
   "siteContent": {
