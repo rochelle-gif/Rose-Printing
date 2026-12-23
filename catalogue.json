@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-42a47db6-cfdb-4210-9dbe-1be9e44e3792",
+  "revision": "release-b4fe29a9-6131-447b-a2d7-03d28bf1654a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2356,6 +2356,71 @@
           "image": "catalogue-images/4d53aecd0525538dcc6f33d27235d725b8eb22cc.png",
           "images": [
             "catalogue-images/126622b93b4a34b4e84712692729ae43262cdb37.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-56632906-5f3f-4374-bf4b-7b4d82ad00fe",
+      "name": "Grandma Christmas",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Christmas"
+      ],
+      "description": "Drawstring Bag",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-acaff6ce-2b49-40dd-993a-b8898fd0955b",
+          "name": "Grandma Teacups",
+          "sku": "5.20",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/2cf010b00e679d7604b9eeb77dc4ab738af501e6.png",
+          "images": [
+            "catalogue-images/34b71d1e63f957230005102f5f05868b57a8dfe9.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-d4d94fbf-c46e-44bb-abef-1b3ca74c6486",
+          "name": "Grandma Heart",
+          "sku": "5.21",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/617d7eb03344e1976140678ea71a12b21bfc6e64.png",
+          "images": [
+            "catalogue-images/1a86e17fe74143f62ac00cd67d4227bcfa770217.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-2d8b5447-1ae8-40a9-9db5-8bdc842c01ae",
+          "name": "Grandma Sunflower",
+          "sku": "5.22",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/558836ba9f1b55baadc3d4b7d4ee4646dca598a3.png",
+          "images": [
+            "catalogue-images/f251e07f6b6c78ee5b1bb3d48c313dd63bac8b71.png"
           ],
           "stock": null,
           "active": true
