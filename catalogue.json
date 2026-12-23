@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-7fcb3d3c-8c8f-4d42-82d2-396f4a06377e",
+  "revision": "release-b4ac0b6c-944c-4419-83ba-3541d56643ee",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1812,6 +1812,30 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/c1046a8e395c0f521f530c8f21d8c19c6ee99d26.png",
       "frontImage": "catalogue-images/fa65c81c6a32b217738b0fa1874d06f9f646c6f4.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-f42e3371-d549-465a-be16-9b37b9c6bd49",
+      "name": "Love Is The Real Mystery",
+      "sku": "13",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/c200bbeccde5a361752f3cc8cd907bea42a70e34.png",
+      "frontImage": "catalogue-images/feb0a7d3c0977ecdc8c0bf2ce5a05f0fb91f6c1b.png",
       "backImage": "",
       "active": true,
       "demo": false,
