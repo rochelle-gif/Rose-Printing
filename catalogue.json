@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-2d8412f5-ff0d-4bd6-9b2e-660aa97b86d7",
+  "revision": "release-3ef3c2dc-5672-4d65-84b3-874df4656287",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -917,6 +917,30 @@
       "description": "Jute Tote Bag",
       "image": "catalogue-images/fb0172f26bda6152efce0abd0a828ddffa2e0417.png",
       "frontImage": "catalogue-images/2973f22ba6f999d8931f4b375cd17ce448d63dd5.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-1285a7a7-df9e-495b-8ed1-574b030e10ea",
+      "name": "Train",
+      "sku": "3.11",
+      "price": 130,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Gifts",
+        "Women"
+      ],
+      "description": "Jude Tote Bag",
+      "image": "catalogue-images/01fb32bc17b540621761416fe8eab6e4ceff365f.png",
+      "frontImage": "catalogue-images/afa1c72f7b1aacd2e0bd1726db8bf206488d0b21.png",
       "backImage": "",
       "active": true,
       "demo": false,
