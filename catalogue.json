@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f8bdbc5b-54b9-4b62-8411-c39bca0e301d",
+  "revision": "release-fe55d892-32d2-46d2-8671-673f401f48c1",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2963,6 +2963,45 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-1c671e82-a089-41e6-8aca-a162b4218497",
+      "name": "The Grinch Red",
+      "sku": "18",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Kids",
+        "Christmas"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/557acc9da403c75a653297880934c21c7108b2c0.png",
+      "frontImage": "catalogue-images/de2da17bd4346c3199d07aea17ec3516501b0dbb.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-71f6bd8d-2b93-463f-be13-be1bd810ca55",
+          "name": "The Grinch Pink",
+          "sku": "17",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/a9e9b79a7d17955a08af1d7cb94dd261f8e7319f.png",
+          "images": [
+            "catalogue-images/45ee148371ae937f3422ce2439f2a70c7a0f3e4a.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
