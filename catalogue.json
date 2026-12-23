@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6022c86c-44f7-40f7-ba9e-2b603184562c",
+  "revision": "release-6ef06177-4bf9-4aa6-80f1-430bd37a54e7",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3139,6 +3139,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/641b8e5b630cf33f2d7d039aa49e5e1c67071183.png",
       "frontImage": "catalogue-images/9e65e3a5629f393fffcd4f04984f40c8fe82de77.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-2e819146-3911-4ec1-8ef1-38fddf9490e6",
+      "name": "Kyk Ek Maak Alles Nuut",
+      "sku": "25",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/a84a5acc785579a2e7a037ef5de7c6272a7710cf.png",
+      "frontImage": "catalogue-images/6d6910ae1d71ecd1063dc966c1b94247987e4f87.png",
       "backImage": "",
       "active": true,
       "demo": false,
