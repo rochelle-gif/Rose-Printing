@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-52a8c2a3-57ca-4a99-add5-b92b7d5dea34",
+  "revision": "release-114e581c-d4c0-4c02-99a0-27efdfe8383f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1063,6 +1063,18 @@
           "image": "catalogue-images/6f52e1808a0b334e526fa40ac4b9fa362b3b44b1.png",
           "images": [
             "catalogue-images/37776442f184bfd2790be5a0b431f05fca805a97.png"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-62024905-0a7b-4849-8ddf-c37b64333336",
+          "name": "Grinch Heart",
+          "sku": "2.9",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/a4d8d3cd0e868db1eb9f6d500de2c7e38541fbe0.png",
+          "images": [
+            "catalogue-images/608e95fa1123d43644ea9e80f2657ba8a9ff27f3.png"
           ],
           "active": true
         }
