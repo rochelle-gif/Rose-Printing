@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4eba06ba-63c1-4bea-beec-d984e0c516e0",
+  "revision": "release-40734600-1b4e-47b5-ba5d-c8e3ad5af43d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1248,7 +1248,10 @@
       "printType": "DTF Printed",
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/92b4fe0ca046ac493918661d8b7ea662554474bb.png",
       "frontImage": "catalogue-images/e4895edfcd931c7339fadb599f0d451e4bdc133d.png",
