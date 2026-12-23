@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-79832814-4c1d-42b6-bddc-e70f41e03f0f",
+  "revision": "release-f9ff2778-6b77-4cf9-9c48-4a5f0d194637",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -795,6 +795,30 @@
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/9ff77e2c20d37745422a0a7d537bbb86a72187df.png",
       "frontImage": "catalogue-images/9f74ed828bd037c4e00153832d19342c8c93d29b.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-537f643a-1fd4-4fe3-9c2d-3f7dda31cec3",
+      "name": "Praying Hands",
+      "sku": "2.12",
+      "price": 130,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Gifts",
+        "Women"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/8d1f6422e61eb8c2ce1cc1f467b1fed21691edce.png",
+      "frontImage": "catalogue-images/96567a2402129c87346c9b5ec59bfc15c77196d1.png",
       "backImage": "",
       "active": true,
       "demo": false,
