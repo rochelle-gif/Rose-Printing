@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e54d514a-0adb-42ae-9acf-1fd073565bc4",
+  "revision": "release-96c5930d-8c86-4ffc-99a9-d3de746f5cd1",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1176,7 +1176,8 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Book merch"
+        "Book merch",
+        "Gifts"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/7e42d8d582d7004f9f4bb11d2855e5245de1017f.png",
