@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1d3b3c50-350d-4105-ad12-153a4c509bc3",
+  "revision": "release-fa4b4440-79cb-49fc-b1ca-7477c8bea16a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -870,6 +870,29 @@
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/543b532d2e38da06aca62c9bc47daccf5f5e0885.png",
       "frontImage": "catalogue-images/3d8e681f87178f742099bb12aace78e987ca798e.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-ab70b30a-06aa-437d-8933-17a77f983709",
+      "name": "Fourth Wing",
+      "sku": "2.1",
+      "price": 130,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/b4bbb5d5f610ac642b033c31dc1aa68a26681b55.png",
+      "frontImage": "catalogue-images/4aa737f79e1d27cd736a3cbbbc7c943a100182bb.png",
       "backImage": "",
       "active": true,
       "demo": false,
