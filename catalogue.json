@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b7f6a60b-9a64-4f89-94f6-28082de7db0d",
+  "revision": "release-4b567c79-3781-4d26-ad7a-910a41af7125",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1472,6 +1472,30 @@
       "description": "Jute Tote Bag",
       "image": "catalogue-images/74756402a3faa385d947062d4fb61e5dd85ae346.png",
       "frontImage": "catalogue-images/5244a92ff59a256c350338360c37601fef712916.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-3b2923cc-c3da-4615-aacb-342893f1332d",
+      "name": "Cowgirl",
+      "sku": "3.3",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "Jute Tote Bag",
+      "image": "catalogue-images/b0638782b9c2c5ec74a7c82effba4af363a46965.png",
+      "frontImage": "catalogue-images/1573022d6aab06422ea071083c4a04e8d5d3b5f6.png",
       "backImage": "",
       "active": true,
       "demo": false,
