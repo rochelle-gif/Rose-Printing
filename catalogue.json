@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-96c5930d-8c86-4ffc-99a9-d3de746f5cd1",
+  "revision": "release-1950c49c-0e60-4bcf-884a-5c3292f1a1a7",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1062,6 +1062,18 @@
           "image": "catalogue-images/a4d8d3cd0e868db1eb9f6d500de2c7e38541fbe0.png",
           "images": [
             "catalogue-images/608e95fa1123d43644ea9e80f2657ba8a9ff27f3.png"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-c37303d9-bae3-42b4-a11f-f06b5f643ca4",
+          "name": "The Grinch Lights",
+          "sku": "2.21",
+          "color": "",
+          "price": null,
+          "image": "catalogue-images/d0522709f7cfa9ad47e1e3242aa20baf192a8cf9.png",
+          "images": [
+            "catalogue-images/17213e2dff8b03e20576f29151fe935a883e3290.png"
           ],
           "active": true
         }
