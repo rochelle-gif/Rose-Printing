@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-43140519-3d17-4c5f-bc89-a3c5538427f7",
+  "revision": "release-11a08e87-9a90-4e16-8078-ee93d0613b5a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -832,7 +832,7 @@
       "price": 130,
       "department": "printing",
       "collectionId": "tote-bags",
-      "subcategoryId": "",
+      "subcategoryId": "tote-bags",
       "launchingSoon": false,
       "promotion": false,
       "categories": [
