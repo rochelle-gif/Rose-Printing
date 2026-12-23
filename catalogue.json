@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d6a9cd92-40dc-46d3-bcdb-1f4eac1a0062",
+  "revision": "release-bd1e8d60-077e-43cf-9dd7-957d2c8f2977",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1211,6 +1211,31 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-4a893aa7-a471-42e5-9159-15394c43c022",
+      "name": "Off Road 4x4",
+      "sku": "2.13",
+      "price": 120,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Men",
+        "Boy"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/4c803215e38c6a480555d0e6b3261dd0c556dcee.png",
+      "frontImage": "catalogue-images/2f0090a1f117c96cd20428e834aea75f2b813ff2.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
