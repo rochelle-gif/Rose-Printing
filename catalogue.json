@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4b567c79-3781-4d26-ad7a-910a41af7125",
+  "revision": "release-aecdd6a4-3799-462a-816f-1ab8ff822bd3",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1496,6 +1496,30 @@
       "description": "Jute Tote Bag",
       "image": "catalogue-images/b0638782b9c2c5ec74a7c82effba4af363a46965.png",
       "frontImage": "catalogue-images/1573022d6aab06422ea071083c4a04e8d5d3b5f6.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-7f3aec5d-7204-4737-a1e2-b23362b71690",
+      "name": "Leopard Heart",
+      "sku": "3.5",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "Jute Tote Bag",
+      "image": "catalogue-images/10d8ac074761e702a6a8647c98e8d8826c31f200.png",
+      "frontImage": "catalogue-images/acf0776eb33a322f37cdeb71dd1928fced1688c6.png",
       "backImage": "",
       "active": true,
       "demo": false,
