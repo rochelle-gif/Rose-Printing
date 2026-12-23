@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6175ba98-1ebf-4414-b687-950882efb712",
+  "revision": "release-dd7d7122-cd8e-44ae-a28f-015514b59b06",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -451,9 +451,7 @@
     "English",
     "Christmas"
   ],
-  "pausedFilters": [
-    "Christmas"
-  ],
+  "pausedFilters": [],
   "products": [
     {
       "id": "p-1418833e-409e-4539-86fc-c09a70eef05c",
