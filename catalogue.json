@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-95815bfc-b8bf-4cbc-a414-6ef4b5cbf423",
+  "revision": "release-d6a9cd92-40dc-46d3-bcdb-1f4eac1a0062",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1119,7 +1119,7 @@
     {
       "id": "p-ccc6aaf5-a2b6-4b06-97f3-d75d27b8b160",
       "name": "GTA6",
-      "sku": "2.2",
+      "sku": "",
       "price": 120,
       "department": "printing",
       "collectionId": "tote-bags",
@@ -1159,6 +1159,54 @@
           "image": "catalogue-images/26bf2e9f2ae01b92848ecbf5d2254ed30fd0c094.png",
           "images": [
             "catalogue-images/41957d5c8e311faf0f4a457ed3aea277ec50d1e7.png"
+          ],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-42caa0f9-a8e5-4f86-9f92-3ef13945aabb",
+      "name": "The Auction",
+      "sku": "",
+      "price": 130,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/7e42d8d582d7004f9f4bb11d2855e5245de1017f.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-8890649a-1023-445b-bde0-f2178f1d0a23",
+          "name": "The Auction",
+          "sku": "2.4",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/7e42d8d582d7004f9f4bb11d2855e5245de1017f.png",
+          "images": [
+            "catalogue-images/306d3e3d8b1605a948524779532ecd93b3058e83.png"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-7aa6f7ca-86db-4e3d-bd8f-b48db587de80",
+          "name": "The Auction 2",
+          "sku": "2.6",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/232e7c15f7fb4b205a1252718d446bb0c647a031.png",
+          "images": [
+            "catalogue-images/d98c548609962772e95e5a9b4823a3e4c006b947.png"
           ],
           "active": true
         }
