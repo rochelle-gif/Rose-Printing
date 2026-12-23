@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-bfa86a76-cbfe-4435-bb2c-690d4525f1a9",
+  "revision": "release-ce98be52-b62d-4279-a5fb-f831561cafae",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3242,6 +3242,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/df63baa206c0a982165505c842de5b29b2c5c9b2.png",
       "frontImage": "catalogue-images/ffd440cdaefb89bf3f7142bd7692a221980e7766.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-d10480ba-2f82-4d02-adc1-d0d5068dbf76",
+      "name": "Faith Over Feae",
+      "sku": "30",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/2be68f8d68edb69866060a94390d4a731b5f6c5e.png",
+      "frontImage": "catalogue-images/6e4e6c8e34d881864cca17c15a956db7f72e33e2.png",
       "backImage": "",
       "active": true,
       "demo": false,
