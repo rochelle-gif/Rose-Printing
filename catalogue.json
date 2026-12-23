@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-3ef3c2dc-5672-4d65-84b3-874df4656287",
+  "revision": "release-4d31ec81-edd6-4d03-b463-3b94815c54dc",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -941,6 +941,30 @@
       "description": "Jude Tote Bag",
       "image": "catalogue-images/01fb32bc17b540621761416fe8eab6e4ceff365f.png",
       "frontImage": "catalogue-images/afa1c72f7b1aacd2e0bd1726db8bf206488d0b21.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-4c8ed4f2-cc4a-4ebe-a8ab-f5eab3d01686",
+      "name": "Love Floral Beidge",
+      "sku": "3.4",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Florals",
+        "Gifts",
+        "Women"
+      ],
+      "description": "Jude Tote Bag",
+      "image": "catalogue-images/d44d1489ee7602cbaff95650e6b53286efa87322.png",
+      "frontImage": "catalogue-images/22e4820750a9508f492f98007cf91e1b4c342a6e.png",
       "backImage": "",
       "active": true,
       "demo": false,
