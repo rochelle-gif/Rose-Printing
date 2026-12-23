@@ -1311,6 +1311,28 @@ body.admin-console.admin-preview #githubPanel{display:none}
 /* Show the whole square photo on the shop cards, without cropping or zooming */
 #homePage .portal .portal-visual{aspect-ratio:1/1}
 #homePage .portal .portal-visual:before,#homePage .portal:hover .portal-visual:before{background-size:100% 100%;background-position:center;animation:none;transform:none}
+/* Product listing layout */
+.product .listing-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 8px}
+.product .print-type{font-size:11px;font-weight:700;line-height:1.2;padding:4px 8px;border-radius:3px;background:#f3dfe6;color:#8b3557}
+.product .product-name{min-height:0}
+.product .product-description{margin:0;font-size:13.5px;line-height:1.45;color:var(--muted);white-space:pre-line;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+.product .product-bottom{padding-top:6px}
+.product .variant-badge{right:auto;left:50%;transform:translateX(-50%);white-space:nowrap;text-align:center;font-size:11.5px}
+@media(max-width:720px){.product .print-type{font-size:10px;padding:3px 6px}.product .product-description{font-size:12.5px}.product .variant-badge{font-size:10px}}
+/* Product form in steps */
+#productEditor.editor{width:min(980px,calc(100% - 20px))}
+.pf{gap:12px}.pf-section{border:1px solid var(--line);background:#fffdfb;border-radius:6px;padding:15px 16px;display:grid;gap:11px;min-width:0}.pf-section h3{margin:0;font-size:16px;font-weight:700;display:flex;align-items:center;gap:9px}.pf-section h3 b{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#f3dfe6;color:var(--accent-dark,#8b3557);font-size:13px}
+.pf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}.pf-details{grid-template-columns:repeat(6,minmax(0,1fr))}.pf-details>*{grid-column:span 2}.pf-details>.pf-wide{grid-column:span 6}
+.pf-hint{margin:0;font-size:12.5px}.pf-note{margin:0;padding:10px 13px;background:#e6f1ec;border-radius:5px;color:#2f5b50;font-size:13.5px}
+details.pf-section{display:block}details.pf-section>summary{display:flex;align-items:center;gap:12px;cursor:pointer;list-style:none}details.pf-section>summary::-webkit-details-marker{display:none}details.pf-section>summary:after{content:"+";margin-left:auto;font-size:22px;line-height:1;color:var(--muted)}details.pf-section[open]>summary:after{content:"–"}details.pf-section[open]>summary{margin-bottom:12px}details.pf-section>summary strong{font-size:13px}#moreOptions[open]{display:block}#moreOptions>.check-label{margin-top:10px}
+.pf-more>summary{cursor:pointer;font-size:13px;font-weight:650;color:var(--accent-dark,#8b3557)}.pf-more[open]>summary{margin-bottom:9px}
+#variationSection .variant-admin{border:0;padding:0;background:none}
+.pf-photos{display:grid;grid-template-columns:repeat(3,minmax(0,170px));gap:14px}.photo-tile{display:block;position:relative;cursor:pointer;text-align:center;font-size:12.5px;font-weight:650}.photo-tile input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;min-height:0}.photo-tile>span{display:block}.photo-tile .photo{border:1px solid var(--line);border-radius:6px;margin-bottom:6px}.photo-tile .photo:has(.missing){border:1.5px dashed #cfaeba;background:#fdf6f8}.photo-tile .missing{background:none;font-size:0}.photo-tile .missing:after{content:"+ Add photo";font-size:13px;color:var(--accent-dark,#8b3557)}.photo-tile:focus-within .photo,.photo-tile:hover .photo{outline:2px solid #42756c;outline-offset:1px}
+.pf-photos>div{text-align:center}.pf-photos>div:has(.missing)>.text-btn{visibility:hidden}
+.pf-footer{position:sticky;bottom:0;z-index:4;background:#fffdfb;border-top:1px solid var(--line);margin:4px -20px 0;padding:11px 20px}.pf-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.pf-footer .danger-note:empty{display:none}.pf-footer .danger-note{margin-bottom:8px}
+#productEditor .dialog-body{padding-bottom:0}
+.desc-row{grid-template-columns:minmax(0,1fr) auto!important}.desc-text{font-size:13.5px;white-space:pre-line;margin:3px 0;overflow-wrap:anywhere}
+@media(max-width:720px){.pf-grid{grid-template-columns:minmax(0,1fr)}.pf-details{grid-template-columns:repeat(2,minmax(0,1fr))}.pf-details>*{grid-column:span 1}.pf-details>.pf-wide,.pf-details>#printTypeField{grid-column:span 2}.pf-photos{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.pf-actions .spacer{display:none}.pf-footer{margin-inline:-14px;padding:8px 14px}.pf-actions [data-close]{display:none}.pf-actions .check-label{width:100%;min-height:30px}.pf-actions .btn{flex:1 1 44%;padding-inline:8px}.desc-row{grid-template-columns:minmax(0,1fr)!important}}
 /* Larger product window and photo */
 .detail-dialog{width:min(1240px,calc(100% - 26px));max-height:calc(100dvh - 20px)}
 .detail-dialog #detailPhoto>.photo{width:100%;max-width:max(440px,calc(100dvh - 215px));margin:0 auto}
@@ -1493,7 +1515,7 @@ body.admin-console.admin-preview #githubPanel{display:none}
 </form></div></dialog>
 <dialog id="adminDialog" class="admin" aria-labelledby="adminHeading">
   <div class="dialog-head"><div><h2 id="adminHeading">Catalogue manager</h2><p class="quiet">Manage both shops in one place. Publish changes straight to GitHub.</p></div><div class="owner-admin-actions"><button class="btn btn-main btn-small" id="publishTop">Publish changes</button><button class="close" data-close="adminDialog" aria-label="Close catalogue manager">×</button></div></div>
-  <div class="admin-tabs"><button class="chip" data-admin-tab="dashboard" aria-pressed="false">Dashboard</button><button class="chip" data-admin-tab="products" aria-pressed="true">Products</button><button class="chip" data-admin-tab="collections" aria-pressed="false">Categories / subcategories</button><button class="chip" data-admin-tab="categories" aria-pressed="false">Filter options</button><button class="chip" data-admin-tab="promotions" aria-pressed="false">Promotions</button><button class="chip" data-admin-tab="pages" aria-pressed="false">Website pages</button><button class="chip" data-admin-tab="publish" aria-pressed="false">Preview &amp; publish</button></div>
+  <div class="admin-tabs"><button class="chip" data-admin-tab="dashboard" aria-pressed="false">Dashboard</button><button class="chip" data-admin-tab="products" aria-pressed="true">Products</button><button class="chip" data-admin-tab="collections" aria-pressed="false">Categories / subcategories</button><button class="chip" data-admin-tab="categories" aria-pressed="false">Filter options</button><button class="chip" data-admin-tab="descriptions" aria-pressed="false">Descriptions</button><button class="chip" data-admin-tab="promotions" aria-pressed="false">Promotions</button><button class="chip" data-admin-tab="pages" aria-pressed="false">Website pages</button><button class="chip" data-admin-tab="publish" aria-pressed="false">Preview &amp; publish</button></div>
   <div class="dialog-body"><div id="adminStatus" class="status hide" role="status"></div><div id="adminContent" class="admin-panel"></div></div>
 </dialog>
 
@@ -1512,36 +1534,66 @@ body.admin-console.admin-preview #githubPanel{display:none}
 
 <dialog id="productEditor" class="editor" aria-labelledby="editorTitle">
 <div class="dialog-head"><h2 id="editorTitle">Add product</h2><button class="close" data-close="productEditor" aria-label="Close product editor">×</button></div>
-<div class="dialog-body"><form id="productForm" class="admin-form">
-  <div class="field-grid"><div class="admin-field"><label for="productName">Product name *</label><input id="productName" required maxlength="120" placeholder="e.g. UV gel polish"></div><div class="admin-field"><label for="productPrice">Base price (ZAR)</label><input id="productPrice" type="number" min="0" max="999999" step="0.01" required placeholder="150.00"></div></div>
-  <div class="admin-field"><label for="productSku">SKU (optional)</label><input id="productSku" maxlength="100" placeholder="e.g. RP-GLASS-001"><small class="quiet">Only included in the WhatsApp order message; not shown on product listings. If this product has variations, each variation’s own SKU is used instead.</small></div>
-  <div class="admin-field"><label for="productDepartment">Shop / order routing *</label><select id="productDepartment" required><option value="printing">Rose Printing — printed goods / other</option><option value="presson">Nail It — hand-painted press-on nails</option><option value="nailproduct">Nail It — nail products</option></select></div>
-  <div class="admin-field"><label for="productCollection">Product category *</label><select id="productCollection" required></select><button type="button" class="text-btn admin-quick" id="quickNewCategory">+ Add product category with image</button></div>
-  <div class="admin-field"><label for="productSubcategory">Product subcategory (optional)</label><small class="quiet">Leave blank to show the product under All Products.</small><select id="productSubcategory"></select><button type="button" class="text-btn admin-quick" id="quickNewSubcategory">+ Add product subcategory with image</button></div>
-  <div class="promotion-editor" id="promotionField"><label class="check-label"><input type="checkbox" id="productPromotion"> Feature this product in Promotions</label><p class="quiet">It will also remain in its usual category. Enter its current selling price above.</p></div>
-  <label class="check-label"><input id="productLaunchingSoon" type="checkbox"> Product launching soon — show a preview without ordering or pricing</label>
-  <div class="admin-field"><label for="productDescription">Description</label><textarea id="productDescription" maxlength="2000" rows="3" placeholder="Tell customers about this product."></textarea></div>
-  <div class="admin-field"><span class="field-title">Filter options (select any)</span><div class="check-list" id="editorTags"></div><div class="inline-form quick-filter"><div class="admin-field"><label for="quickFilterName">New filter option</label><input id="quickFilterName" maxlength="80" placeholder="e.g. Teacher gifts"></div><button type="button" class="btn btn-outline btn-small" id="quickAddFilter">+ Add filter</button></div></div>
-  <div class="image-input"><div id="editorImagePreview"></div><div class="admin-field"><label for="productImage">Main product photo (1:1)</label><input id="productImage" type="file" accept="image/png,image/jpeg,image/webp"><label for="productImageUrl">Or enter a photo URL</label><input id="productImageUrl" placeholder="https://…"><button class="text-btn" type="button" id="removeImage">Remove photo</button></div></div>
-  <div class="extra-product-photos"><div class="section-line"><div><h3>Additional product photos</h3><p class="quiet">Optional 1:1 photos. Customers can switch between Main, Front and Back.</p></div></div><div class="extra-photo-grid"><div class="extra-photo-card"><div id="productFrontPreview" class="extra-photo-preview"></div><div class="admin-field"><label for="productFrontImage">Front photo (optional)</label><input id="productFrontImage" type="file" accept="image/png,image/jpeg,image/webp"><label for="productFrontImageUrl">Or enter a photo URL</label><input id="productFrontImageUrl" placeholder="https://…"><button class="text-btn" type="button" id="productFrontRemove">Remove front photo</button></div></div><div class="extra-photo-card"><div id="productBackPreview" class="extra-photo-preview"></div><div class="admin-field"><label for="productBackImage">Back photo (optional)</label><input id="productBackImage" type="file" accept="image/png,image/jpeg,image/webp"><label for="productBackImageUrl">Or enter a photo URL</label><input id="productBackImageUrl" placeholder="https://…"><button class="text-btn" type="button" id="productBackRemove">Remove back photo</button></div></div></div></div>
-
-  <section class="variant-admin" aria-labelledby="variantAdminTitle">
-    <div class="section-line"><div><h3 id="variantAdminTitle">Product variations</h3><p class="quiet">Add colour shades, sizes, styles or other options. Each can have a colour swatch, price and individual image. Ready-made press-ons do not use size options; list each finished set separately. Hide options you do not want to display.</p></div><button type="button" class="btn btn-main btn-small" id="addVariant">+ Add variant</button></div>
-    <div class="admin-field"><label for="variantLabel">Option name</label><input id="variantLabel" maxlength="60" value="Colour" placeholder="Colour, Size, Style…"></div>
-    <details class="bulk-details"><summary>Add many options at once</summary>
+<div class="dialog-body"><form id="productForm" class="admin-form pf">
+  <p id="nextNote" class="pf-note hide" role="status">Saved. The shop, category, type of print, price and description are kept from your last product. Add the new name, SKU, photo and filters.</p>
+  <section class="pf-section"><h3><b>1</b> Where it goes</h3>
+    <div class="pf-grid">
+      <div class="admin-field"><label for="productDepartment">Shop *</label><select id="productDepartment" required><option value="printing">Rose Printing: printed goods / other</option><option value="presson">Nail It: hand-painted press-on nails</option><option value="nailproduct">Nail It: nail products</option></select></div>
+      <div class="admin-field"><label for="productCollection">Category *</label><select id="productCollection" required></select><button type="button" class="text-btn admin-quick" id="quickNewCategory">+ New category</button></div>
+      <div class="admin-field"><label for="productSubcategory">Subcategory (optional)</label><select id="productSubcategory"></select><button type="button" class="text-btn admin-quick" id="quickNewSubcategory">+ New subcategory</button></div>
+    </div>
+  </section>
+  <section class="pf-section"><h3><b>2</b> Product details</h3>
+    <div class="pf-grid pf-details">
+      <div class="admin-field pf-wide"><label for="productName">Product name *</label><input id="productName" required maxlength="120" placeholder="e.g. Positive Reminders"></div>
+      <div class="admin-field"><label for="productSku">SKU</label><input id="productSku" maxlength="100" placeholder="e.g. 102 or 2.16"></div>
+      <div class="admin-field"><label for="productPrice">Price (R) *</label><input id="productPrice" type="number" min="0" max="999999" step="0.01" required placeholder="150.00"></div>
+      <div class="admin-field" id="printTypeField"><label for="productPrintType">Type of print</label><select id="productPrintType"></select></div>
+    </div>
+    <p class="quiet pf-hint">The shop shows the highest SKU first. If you add variations, each one has its own SKU and you can leave this SKU empty.</p>
+  </section>
+  <section class="pf-section"><h3><b>3</b> Description</h3>
+    <div class="admin-field"><label for="descriptionPick">Use a saved description</label><select id="descriptionPick"></select></div>
+    <div class="admin-field"><label for="productDescription">Description shown to customers</label><textarea id="productDescription" maxlength="2000" rows="3" placeholder="Choose a saved description above, or type one here."></textarea></div>
+    <details class="pf-more" id="descriptionSaveBox"><summary>Save this description to use again</summary><div class="inline-form"><div class="admin-field"><label for="descriptionHeading">Heading (only you see this)</label><input id="descriptionHeading" maxlength="80" placeholder="e.g. Glass Can Cup"></div><button type="button" class="btn btn-outline btn-small" id="descriptionSave">Save description</button></div></details>
+  </section>
+  <section class="pf-section"><h3><b>4</b> Photos</h3>
+    <div class="pf-photos">
+      <div><label class="photo-tile"><span id="editorImagePreview"></span><span class="photo-tile-name">Main photo</span><input id="productImage" type="file" accept="image/png,image/jpeg,image/webp"></label><button class="text-btn" type="button" id="removeImage">Remove</button></div>
+      <div><label class="photo-tile"><span id="productFrontPreview"></span><span class="photo-tile-name">Photo 2 (optional)</span><input id="productFrontImage" type="file" accept="image/png,image/jpeg,image/webp"></label><button class="text-btn" type="button" id="productFrontRemove">Remove</button></div>
+      <div><label class="photo-tile"><span id="productBackPreview"></span><span class="photo-tile-name">Photo 3 (optional)</span><input id="productBackImage" type="file" accept="image/png,image/jpeg,image/webp"></label><button class="text-btn" type="button" id="productBackRemove">Remove</button></div>
+    </div>
+    <p class="quiet pf-hint">Click a square to choose a photo. Square photos (1:1) look best.</p>
+    <details class="pf-more"><summary>Use photo links instead</summary><div class="pf-grid"><div class="admin-field"><label for="productImageUrl">Main photo link</label><input id="productImageUrl" placeholder="https://…"></div><div class="admin-field"><label for="productFrontImageUrl">Photo 2 link</label><input id="productFrontImageUrl" placeholder="https://…"></div><div class="admin-field"><label for="productBackImageUrl">Photo 3 link</label><input id="productBackImageUrl" placeholder="https://…"></div></div></details>
+  </section>
+  <section class="pf-section"><h3><b>5</b> Filters</h3>
+    <p class="quiet pf-hint">Customers use these to search and filter. They don’t show on the product listings.</p>
+    <div class="check-list" id="editorTags"></div>
+    <details class="pf-more"><summary>Add a new filter</summary><div class="inline-form quick-filter"><div class="admin-field"><label for="quickFilterName">New filter option</label><input id="quickFilterName" maxlength="80" placeholder="e.g. Teacher gifts"></div><button type="button" class="btn btn-outline btn-small" id="quickAddFilter">+ Add filter</button></div></details>
+  </section>
+  <details class="pf-section" id="variationSection"><summary><h3 id="variantAdminTitle"><b>6</b> Variations</h3><strong id="variantCount">0 variants</strong></summary>
+    <section class="variant-admin" aria-labelledby="variantAdminTitle">
+      <div class="section-line"><p class="quiet">Add colours, sizes, styles or other options. Each one needs its own SKU, and can have its own colour, price and photo. Ready-made press-ons do not use size options; list each finished set separately.</p><button type="button" class="btn btn-main btn-small" id="addVariant">+ Add variant</button></div>
+      <div class="admin-field"><label for="variantLabel">Option name</label><input id="variantLabel" maxlength="60" value="Colour" placeholder="Colour, Size, Style…"></div>
+      <details class="bulk-details"><summary>Add many options at once</summary>
       <div class="field-grid"><div class="admin-field"><label for="bulkPrefix">Numbered prefix</label><input id="bulkPrefix" value="Shade " maxlength="40"></div><div class="admin-field"><label for="bulkCount">Number of options</label><input id="bulkCount" type="number" min="1" max="250" value="60"></div></div>
       <button type="button" class="btn btn-outline btn-small" id="generateVariants">Generate numbered options</button>
       <div class="admin-field"><label for="bulkText">Or paste one option per line (name | SKU | optional hex colour | optional price)</label><textarea id="bulkText" rows="4" placeholder="Baby pink | NI-001 | #e7bdca | 80&#10;Mint | NI-002 | #b6d4ca&#10;Clear | NI-003"></textarea></div>
       <button type="button" class="btn btn-outline btn-small" id="importVariants">Add pasted options</button>
     </details>
-    <div class="section-line variant-count-row"><strong id="variantCount">0 variants</strong><button class="text-btn" id="clearVariants" type="button">Remove all variants</button></div>
-    <div id="variantEditorList" class="variant-editor-list"></div>
-  </section>
-
-  <label class="check-label"><input id="productActive" type="checkbox" checked> Display this product in the shop (when published)</label>
-  <label class="check-label"><input id="productDemo" type="checkbox"> Sample product (marked as sample, can be used to test WhatsApp)</label>
-  <div id="editorError" class="danger-note" role="alert"></div>
-  <div class="admin-footer"><button class="btn btn-outline" type="button" data-close="productEditor">Cancel</button><button class="btn btn-main" id="saveProduct" type="submit">Save &amp; preview product</button><button class="btn btn-outline" id="saveProductKeep" type="submit">Save &amp; keep managing</button></div>
+      <div class="section-line variant-count-row"><span></span><button class="text-btn" id="clearVariants" type="button">Remove all variants</button></div>
+      <div id="variantEditorList" class="variant-editor-list"></div>
+    </section>
+  </details>
+  <details class="pf-section" id="moreOptions"><summary><h3><b>7</b> More options</h3><span class="quiet">Promotion, launching soon, sample</span></summary>
+    <div class="promotion-editor" id="promotionField"><label class="check-label"><input type="checkbox" id="productPromotion"> Feature this product in Promotions</label><p class="quiet">It will also remain in its usual category. Enter its current selling price above.</p></div>
+    <label class="check-label"><input id="productLaunchingSoon" type="checkbox"> Product launching soon: show a preview without ordering or pricing</label>
+    <label class="check-label"><input id="productDemo" type="checkbox"> Sample product (marked as sample, can be used to test WhatsApp)</label>
+  </details>
+  <div class="pf-footer">
+    <div id="editorError" class="danger-note" role="alert"></div>
+    <div class="pf-actions"><label class="check-label"><input id="productActive" type="checkbox" checked> Show in the shop</label><span class="spacer"></span><button class="btn btn-main" id="saveProductKeep" type="submit">Save</button><button class="btn btn-outline" id="saveProductNext" type="submit">Save &amp; add another</button><button class="btn btn-outline" id="saveProduct" type="submit">Save &amp; preview</button><button class="btn btn-outline" type="button" data-close="productEditor">Cancel</button></div>
+  </div>
 </form></div>
 </dialog>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
@@ -3165,6 +3217,27 @@ function collectionFor(p,catalogue=source()){return catalogue.collections.find(c
 function subcategoryFor(p,catalogue=source()){return collectionFor(p,catalogue)?.subcategories?.find(s=>s.id===p.subcategoryId)}
 function categoryById(id,catalogue=source()){return catalogue.collections.find(c=>c.id===id)}
 function isPressOnSize(dept,label){return dept==='presson'&&/\b(?:size|sizes|sizing)\b/i.test(String(label||''))}
+const PRINT_TYPES=['UV Printed Wrap','UV Printed','DTF Printed','Sublimation Printed'];
+const PRINT_DEFAULTS={'glass-can-cups':'UV Printed Wrap','tote-bags':'DTF Printed','stainless-steel-tumblers':'Sublimation Printed',mugs:'Sublimation Printed'};
+// A product that has never had a type of print chosen uses the one for its category.
+function printTypeFor(p,collectionId){if(p.department!=='printing')return '';if(p.printType===undefined)return PRINT_DEFAULTS[collectionId]||'';return PRINT_TYPES.includes(p.printType)?p.printType:''}
+// "Glass Can Cups" becomes "Glass Can Cup" on a product listing.
+function singular(name){
+ return name.split(' & ').map(part=>part.replace(/[A-Za-z]+$/,w=>{const l=w.toLowerCase();
+  if(['goods','kids','nails'].includes(l)||/(ss|us|is)$/.test(l)||!l.endsWith('s'))return w;
+  if(['hoodies','cookies','selfies'].includes(l))return w.slice(0,-1);
+  if(l.endsWith('ies'))return w.slice(0,-3)+'y';
+  return w.slice(0,/(ches|shes|sses|xes)$/.test(l)?-2:-1)})).join(' & ');
+}
+// 2.12 comes after 2.1 and 2.2, and 101 after 81. Products with variations use their highest SKU.
+const skuOrder=new Intl.Collator('en',{numeric:true}).compare;
+function sortSku(p){return p.variants.map(v=>v.sku).concat(p.variants.length?[]:p.sku).filter(Boolean).sort(skuOrder).pop()||p.sku}
+function highestSkuFirst(a,b){const x=sortSku(a),y=sortSku(b);return x&&y?skuOrder(y,x):x?-1:y?1:0}
+const STARTER_DESCRIPTIONS=[['d-glass-can-cup','Glass Can Cup','One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml'],['d-canvas-tote-bag','Canvas Tote Bag','Canvas Tote Bag'],['d-jute-tote-bag','Jute Tote Bag','Jute Tote Bag']].map(([id,title,text])=>({id,title,text}));
+function normalizeDescriptions(list){
+ if(!Array.isArray(list))return clone(STARTER_DESCRIPTIONS);
+ const ids=new Set();return list.filter(d=>d&&safeId(d.id)&&!ids.has(d.id)&&typeof d.title==='string'&&d.title.trim()&&typeof d.text==='string'&&d.text.trim()&&ids.add(d.id)).map(d=>({id:d.id,title:d.title.trim().slice(0,80),text:d.text.trim().slice(0,2000)}));
+}
 function normalizeCatalog(raw){
  if(!raw||!Array.isArray(raw.categories)||!Array.isArray(raw.products))throw Error('Catalogue must contain categories and products.');
  const legacy=Number(raw.version||0)<5;
@@ -3189,9 +3262,9 @@ function normalizeCatalog(raw){
    return {id:v.id,name:n,sku:typeof v.sku==='string'?v.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',color,price:v.price==null?null:roundPrice(v.price),image:validImage(v.image)?v.image:'',active:v.active!==false};
   });
   const collectionId=defaultCollectionFor(p,collections),collection=collections.find(c=>c.id===collectionId);
-  return {id:p.id,name:p.name.trim().slice(0,120),sku:typeof p.sku==='string'?p.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',price:roundPrice(p.price),department:p.department,collectionId,subcategoryId:defaultSubcategoryFor(p,collection),launchingSoon:p.launchingSoon===true,promotion:p.department==='printing'&&p.promotion===true,categories:[...new Set((Array.isArray(p.categories)?p.categories:[]).filter(c=>categories.includes(c)))],description:typeof p.description==='string'?p.description.slice(0,2000):'',image:validImage(p.image)?p.image:'',frontImage:validImage(p.frontImage)?p.frontImage:'',backImage:validImage(p.backImage)?p.backImage:'',active:p.active!==false,demo:p.demo===true,variantLabel:!isPressOnSize(p.department,p.variantLabel)&&typeof p.variantLabel==='string'&&p.variantLabel.trim()?p.variantLabel.trim().slice(0,60):'Colour',variants};
+  return {id:p.id,name:p.name.trim().slice(0,120),sku:typeof p.sku==='string'?p.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',price:roundPrice(p.price),department:p.department,collectionId,subcategoryId:defaultSubcategoryFor(p,collection),printType:printTypeFor(p,collectionId),launchingSoon:p.launchingSoon===true,promotion:p.department==='printing'&&p.promotion===true,categories:[...new Set((Array.isArray(p.categories)?p.categories:[]).filter(c=>categories.includes(c)))],description:typeof p.description==='string'?p.description.slice(0,2000):'',image:validImage(p.image)?p.image:'',frontImage:validImage(p.frontImage)?p.frontImage:'',backImage:validImage(p.backImage)?p.backImage:'',active:p.active!==false,demo:p.demo===true,variantLabel:!isPressOnSize(p.department,p.variantLabel)&&typeof p.variantLabel==='string'&&p.variantLabel.trim()?p.variantLabel.trim().slice(0,60):'Colour',variants};
  });
- return {version:7,collections,promotionImage:validImage(raw.promotionImage)&&!raw.promotionImage.startsWith('demo:')?raw.promotionImage:'',revision:typeof raw.revision==='string'?raw.revision:'legacy',categories,products,siteContent:normalizeSiteContent(raw.siteContent)};
+ return {version:7,collections,promotionImage:validImage(raw.promotionImage)&&!raw.promotionImage.startsWith('demo:')?raw.promotionImage:'',revision:typeof raw.revision==='string'?raw.revision:'legacy',categories,products,descriptions:normalizeDescriptions(raw.descriptions),siteContent:normalizeSiteContent(raw.siteContent)};
 }
 let published=normalizeCatalog(JSON.parse($('embeddedCatalog').textContent));
 let draft=null,preview=false,page='home',department='printing',selectedCollection='',selectedSubcategory='',selectedAudience='',themes=new Set(),search='',sorting='default',delivery='',adminTab='products',editingId=null,editingImage='',editingExtraImages={front:'',back:''},editingExtraTokens={front:0,back:0},editingVariants=[],editingSession=0,imageBusy=0,selectedDetail=null,selectedVariant=null,selectedVariants=new Set(),selectedPhotoView='main',variantQuery='',draftNotice='';
@@ -3331,7 +3404,8 @@ $('browseButton').onclick=()=>$('shopBody').scrollIntoView({behavior:matchMedia(
 function categoryMatch(p){if(!isShopPage(page))return false;const inShop=page==='printing'?p.department==='printing':p.department!=='printing';if(!inShop)return false;if(selectedCollection===PROMOTIONS)return page==='printing'&&p.promotion===true;if(selectedCollection&&selectedCollection!=='all')return p.collectionId===selectedCollection&&(!selectedSubcategory||selectedSubcategory==='all'||p.subcategoryId===selectedSubcategory);return page==='printing'||department==='nails'||p.department===department}
 function visibleProducts(){
  const term=search.toLowerCase();
- const items=activeProducts().filter(p=>categoryMatch(p)&&(!selectedAudience||p.categories.includes(selectedAudience))&&(!themes.size||p.categories.some(c=>themes.has(c)))&&(!term||[p.name,p.description,DEPT[p.department],collectionFor(p)?.name,subcategoryFor(p)?.name,...p.categories,...p.variants.map(v=>v.name)].join(' ').toLowerCase().includes(term)));
+ const items=activeProducts().filter(p=>categoryMatch(p)&&(!selectedAudience||p.categories.includes(selectedAudience))&&(!themes.size||p.categories.some(c=>themes.has(c)))&&(!term||[p.name,p.description,p.printType,DEPT[p.department],collectionFor(p)?.name,subcategoryFor(p)?.name,...p.categories,...p.variants.map(v=>v.name)].join(' ').toLowerCase().includes(term)));
+ items.sort(highestSkuFirst);
  if(sorting==='low')items.sort((a,b)=>priceRange(a).min-priceRange(b).min);if(sorting==='high')items.sort((a,b)=>priceRange(b).min-priceRange(a).min);if(sorting==='az')items.sort((a,b)=>a.name.localeCompare(b.name));
  return items;
 }
@@ -3401,10 +3475,10 @@ function updateShop(){
  const items=visibleProducts();$('resultCount').textContent=items.length+' '+(items.length===1?'product':'products');
  $('clearFilters').classList.toggle('hide',!themes.size&&!search&&!selectedAudience&&sorting==='default'&&(page==='printing'||department==='nails'));
  $('productGrid').innerHTML=items.length?items.map((p,i)=>{
-  const vs=activeVariants(p),has=p.variants.length>0,label=p.variantLabel.toLowerCase();const badgeText=label==='colour'||label==='color'?vs.length+' '+(vs.length===1?'colour':'colours'):label==='size'?vs.length+' '+(vs.length===1?'size':'sizes'):vs.length+' '+(vs.length===1?'option':'options');const badge=has?'<span class="variant-badge">'+badgeText+'</span>':'';
+  const vs=activeVariants(p),has=p.variants.length>0,label=p.variantLabel.toLowerCase();const badgeText=label==='colour'||label==='color'?vs.length+' '+(vs.length===1?'colour':'colours'):label==='size'?vs.length+' '+(vs.length===1?'size':'sizes'):vs.length+' '+(vs.length===1?'option':'options');const badge=has?'<span class="variant-badge">'+badgeText+' available</span>':'';
   
   const action=p.launchingSoon?'<span class="launch-status">'+LAUNCH_MESSAGE+'</span>':!canBuy(p)?'<button class="add" disabled>Choose options</button>':has?'<button class="add" data-detail="'+esc(p.id)+'">Choose options</button>':'<button class="add" data-add="'+esc(p.id)+'">+ Add to bag</button>';
-  return '<article class="product" id="product-'+esc(p.id)+'" style="animation-delay:'+Math.min(i,9)*40+'ms"><button class="product-image-btn" data-detail="'+esc(p.id)+'" aria-label="View '+esc(p.name)+'">'+photo(p)+(p.demo?'<span class="image-caption">Sample</span>':!p.image&&collectionFor(p)?.image?'<span class="image-caption">Illustration</span>':'')+badge+'</button><div class="product-content"><div class="dept">'+esc(subcategoryFor(p)?.name||collectionFor(p)?.name||DEPT[p.department])+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div><button class="product-name" data-detail="'+esc(p.id)+'">'+esc(p.name)+'</button>'+swatchMarkup(p)+'<div class="product-tags">'+p.categories.map(c=>'<span class="tiny-tag">'+esc(c)+'</span>').join('')+'</div><div class="product-bottom"><span class="price">'+priceLabel(p)+'</span>'+action+'</div></div></article>';
+  return '<article class="product" id="product-'+esc(p.id)+'" style="animation-delay:'+Math.min(i,9)*40+'ms"><button class="product-image-btn" data-detail="'+esc(p.id)+'" aria-label="View '+esc(p.name)+'">'+photo(p)+(p.demo?'<span class="image-caption">Sample</span>':!p.image&&collectionFor(p)?.image?'<span class="image-caption">Illustration</span>':'')+badge+'</button><div class="product-content"><div class="listing-meta"><div class="dept">'+esc(singular(subcategoryFor(p)?.name||collectionFor(p)?.name||DEPT[p.department]))+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div>'+(p.printType?'<span class="print-type">'+esc(p.printType)+'</span>':'')+'</div><button class="product-name" data-detail="'+esc(p.id)+'">'+esc(p.name)+'</button>'+(p.description?'<p class="product-description">'+esc(p.description)+'</p>':'')+swatchMarkup(p)+'<div class="product-bottom"><span class="price">'+priceLabel(p)+'</span>'+action+'</div></div></article>';
  }).join(''):(selectedCollection===PROMOTIONS&&!relevant.length?'<div class="empty launch-empty"><h3>New promotions coming soon</h3><p>Check back for our next special offer.</p></div>':!relevant.length?'<div class="empty launch-empty"><h3>'+LAUNCH_MESSAGE+'</h3></div>':'<div class="empty"><h3>No products found</h3><p>Try another theme or search term.</p><button class="btn btn-outline" data-reset>Clear filters</button></div>');
  updateBagCount();
 }
@@ -3720,12 +3794,13 @@ function renderAdmin(tab=adminTab){
  collectionImageSession++;adminTab=tab;document.querySelectorAll('[data-admin-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.adminTab===tab)));const area=$('adminContent');status('');
  if(tab==='products'){
   area.innerHTML='<div class="admin-actions"><h3 class="admin-title">Products ('+draft.products.length+')</h3><span class="spacer"></span><button class="btn btn-outline btn-small" id="removeSamples">Remove sample products</button><button class="btn btn-main btn-small" id="newProduct">+ Add product</button></div><p class="admin-tip">Select the shop, product category and optional subcategory. Create new categories, images and filter options while editing a product. Tick Promotions to feature a Rose Printing item in both the promotion collection and its normal category. No stock quantities are tracked. Save &amp; preview shows your draft; click Publish changes to update your live catalogue.</p><div class="admin-search-row"><input type="search" class="search" id="adminSearch" placeholder="Search products, SKUs, themes or variants…" aria-label="Search your products"><label class="check-label"><input type="checkbox" id="adminPromotionsOnly"> Promotions only</label></div><div id="adminProductList" class="admin-list"></div>';
-  const list=()=>{const q=$('adminSearch').value.toLowerCase().trim(),items=draft.products.filter(p=>(!$('adminPromotionsOnly').checked||p.promotion)&&[p.name,p.sku,DEPT[p.department],collectionFor(p,draft)?.name,subcategoryFor(p,draft)?.name,p.promotion?'Promotions':'',...p.categories,...p.variants.flatMap(v=>[v.name,v.sku])].join(' ').toLowerCase().includes(q));$('adminProductList').innerHTML=items.length?items.map(p=>'<div class="admin-row">'+photo(p,null,draft)+'<div><h4>'+esc(p.name)+'</h4><div class="quiet">'+esc(DEPT[p.department])+' · '+esc(collectionFor(p,draft)?.name||'')+(subcategoryFor(p,draft)?' / '+esc(subcategoryFor(p,draft).name):'')+' · '+(p.launchingSoon?LAUNCH_MESSAGE:format(cents(p))+' base')+' · '+(productVisible(p,draft)?'Visible in draft':p.active?'Hidden by category':'Hidden')+(p.promotion?' · Promotion':'')+(p.demo?' · Sample':'')+(p.variants.length?' · '+p.variants.length+' variants':'')+'</div><div class="quiet">'+esc(p.categories.join(', '))+'</div></div><div class="admin-actions"><button class="btn btn-outline btn-small" data-edit="'+esc(p.id)+'">Edit</button><button class="btn btn-outline btn-small" data-preview-product="'+esc(p.id)+'" '+(!productVisible(p,draft)?'disabled':'')+'>Preview</button><button class="btn btn-outline btn-small" data-toggle="'+esc(p.id)+'">'+(p.active?'Hide':'Show')+'</button><button class="btn btn-danger btn-small" data-delete="'+esc(p.id)+'">Delete</button></div></div>').join(''):'<div class="empty"><h3>No products here</h3><p>Add your first product or change the search.</p></div>'};list();$('adminSearch').oninput=list;$('adminPromotionsOnly').onchange=list;$('newProduct').onclick=()=>editProduct(null);
+  const list=()=>{const q=$('adminSearch').value.toLowerCase().trim(),items=draft.products.filter(p=>(!$('adminPromotionsOnly').checked||p.promotion)&&[p.name,p.sku,DEPT[p.department],collectionFor(p,draft)?.name,subcategoryFor(p,draft)?.name,p.promotion?'Promotions':'',...p.categories,...p.variants.flatMap(v=>[v.name,v.sku])].join(' ').toLowerCase().includes(q)).sort(highestSkuFirst);$('adminProductList').innerHTML=items.length?items.map(p=>'<div class="admin-row">'+photo(p,null,draft)+'<div><h4>'+esc(p.name)+'</h4><div class="quiet">'+(sortSku(p)?'SKU '+esc(p.variants.length?p.variants.map(v=>v.sku).join(', '):p.sku):'<b>No SKU</b>')+' · '+esc(DEPT[p.department])+' · '+esc(collectionFor(p,draft)?.name||'')+(subcategoryFor(p,draft)?' / '+esc(subcategoryFor(p,draft).name):'')+' · '+(p.launchingSoon?LAUNCH_MESSAGE:format(cents(p))+' base')+' · '+(productVisible(p,draft)?'Visible in draft':p.active?'Hidden by category':'Hidden')+(p.promotion?' · Promotion':'')+(p.demo?' · Sample':'')+(p.variants.length?' · '+p.variants.length+' variants':'')+'</div><div class="quiet">'+esc(p.categories.join(', '))+'</div></div><div class="admin-actions"><button class="btn btn-outline btn-small" data-edit="'+esc(p.id)+'">Edit</button><button class="btn btn-outline btn-small" data-preview-product="'+esc(p.id)+'" '+(!productVisible(p,draft)?'disabled':'')+'>Preview</button><button class="btn btn-outline btn-small" data-toggle="'+esc(p.id)+'">'+(p.active?'Hide':'Show')+'</button><button class="btn btn-danger btn-small" data-delete="'+esc(p.id)+'">Delete</button></div></div>').join(''):'<div class="empty"><h3>No products here</h3><p>Add your first product or change the search.</p></div>'};list();$('adminSearch').oninput=list;$('adminPromotionsOnly').onchange=list;$('newProduct').onclick=()=>editProduct(null);
   $('removeSamples').onclick=()=>{if(!draft.products.some(p=>p.demo)){status('There are no sample products.');return}if(!confirm('Remove all sample products from this private draft?'))return;draft.products=draft.products.filter(p=>!p.demo);renderAdmin('products');draftSaved('Sample products removed.')};
  }else if(tab==='collections'){renderCollectionsAdmin();
  }else if(tab==='categories'){
   area.innerHTML='<h3 class="admin-title">Filter options</h3><p class="admin-tip">Create themes, audiences and other filters such as Christian, Afrikaans, Book merch, Women, Men, Kids, Girl and Boy. Assign several to the same product.</p><form id="addCategoryForm" class="inline-form"><div class="admin-field"><label for="newCategory">New filter option</label><input id="newCategory" maxlength="80" required placeholder="e.g. Teacher gifts"></div><button class="btn btn-main" type="submit">Add filter option</button></form><div class="admin-list">'+(draft.categories.length?draft.categories.map(c=>'<div class="admin-row" style="grid-template-columns:1fr auto"><div><h4>'+esc(c)+'</h4><div class="quiet">'+draft.products.filter(p=>p.categories.includes(c)).length+' assigned products</div></div><div class="admin-actions"><button class="btn btn-outline btn-small" data-rename-cat="'+esc(c)+'">Rename</button><button class="btn btn-danger btn-small" data-delete-cat="'+esc(c)+'">Delete</button></div></div>').join(''):'<div class="empty"><p>No categories yet.</p></div>')+'</div>';
   $('addCategoryForm').onsubmit=e=>{e.preventDefault();const name=$('newCategory').value.trim();if(!name||draft.categories.some(c=>c.toLowerCase()===name.toLowerCase())){status('Choose a unique category name.',true);return}draft.categories.push(name);renderAdmin('categories');draftSaved('Filter option added.')};
+ }else if(tab==='descriptions'){renderDescriptionsAdmin();
  }else if(tab==='promotions'){renderPromotionAdmin();
  }else if(tab==='pages'){renderPagesAdmin();
  }else if(tab==='dashboard'){renderDashboard();
@@ -4028,16 +4103,78 @@ function updateSubcategorySelect(selected=''){
  $('productSubcategory').innerHTML='<option value="">No subcategory / all products</option>'+choices.map(s=>'<option value="'+esc(s.id)+'">'+esc(s.name)+(s.active?'':' (hidden)')+'</option>').join('');
  $('productSubcategory').value=choices.some(s=>s.id===selected)?selected:'';
 }
-function updateCollectionSelect(selected='',sub=''){const dept=$('productDepartment').value,choices=draft.collections.filter(c=>c.department===dept);$('productCollection').innerHTML=choices.map(c=>'<option value="'+esc(c.id)+'">'+esc(c.name)+(c.active?'':' (hidden)')+'</option>').join('');$('productCollection').value=choices.some(c=>c.id===selected)?selected:(choices[0]?.id||'');updateSubcategorySelect(sub);}
+function updateCollectionSelect(selected='',sub=''){const dept=$('productDepartment').value,choices=draft.collections.filter(c=>c.department===dept);$('productCollection').innerHTML=choices.map(c=>'<option value="'+esc(c.id)+'">'+esc(c.name)+(c.active?'':' (hidden)')+'</option>').join('');$('productCollection').value=choices.some(c=>c.id===selected)?selected:(choices[0]?.id||'');updateSubcategorySelect(sub);applyPrintDefault();}
 function updatePromotionEditor(){const print=$('productDepartment').value==='printing';$('promotionField').classList.toggle('hide',!print);$('productPromotion').disabled=!print;if(!print)$('productPromotion').checked=false;}
 $('productDepartment').addEventListener('change',()=>{updateCollectionSelect();updatePromotionEditor()});
-$('productCollection').addEventListener('change',()=>updateSubcategorySelect());
+$('productCollection').addEventListener('change',()=>{updateSubcategorySelect();applyPrintDefault()});
 $('quickNewCategory').onclick=()=>openTaxonomy('category','', '',true);
 $('quickNewSubcategory').onclick=()=>openTaxonomy('subcategory',$('productCollection').value,'',true);
 function renderEditorTags(selected=[]){$('editorTags').innerHTML=draft.categories.map(c=>'<label class="check-chip"><input type="checkbox" name="tag" value="'+esc(c)+'" '+(selected.includes(c)?'checked':'')+'>'+esc(c)+'</label>').join('')||'<span class="quiet">No filter options yet.</span>'}
 $('quickAddFilter').onclick=()=>{const name=$('quickFilterName').value.trim();if(!name||name.length>80){editorMessage('Enter a filter name under 80 characters.');return}const selected=[...$('editorTags').querySelectorAll('input:checked')].map(x=>x.value);let existing=draft.categories.find(x=>x.toLowerCase()===name.toLowerCase());if(!existing){draft.categories.push(name);existing=name;draftSaved('Filter option added.')}renderEditorTags([...selected,existing]);$('quickFilterName').value='';editorMessage('Filter option selected.')};
 function updateLaunchEditor(){$('productPrice').required=!$('productLaunchingSoon').checked}
 $('productLaunchingSoon').onchange=updateLaunchEditor;
+/* Type of print, saved descriptions and quick repeat entry on the product form */
+let printTypeTouched=false;
+function applyPrintDefault(){
+ const print=$('productDepartment').value==='printing';$('printTypeField').classList.toggle('hide',!print);
+ if(!print)$('productPrintType').value='';else if(!printTypeTouched)$('productPrintType').value=PRINT_DEFAULTS[$('productCollection').value]||'';
+}
+$('productPrintType').innerHTML='<option value="">None / not printed</option>'+PRINT_TYPES.map(t=>'<option>'+t+'</option>').join('');
+$('productPrintType').addEventListener('change',()=>{printTypeTouched=true});
+function renderDescriptionPick(){
+ const text=$('productDescription').value.trim(),match=draft.descriptions.find(d=>d.text===text);
+ $('descriptionPick').innerHTML='<option value="">'+(draft.descriptions.length?'Choose a description…':'No saved descriptions yet')+'</option>'+draft.descriptions.map(d=>'<option value="'+esc(d.id)+'">'+esc(d.title)+'</option>').join('');
+ $('descriptionPick').value=match?.id||'';
+}
+$('descriptionPick').addEventListener('change',e=>{
+ const d=draft.descriptions.find(x=>x.id===e.target.value);if(!d)return;
+ const now=$('productDescription').value.trim();
+ if(now&&!draft.descriptions.some(x=>x.text===now)&&!confirm('Replace the description you typed with “'+d.title+'”?')){renderDescriptionPick();return}
+ $('productDescription').value=d.text;
+});
+$('productDescription').addEventListener('input',()=>{const text=$('productDescription').value.trim();$('descriptionPick').value=draft.descriptions.find(d=>d.text===text)?.id||''});
+function checkDescription(title,text,id=''){
+ if(!title||title.length>80)throw Error('Give the description a heading under 80 characters.');
+ if(!text||text.length>2000)throw Error('Type the description text first.');
+ if(draft.descriptions.some(d=>d.id!==id&&d.title.toLowerCase()===title.toLowerCase()))throw Error('You already have a saved description called “'+title+'”.');
+}
+$('descriptionSave').onclick=()=>{
+ try{const title=$('descriptionHeading').value.trim(),text=$('productDescription').value.trim();checkDescription(title,text);
+  draft.descriptions.push({id:uid('d'),title,text});$('descriptionHeading').value='';$('descriptionSaveBox').open=false;renderDescriptionPick();editorMessage('');toast('Description “'+title+'” saved');draftSaved('Description saved.');
+ }catch(err){editorMessage(err.message)}
+};
+$('descriptionHeading').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('descriptionSave').click()}});
+function setupProductForm(p){
+ printTypeTouched=false;applyPrintDefault();if(p)$('productPrintType').value=p.printType;
+ renderDescriptionPick();$('descriptionHeading').value='';$('nextNote').classList.add('hide');$('saveProductNext').disabled=false;
+ $('productForm').querySelectorAll('details').forEach(d=>d.open=false);
+ $('variationSection').open=!!p?.variants.length;$('moreOptions').open=!!(p&&(p.promotion||p.launchingSoon||p.demo));
+}
+function addNextProduct(last){
+ editProduct(null);
+ $('productDepartment').value=last.department;updateCollectionSelect(last.collectionId,last.subcategoryId);updatePromotionEditor();
+ $('productPrintType').value=last.printType;$('productPrice').value=last.price;$('productDescription').value=last.description;renderDescriptionPick();
+ $('nextNote').classList.remove('hide');$('productEditor').scrollTop=0;$('productName').focus({preventScroll:true});
+}
+/* Descriptions tab */
+let editingDescription='';
+function renderDescriptionsAdmin(){
+ const d=draft.descriptions.find(x=>x.id===editingDescription);if(!d)editingDescription='';
+ $('adminContent').innerHTML='<h3 class="admin-title">Saved descriptions</h3><p class="admin-tip">Save the descriptions you use often, each with a heading. When you add a product, choose the heading and the description fills in. Customers never see the headings.</p><form id="descForm" class="admin-form admin-box"><div class="admin-field"><label for="descTitle">Heading</label><input id="descTitle" maxlength="80" required placeholder="e.g. Glass Can Cup"></div><div class="admin-field"><label for="descText">Description</label><textarea id="descText" rows="3" maxlength="2000" required placeholder="e.g. One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml"></textarea></div><div class="admin-actions"><button class="btn btn-main" type="submit">'+(d?'Save changes':'+ Add description')+'</button>'+(d?'<button class="btn btn-outline" type="button" data-desc-cancel>Cancel</button>':'')+'</div></form><div class="admin-list">'+(draft.descriptions.map(x=>{const n=draft.products.filter(p=>p.description===x.text).length;return '<div class="admin-row desc-row"><div><h4>'+esc(x.title)+'</h4><div class="desc-text">'+esc(x.text)+'</div><div class="quiet">Used on '+n+' '+(n===1?'product':'products')+'</div></div><div class="admin-actions"><button class="btn btn-outline btn-small" data-desc-edit="'+esc(x.id)+'">Edit</button><button class="btn btn-danger btn-small" data-desc-delete="'+esc(x.id)+'">Delete</button></div></div>'}).join('')||'<p class="quiet">No saved descriptions yet.</p>')+'</div>';
+ $('descTitle').value=d?.title||'';$('descText').value=d?.text||'';
+ $('descForm').onsubmit=e=>{e.preventDefault();
+  try{const title=$('descTitle').value.trim(),text=$('descText').value.trim();checkDescription(title,text,editingDescription);let extra='';
+   if(d){const using=draft.products.filter(p=>p.description===d.text);if(text!==d.text&&using.length&&confirm('Also update the '+using.length+' '+(using.length===1?'product':'products')+' using this description?')){using.forEach(p=>p.description=text);extra=' '+using.length+' '+(using.length===1?'product':'products')+' updated.'}d.title=title;d.text=text}
+   else draft.descriptions.push({id:uid('d'),title,text});
+   editingDescription='';renderAdmin('descriptions');draftSaved('Description saved.'+extra);
+  }catch(err){status(err.message,true)}};
+}
+$('adminContent').addEventListener('click',e=>{
+ const b=e.target.closest('[data-desc-edit],[data-desc-delete],[data-desc-cancel]');if(!b)return;
+ if(b.dataset.descDelete){const d=draft.descriptions.find(x=>x.id===b.dataset.descDelete);if(!d||!confirm('Delete the saved description “'+d.title+'”? Products that use it keep their text.'))return;draft.descriptions=draft.descriptions.filter(x=>x!==d);renderAdmin('descriptions');draftSaved('Description deleted.');return}
+ editingDescription=b.dataset.descEdit||'';renderDescriptionsAdmin();if(editingDescription){$('descTitle').scrollIntoView({block:'center'});$('descTitle').focus()}
+});
+
 function editProduct(id){
  if(!OWNER_LOCAL||!ownerUnlocked||!draft)return;
  const p=id?draft.products.find(x=>x.id===id):null;if(id&&!p)return;
@@ -4045,7 +4182,7 @@ function editProduct(id){
  $('editorTitle').textContent=p?'Edit product':'Add product';$('productName').value=p?.name||'';$('productSku').value=p?.sku||'';$('productPrice').value=p?.price??'';$('productDepartment').value=p?.department||'printing';updateCollectionSelect(p?.collectionId||'',p?.subcategoryId||'');$('productPromotion').checked=p?.promotion===true;updatePromotionEditor();$('productLaunchingSoon').checked=p?.launchingSoon??false;updateLaunchEditor();$('productDescription').value=p?.description||'';$('productActive').checked=p?.active??true;$('productDemo').checked=p?.demo??false;
  $('productImage').value='';$('productImageUrl').value=editingImage&&!editingImage.startsWith('data:')&&!editingImage.startsWith('demo:')?editingImage:'';for(const slot of ['front','back']){$(extraField(slot,'Image')).value='';const image=editingExtraImages[slot];$(extraField(slot,'ImageUrl')).value=externalPhotoValue(image);updateExtraPhotoPreview(slot)}$('variantLabel').value=p?.variantLabel||'Colour';$('bulkText').value='';$('bulkPrefix').value='Shade ';$('bulkCount').value=60;
  renderEditorTags(p?.categories||[]);$('quickFilterName').value='';
- $('editorError').textContent='';$('saveProduct').disabled=false;$('saveProductKeep').disabled=false;updateEditorPhoto();renderVariantEditor();openDialog('productEditor');
+ $('editorError').textContent='';$('saveProduct').disabled=false;$('saveProductKeep').disabled=false;updateEditorPhoto();renderVariantEditor();setupProductForm(p);openDialog('productEditor');$('productEditor').scrollTop=0;
 }
 function updateEditorPhoto(){$('editorImagePreview').innerHTML=photo({image:editingImage,name:'Product photo preview'})}
 function editorMessage(text){$('editorError').textContent=text}
@@ -4069,8 +4206,8 @@ async function prepareImage(file){
   const w=bitmap.width||bitmap.naturalWidth,h=bitmap.height||bitmap.naturalHeight,scale=Math.min(1,1000/Math.max(w,h));const canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(w*scale));canvas.height=Math.max(1,Math.round(h*scale));const ctx=canvas.getContext('2d');if(!ctx)throw Error('Image conversion unavailable.');ctx.drawImage(bitmap,0,0,canvas.width,canvas.height);const result=canvas.toDataURL('image/webp',.8);if(!validImage(result))throw Error('Could not prepare photo.');return result;
  }finally{bitmap?.close?.();if(objectUrl)URL.revokeObjectURL(objectUrl)}
 }
-function beginImage(){imageBusy++;$('saveProduct').disabled=true;$('saveProductKeep').disabled=true;editorMessage('Preparing image…')}
-function finishImage(session,error){if(session!==editingSession)return;imageBusy=Math.max(0,imageBusy-1);$('saveProduct').disabled=imageBusy>0;$('saveProductKeep').disabled=imageBusy>0;editorMessage(error||'')}
+function beginImage(){imageBusy++;$('saveProduct').disabled=true;$('saveProductKeep').disabled=true;$('saveProductNext').disabled=true;editorMessage('Preparing image…')}
+function finishImage(session,error){if(session!==editingSession)return;imageBusy=Math.max(0,imageBusy-1);$('saveProduct').disabled=imageBusy>0;$('saveProductKeep').disabled=imageBusy>0;$('saveProductNext').disabled=imageBusy>0;editorMessage(error||'')}
 $('productImageUrl').addEventListener('change',e=>{const v=e.target.value.trim();if(v&&!validImage(v)){editorMessage('Use a valid HTTPS photo URL.');return}if(v){editingImage=v;$('productImage').value=''}else if(!editingImage.startsWith('data:')&&!editingImage.startsWith('demo:'))editingImage='';updateEditorPhoto();editorMessage('')});
 $('removeImage').onclick=()=>{editingImage='';$('productImage').value='';$('productImageUrl').value='';updateEditorPhoto()};
 $('productImage').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;const session=editingSession;beginImage();let error='';try{const url=await prepareImage(file);if(session===editingSession){editingImage=url;$('productImageUrl').value='';updateEditorPhoto()}}catch(err){error='Image upload failed: '+err.message}finally{finishImage(session,error)}});
@@ -4143,16 +4280,17 @@ $('productForm').onsubmit=e=>{
   const variants=finalVariants(editingVariants),variantLabel=$('variantLabel').value.trim()||'Colour',id=editingId||uid('p');
   const collectionId=$('productCollection').value,department=$('productDepartment').value;if(!draft.collections.some(c=>c.id===collectionId&&c.department===department))throw Error('Choose a valid product collection.');if(variants.length&&isPressOnSize(department,variantLabel))throw Error('Ready-made press-on sets cannot have size options. List each finished set as a separate product.');
   const subcategoryId=$('productSubcategory').value;if(subcategoryId&&!categoryById(collectionId,draft).subcategories.some(s=>s.id===subcategoryId))throw Error('Choose a valid subcategory.');
-  const p={id,name,sku:$('productSku').value.replace(/[\r\n]/g,' ').trim().slice(0,100),price:roundPrice(price),launchingSoon,department,collectionId,subcategoryId,promotion:department==='printing'&&$('productPromotion').checked,categories:[...$('editorTags').querySelectorAll('input:checked')].map(x=>x.value),description:$('productDescription').value.trim(),image:url||editingImage,frontImage,backImage,active:$('productActive').checked,demo:$('productDemo').checked,variantLabel,variants};
+  const p={id,name,sku:$('productSku').value.replace(/[\r\n]/g,' ').trim().slice(0,100),price:roundPrice(price),printType:department==='printing'?$('productPrintType').value:'',launchingSoon,department,collectionId,subcategoryId,promotion:department==='printing'&&$('productPromotion').checked,categories:[...$('editorTags').querySelectorAll('input:checked')].map(x=>x.value),description:$('productDescription').value.trim(),image:url||editingImage,frontImage,backImage,active:$('productActive').checked,demo:$('productDemo').checked,variantLabel,variants};
   const i=draft.products.findIndex(x=>x.id===id);if(i>=0)draft.products[i]=p;else draft.products.push(p);
   closeDialog('productEditor');renderAdmin('products');
   const message='Product saved'+(variants.length?' with '+variants.length+' variants':'')+'.';
   const saving=draftSaved(message);
-  if(e.submitter?.id!=='saveProductKeep'){
+  if(e.submitter?.id==='saveProductNext'){addNextProduct(p);toast('“'+p.name+'” saved. Add the next one.')}
+  else if(e.submitter?.id==='saveProduct'){
    if(previewSavedProduct(p))saving.then(ok=>toast(ok?'Product saved — private preview. Click Publish changes to make it live.':'Product preview is open. Draft storage failed; publish or download a backup before closing.'));
    else saving.then(()=>status('Product saved but not visible: check the product, category and subcategory visibility.',true));
   }
- }catch(err){editorMessage(err.message);if(err.variant){const el=$('variantEditorList').querySelector('[data-variant-row="'+err.variant+'"] [data-field="'+err.field+'"]');el?.scrollIntoView({block:'center'});el?.focus()}}
+ }catch(err){editorMessage(err.message);if(err.variant){$('variationSection').open=true;const el=$('variantEditorList').querySelector('[data-variant-row="'+err.variant+'"] [data-field="'+err.field+'"]');el?.scrollIntoView({block:'center'});el?.focus()}}
 };
 if(matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches){
  document.querySelectorAll('[data-tilt]').forEach(el=>{el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.setProperty('--rx',(-y*6).toFixed(2)+'deg');el.style.setProperty('--ry',(x*6).toFixed(2)+'deg')});el.addEventListener('pointerleave',()=>{el.style.setProperty('--rx','0deg');el.style.setProperty('--ry','0deg')})});
