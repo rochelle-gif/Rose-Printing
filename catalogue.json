@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0f3d7bd6-4eed-4cde-8179-0a66e0012b5a",
+  "revision": "release-7f39ec23-c4fd-4457-9c40-3bff265190a2",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1933,7 +1933,7 @@
     },
     {
       "id": "p-8411c7ad-bcac-44cb-8e4f-8529b12e317b",
-      "name": "Surfing Santa",
+      "name": "Surfing Santa Christmas",
       "sku": "5.2",
       "price": 40,
       "department": "printing",
@@ -2169,6 +2169,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
+        "Gifts",
         "Christmas"
       ],
       "description": "Drawstring Bag",
@@ -2721,7 +2722,10 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Gifts",
+        "Christmas"
+      ],
       "description": "Drawstring Bag",
       "image": "catalogue-images/ae4d474744be7f0f9384599c4cf8270f869dfc0c.png",
       "frontImage": "catalogue-images/3e64003baab46d4830bfe2b9577ecc03fb47ae21.png",
@@ -2733,7 +2737,7 @@
     },
     {
       "id": "p-8fdb03a6-45fc-402d-9ce1-1fd16d7e40bc",
-      "name": "Lantern",
+      "name": "Lantern Christmas",
       "sku": "5.9",
       "price": 40,
       "department": "printing",
@@ -2743,10 +2747,38 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Gifts",
+        "Christmas"
+      ],
       "description": "Drawstring Bag",
       "image": "catalogue-images/bdd910270d6d989576be597fe0e9e885c12d6ab2.png",
       "frontImage": "catalogue-images/4b202ea26ae436e955eabafc88fd91f5e07513ae.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-1b5d60be-c45d-45ad-b70f-f681b5eb0d3f",
+      "name": "Prayer Christmas",
+      "sku": "5.8",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Christmas"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/b68c100fb4fb337164e64fff71aa6ed07a9d4086.png",
+      "frontImage": "catalogue-images/ee5f7432bf85cb623323c4e0ee39446d23d0038a.png",
       "backImage": "",
       "active": true,
       "demo": false,
