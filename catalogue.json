@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-c80d212c-fa74-4584-8a47-df3809e73e62",
+  "revision": "release-018ac41d-68d6-4e27-a95d-766b5b6ec0d3",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -448,7 +448,8 @@
     "Kids",
     "Girl",
     "Boy",
-    "English"
+    "English",
+    "Christmas"
   ],
   "products": [
     {
@@ -1014,6 +1015,48 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-ae3f0a4a-ca69-4073-a7e9-6f6021c9ed17",
+      "name": "Grinch Heart",
+      "sku": "2.9",
+      "price": 130,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/a4d8d3cd0e868db1eb9f6d500de2c7e38541fbe0.png",
+      "frontImage": "catalogue-images/608e95fa1123d43644ea9e80f2657ba8a9ff27f3.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "id": "v-aed1414b-fd60-4c98-a98e-8533ca6ae903",
+          "name": "Grinch Joy",
+          "sku": "2.8",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/6f52e1808a0b334e526fa40ac4b9fa362b3b44b1.png",
+          "active": true
+        },
+        {
+          "id": "v-078baff2-3f01-4137-a296-815299ebb663",
+          "name": "Grinch Window",
+          "sku": "2.7",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/6f52e1808a0b334e526fa40ac4b9fa362b3b44b1.png",
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
