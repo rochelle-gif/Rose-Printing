@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-48e5d395-ce11-43d1-84e3-4a9f3f1f8fbe",
+  "revision": "release-e97af7ee-306c-457e-bcb2-f5d7343bb3ed",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1999,6 +1999,78 @@
           "color": "#8eb8cd",
           "price": null,
           "image": "catalogue-images/663234affdb0ed0bb45a149a6da75781c9c25e4b.webp",
+          "images": [],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-372f8a8b-9bcc-4fd9-9dc0-b7cf34529b9f",
+      "name": "Dust Brush",
+      "sku": "",
+      "price": 20,
+      "department": "nailproduct",
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-brushes",
+      "printType": "",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Dust Brush",
+      "image": "catalogue-images/3a7ed8707170a92d6b9cf7a1ae0403bb6695bce9.webp",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-82afc96c-3728-4908-9bb8-c935a2d14a5b",
+          "name": "Light Pink",
+          "sku": "Light Pink",
+          "color": "#f5aec5",
+          "price": null,
+          "image": "catalogue-images/8df0507306296458b3a780ee9331a7487b0dce9e.webp",
+          "images": [],
+          "active": true
+        },
+        {
+          "id": "v-a03eeed5-eedd-4035-84d9-003e65c4410d",
+          "name": "Dark Pink",
+          "sku": "Dark Pink",
+          "color": "#f25e8e",
+          "price": null,
+          "image": "catalogue-images/d1ac82e9847f02ba81a24796d5436b179fa11d73.webp",
+          "images": [],
+          "active": true
+        },
+        {
+          "id": "v-9b04bdf9-9418-46ee-a969-968d0f11a659",
+          "name": "Red",
+          "sku": "Red",
+          "color": "#fb4741",
+          "price": null,
+          "image": "catalogue-images/075d8dd051f4584542735dbb8cc6ce7bc497e915.webp",
+          "images": [],
+          "active": true
+        },
+        {
+          "id": "v-d15a0805-1884-4465-a090-21b1d3d37667",
+          "name": "Purple",
+          "sku": "Purple",
+          "color": "#a61e9e",
+          "price": null,
+          "image": "catalogue-images/7be7f605506c15487ca0797ad7659c4cdf9bd646.webp",
+          "images": [],
+          "active": true
+        },
+        {
+          "id": "v-c4976864-b327-4314-82b9-f23dc7efa37c",
+          "name": "Blue",
+          "sku": "Blue",
+          "color": "#1023cc",
+          "price": null,
+          "image": "catalogue-images/af7383c1fd2aee5c8e27e81c6779492ccda98a40.webp",
           "images": [],
           "active": true
         }
