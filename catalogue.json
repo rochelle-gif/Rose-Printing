@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-c5603263-00b7-42ff-9309-d9c04517f86f",
+  "revision": "release-cd504588-0a91-457d-83b4-f409552bf356",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3373,6 +3373,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/9d4457a945f4a33ca368406ca249c522b3c41fe3.png",
       "frontImage": "catalogue-images/5ab8669d752b364dbda0a7c8cd498ffa4431ac22.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-ad66e3ee-8536-4e71-9a31-5ef21d159358",
+      "name": "Dream Big Work Hard",
+      "sku": "35",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Men"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/6798fa55f5543d966915a73ead3456f986ffc11a.png",
+      "frontImage": "catalogue-images/e041a1876b60c9bc9d3abce6739e40298db16bff.png",
       "backImage": "",
       "active": true,
       "demo": false,
