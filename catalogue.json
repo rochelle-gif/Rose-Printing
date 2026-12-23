@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-edda20c7-9075-47ee-827b-50bf46bea501",
+  "revision": "release-f93a566c-da21-4a25-a109-0b8b4b77760c",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1544,6 +1544,31 @@
       "description": "Jute Tote Bag",
       "image": "catalogue-images/731e38dd848d9ed610fb70bd179e136ed3866e71.png",
       "frontImage": "catalogue-images/57c1873c0160a34d458427f39aa6492786474abf.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-c8f7051d-4a0f-4aee-8585-f15039f28f19",
+      "name": "Christian Lamb",
+      "sku": "3.7",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Gifts",
+        "Women"
+      ],
+      "description": "Jute Tote Bag",
+      "image": "catalogue-images/bf62941c05d0332645d8429ed0994c9a80d58566.png",
+      "frontImage": "catalogue-images/d59b9a8505d4ca7b1516e0f4e227b68d3daae1ce.png",
       "backImage": "",
       "active": true,
       "demo": false,
