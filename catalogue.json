@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-47c615f3-1964-49ad-a91e-cddd65e7a88f",
+  "revision": "release-b12177a2-3017-4fad-a62a-cd5b3e848bcc",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2183,7 +2183,7 @@
     {
       "id": "p-1c01562e-aae7-4e47-b009-fc02432700c1",
       "name": "Bells",
-      "sku": "4.4",
+      "sku": "5.4",
       "price": 40,
       "department": "printing",
       "collectionId": "tote-bags",
@@ -2192,7 +2192,10 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Afrikaans",
+        "Christmas"
+      ],
       "description": "Drawstring Bag",
       "image": "catalogue-images/01c22e79bc4746a7b4da5e1c5739731b843f6576.png",
       "frontImage": "catalogue-images/f4c803b635d81cf98012b81e68ab2e56467c37d5.png",
