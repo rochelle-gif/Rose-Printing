@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ce98be52-b62d-4279-a5fb-f831561cafae",
+  "revision": "release-447a34b9-94dc-4d69-912b-4f115b02b6fb",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3268,6 +3268,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/2be68f8d68edb69866060a94390d4a731b5f6c5e.png",
       "frontImage": "catalogue-images/6e4e6c8e34d881864cca17c15a956db7f72e33e2.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-e8ceee93-c8d7-47fa-90a3-5349f5c5a7dd",
+      "name": "Book & Glasses Pink",
+      "sku": "",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/803697f4462b7bab86008cb9c592ad624c58afda.png",
+      "frontImage": "catalogue-images/094c3ab213f63453e4e911c2ccf0a1e7da42e58d.png",
       "backImage": "",
       "active": true,
       "demo": false,
