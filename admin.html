@@ -3688,14 +3688,16 @@ function restoreDraft(){if(draft)return Promise.resolve(draft);if(!restorePromis
 async function loadDraft(){
  if(draft)return draft;
  const records=[await idbRead(),readStore(KEY.draft+':'+githubDraftKey(),null)].filter(r=>r&&r.catalogue).sort((a,b)=>(b.updated||0)-(a.updated||0));
- const record=records[0];
- if(record){try{const restored=normalizeCatalog(record.catalogue);if(record.baseRevision===published.revision||restored.revision===published.revision)draft=restored;else {downloadText(JSON.stringify(restored,null,2),'rose-stale-draft-backup.json','application/json');draftNotice='A previous-version draft was saved as a backup. Loaded the latest published catalogue instead to avoid overwriting updates.'}}catch{}}
+ const record=records[0];let stale=false;
+ if(record){try{const restored=normalizeCatalog(record.catalogue);if(record.baseRevision===published.revision||restored.revision===published.revision)draft=restored;else {stale=true;if(record.changed!==false){downloadText(JSON.stringify(restored,null,2),'rose-unpublished-changes-backup.json','application/json');draftNotice='This browser had changes that were never published, and the website was updated from somewhere else since. Those changes were downloaded once as a backup file, and the latest published version is open now.'}}}catch{}}
  
- restoredDraftFound=!!draft;if(!draft)draft=clone(published);return draft;
+ restoredDraftFound=!!draft;if(!draft)draft=clone(published);
+ if(stale)await persistDraft(); // replace the old copy, so it is handled once and not at every sign-in
+ return draft;
 }
 let saveChain=Promise.resolve();
 function persistDraft(){
- const key=githubDraftKey();const record={updated:Date.now(),baseRevision:published.revision,catalogue:clone(draft)};
+ const key=githubDraftKey();const record={updated:Date.now(),baseRevision:published.revision,changed:JSON.stringify(draft)!==JSON.stringify(published),catalogue:clone(draft)};
  saveChain=saveChain.catch(()=>{}).then(async()=>{const ok=await idbWrite(record,key);if(ok){removeStore(KEY.draft+':'+key);return true}return writeStore(KEY.draft+':'+key,record)});return saveChain;
 }
 function status(message,error=false){const el=$('adminStatus');el.textContent=message;el.classList.toggle('hide',!message);el.classList.toggle('error',error);if(error)el.scrollIntoView?.({block:'nearest'})}
