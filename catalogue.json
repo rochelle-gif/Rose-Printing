@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-c0b926f6-e176-43b3-8db1-1e632a718706",
+  "revision": "release-79832814-4c1d-42b6-bddc-e70f41e03f0f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -771,6 +771,30 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/ec6c1683003a5ebb9829dded35fcce19fc944ef2.png",
       "frontImage": "catalogue-images/113509c07f178fbbe21e6237a7a139fadcb1eeb8.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-1e3c4b80-a04b-4fa9-9f01-c7e291b51801",
+      "name": "Praying Woman",
+      "sku": "2.11",
+      "price": 130,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Gifts",
+        "Women"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/9ff77e2c20d37745422a0a7d537bbb86a72187df.png",
+      "frontImage": "catalogue-images/9f74ed828bd037c4e00153832d19342c8c93d29b.png",
       "backImage": "",
       "active": true,
       "demo": false,
