@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-09ffd227-9eb8-4ecf-93f4-ae246e724e40",
+  "revision": "release-045fdd95-b071-462a-a7f5-05ddf06554b6",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2660,6 +2660,32 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-65e9d791-d594-4146-8608-1579aec83e6e",
+      "name": "The Grinch",
+      "sku": "8.1",
+      "price": 230,
+      "department": "printing",
+      "collectionId": "stainless-steel-tumblers",
+      "subcategoryId": "skinny-20oz",
+      "printType": "Sublimation Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Kids",
+        "Christmas"
+      ],
+      "description": "Stainless Steel Skinny Tumbler with Lid and Straw 20oz 600ml",
+      "image": "catalogue-images/dbbc36f36a3a40914ec33c9aead2dcc823d403f9.png",
+      "frontImage": "catalogue-images/fa4303cb99bb59962994206f93e979658a232aa9.png",
+      "backImage": "catalogue-images/2fb85fc84dd14b321853b0255255532c0d552b2f.png",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
