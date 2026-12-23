@@ -434,22 +434,20 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-8164703f-f581-4653-a11c-73151ea2e369",
+  "revision": "release-a1e1fd6d-a03d-473c-960d-d39a7bfc94b8",
   "categories": [
     "Christian",
     "Afrikaans",
     "Book merch",
-    "Florals",
     "Gifts",
-    "UV gel",
-    "Nail care",
     "Women",
     "Men",
     "Kids",
     "Girl",
     "Boy",
     "English",
-    "Christmas"
+    "Christmas",
+    "Gaming"
   ],
   "pausedFilters": [],
   "products": [
@@ -549,7 +547,6 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Florals",
         "Gifts",
         "Women",
         "Girl"
@@ -575,7 +572,6 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Florals",
         "Gifts",
         "Women",
         "Girl"
@@ -602,7 +598,6 @@
       "promotion": false,
       "categories": [
         "Christian",
-        "Florals",
         "Gifts",
         "Women",
         "Girl",
@@ -976,7 +971,6 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Florals",
         "Gifts",
         "Women"
       ],
@@ -1121,6 +1115,54 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-ccc6aaf5-a2b6-4b06-97f3-d75d27b8b160",
+      "name": "GTA6",
+      "sku": "2.2",
+      "price": 120,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gaming"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/6be2383617eedf256b0d987df15ab698acc0348f.png",
+      "frontImage": "catalogue-images/a32f4de5980daae1c7f0b60877cb9cf28b439549.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-c6dfe3df-3889-492e-a2f1-3fccf8bafaf2",
+          "name": "GTA6 Helicopter",
+          "sku": "2.2",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/6be2383617eedf256b0d987df15ab698acc0348f.png",
+          "images": [
+            "catalogue-images/a32f4de5980daae1c7f0b60877cb9cf28b439549.png"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-98c0009a-b1a2-4037-b432-ae3be8a76200",
+          "name": "GTA6 Car",
+          "sku": "2.3",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/26bf2e9f2ae01b92848ecbf5d2254ed30fd0c094.png",
+          "images": [
+            "catalogue-images/41957d5c8e311faf0f4a457ed3aea277ec50d1e7.png"
+          ],
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
