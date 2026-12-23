@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d2f6d9a2-f8ba-4eab-bee8-0555293280e1",
+  "revision": "release-eb72f8fe-bd56-4a7f-9306-d6987fc57707",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2933,6 +2933,31 @@
       "description": "Drawstring Bag",
       "image": "catalogue-images/7d195efa68b3ec4ed57700f64d283ca7c2a6fbc8.png",
       "frontImage": "catalogue-images/2da4fc266b76f0c58a87258ad2cd4749ec34ba1f.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-854ca299-5e61-4f4c-ae62-f2170395659b",
+      "name": "Stitch Wizard",
+      "sku": "15",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Kids"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/07e482efa371e1359940f1b61d01e3ade14f160f.png",
+      "frontImage": "catalogue-images/090ce4dda1b6a3cc7beeb3578f2b6a1fdb586269.png",
       "backImage": "",
       "active": true,
       "demo": false,
