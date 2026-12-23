@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d9adf06e-46a4-4aa2-8ea6-d09fe4309493",
+  "revision": "release-5f8a089e-b71d-4ff9-8e8f-1de71300033d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2551,6 +2551,110 @@
           "image": "catalogue-images/7f112785d38b2f07c64d403d12644368aae397f6.png",
           "images": [
             "catalogue-images/526de7fc5617dfe5fbcf785d419fe214b2997853.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-93d86c3b-ebd7-4f18-ad7b-f178c95dd05b",
+      "name": "Dad Christmas",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Christmas"
+      ],
+      "description": "Drawstring Bag",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-0dbcf1ce-b98e-425e-a6ee-7589a4e8c684",
+          "name": "Dad Golf",
+          "sku": "5.29",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/504f78fe1de8eb65d48d05d771d4110bd38af8d7.png",
+          "images": [
+            "catalogue-images/27ffa1b74690c7569f2b3d496bcb5602b6a7d20b.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-eaa10a99-fffd-42c2-9d89-96c079c7b622",
+          "name": "Dad Tools",
+          "sku": "5.30",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/04074a732434d0f2f591a9418fb675f6d79b9c90.png",
+          "images": [
+            "catalogue-images/e205b8300e495fa035fec8c4e2000de2fb581e2d.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-ef6d38ae-b22f-4d85-8860-5a3e84bfcd19",
+          "name": "Dad Coffee",
+          "sku": "5.31",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/af1c980effa71c9c14ccd87962b04b57f32a1836.png",
+          "images": [
+            "catalogue-images/0f936c62952c6db4e5f2c3d8ea567a56f1a2d62d.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-5ebf7920-3dc9-4898-8ae5-9b6397500959",
+          "name": "Dad Fishing",
+          "sku": "5.32",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/82f7de990a365539ab2df4614ec0f2bf61a23368.png",
+          "images": [
+            "catalogue-images/a010fdc9af488c9c1fc8a291ad3af5d08dee0842.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-7f4f0ac0-3c75-4a75-a807-a19b40534647",
+          "name": "Dad Braai",
+          "sku": "5.33",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/347eaa15a0e449fccd3dbf588c4237777fb62b8e.png",
+          "images": [
+            "catalogue-images/95be7685271c9c6c4af1cba715853397ee2b5199.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-898c8f3f-8c2a-406d-ae3b-3069b39a357e",
+          "name": "Dad Hike",
+          "sku": "5.43",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/3374d79348536780149605351c3d48bbff8e1f8e.png",
+          "images": [
+            "catalogue-images/f326edd2d641da9108ef8cebc23c1cbe82ea5123.png"
           ],
           "stock": null,
           "active": true
