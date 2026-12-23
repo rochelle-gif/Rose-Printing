@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-af1c36d5-fd9d-4436-bbfc-bb2977a08781",
+  "revision": "release-b63722c2-d543-4ea7-8c31-0269c84a5d65",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -963,7 +963,7 @@
       "id": "p-1285a7a7-df9e-495b-8ed1-574b030e10ea",
       "name": "Train",
       "sku": "3.11",
-      "price": 130,
+      "price": 90,
       "department": "printing",
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
