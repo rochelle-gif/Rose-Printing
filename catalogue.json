@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a25cf8d0-2457-4836-a340-641407e43d88",
+  "revision": "release-ca23e1f4-f062-468f-8011-d3caa49a504f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1769,6 +1769,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/f2f8c628afb6f7a68bdff091190e41c12123bd98.png",
       "frontImage": "catalogue-images/c62ff0e59bae8ada176c1412cd1d30891b3999db.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-99703c52-6fc3-4e7a-8f82-e724585ac1c1",
+      "name": "Skull & Books",
+      "sku": "11",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/a330cdbbb57450542960c6f88939d3c42cb91846.png",
+      "frontImage": "catalogue-images/691a4c8ffffa3c7a98ea2f92265f9c86ef5fe732.png",
       "backImage": "",
       "active": true,
       "demo": false,
