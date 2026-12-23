@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b12177a2-3017-4fad-a62a-cd5b3e848bcc",
+  "revision": "release-32e95c4d-03b2-4e1b-b198-7cd8dd962966",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2183,7 +2183,7 @@
     {
       "id": "p-1c01562e-aae7-4e47-b009-fc02432700c1",
       "name": "Bells",
-      "sku": "5.4",
+      "sku": "",
       "price": 40,
       "department": "printing",
       "collectionId": "tote-bags",
@@ -2198,12 +2198,39 @@
       ],
       "description": "Drawstring Bag",
       "image": "catalogue-images/01c22e79bc4746a7b4da5e1c5739731b843f6576.png",
-      "frontImage": "catalogue-images/f4c803b635d81cf98012b81e68ab2e56467c37d5.png",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
-      "variants": []
+      "variants": [
+        {
+          "id": "v-4534b32f-52cc-4bf3-bbca-0cb7da0154f1",
+          "name": "Bells 2",
+          "sku": "5.5",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/6d6300484beb3e1226f7194353582e817953632f.png",
+          "images": [
+            "catalogue-images/ba5b884097137d1a83456f2a40888c7030cc5969.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-c4b7b38e-1628-4f3e-9b4b-e5143b08608a",
+          "name": "Bells",
+          "sku": "5.4",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/01c22e79bc4746a7b4da5e1c5739731b843f6576.png",
+          "images": [
+            "catalogue-images/f4c803b635d81cf98012b81e68ab2e56467c37d5.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
