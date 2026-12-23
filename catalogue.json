@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a0649630-b87b-466f-8411-4869a7a73682",
+  "revision": "release-68a86caa-6cfb-408e-ac1d-234bcffbe25c",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1617,6 +1617,30 @@
       "description": "Jute Tote Bag",
       "image": "catalogue-images/00385416a0c66aff18037e7cf128bed97214f9c7.png",
       "frontImage": "catalogue-images/dfdadb153ac68705998c9d7998104b60af228c1a.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-76ad395a-c72c-416f-abf6-86fb0208aaaf",
+      "name": "Shell Flowers",
+      "sku": "3.13",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "Jute Tote Bag",
+      "image": "catalogue-images/683f932dd596279abea077cdbb3dff48859bc464.png",
+      "frontImage": "catalogue-images/48959aac9d343d6b635d18d1d809196015d65e05.png",
       "backImage": "",
       "active": true,
       "demo": false,
