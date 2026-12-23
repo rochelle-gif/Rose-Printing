@@ -3190,7 +3190,7 @@ function normalizeCatalog(raw){
   const collectionId=defaultCollectionFor(p,collections),collection=collections.find(c=>c.id===collectionId);
   return {id:p.id,name:p.name.trim().slice(0,120),sku:typeof p.sku==='string'?p.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',price:roundPrice(p.price),department:p.department,collectionId,subcategoryId:defaultSubcategoryFor(p,collection),printType:printTypeFor(p,collectionId),launchingSoon:p.launchingSoon===true,promotion:p.department==='printing'&&p.promotion===true,categories:[...new Set((Array.isArray(p.categories)?p.categories:[]).filter(c=>categories.includes(c)))],description:typeof p.description==='string'?p.description.slice(0,2000):'',image:validImage(p.image)?p.image:'',frontImage:validImage(p.frontImage)?p.frontImage:'',backImage:validImage(p.backImage)?p.backImage:'',active:p.active!==false,demo:p.demo===true,variantLabel:!isPressOnSize(p.department,p.variantLabel)&&typeof p.variantLabel==='string'&&p.variantLabel.trim()?p.variantLabel.trim().slice(0,60):'Colour',variants};
  });
- return {version:7,collections,promotionImage:validImage(raw.promotionImage)&&!raw.promotionImage.startsWith('demo:')?raw.promotionImage:'',revision:typeof raw.revision==='string'?raw.revision:'legacy',categories,products,siteContent:normalizeSiteContent(raw.siteContent)};
+ return {version:7,collections,promotionImage:validImage(raw.promotionImage)&&!raw.promotionImage.startsWith('demo:')?raw.promotionImage:'',revision:typeof raw.revision==='string'?raw.revision:'legacy',categories,pausedFilters:categories.filter(c=>Array.isArray(raw.pausedFilters)&&raw.pausedFilters.includes(c)),products,siteContent:normalizeSiteContent(raw.siteContent)};
 }
 let catalogueOnline=location.protocol==='file:';
 let published=normalizeCatalog(JSON.parse($('embeddedCatalog').textContent));
@@ -3198,7 +3198,10 @@ let draft=null,preview=false,page='home',department='printing',selectedCollectio
 function cleanBag(b){if(!b||typeof b!=='object'||Array.isArray(b))return {};return Object.fromEntries(Object.entries(b).filter(([k,v])=>k.split('::').length<=2&&k.split('::').every(safeId)&&Number.isInteger(v)&&v>0).map(([k,v])=>[k,Math.min(v,999)]))}
 let bag=cleanBag(readStore(KEY.cart,readStore('rose-cart-v1',{}))),previewBag={};
 const source=()=>preview&&draft?draft:published;
-const productVisible=(p,catalogue=source())=>!!p.active&&collectionFor(p,catalogue)?.active!==false&&subcategoryFor(p,catalogue)?.active!==false;
+// A product with any filter on hold stays off the website, whatever its other filters are.
+const holdsOn=(p,catalogue=source())=>p.categories.filter(c=>catalogue.pausedFilters.includes(c));
+let heldPreviewId=''; // lets the owner preview one product that is on hold
+const productVisible=(p,catalogue=source())=>!!p.active&&(!holdsOn(p,catalogue).length||p.id===heldPreviewId)&&collectionFor(p,catalogue)?.active!==false&&subcategoryFor(p,catalogue)?.active!==false;
 const activeProducts=()=>source().products.filter(p=>productVisible(p)&&(p.launchingSoon||!p.variants.length||activeVariants(p).length));
 const productById=id=>activeProducts().find(p=>p.id===id);
 const activeVariants=p=>p.variants.filter(v=>v.active);
@@ -3387,13 +3390,13 @@ function renderSubcategoryFilters(){
  row.classList.add('hide');row.innerHTML='';
  aud.classList.toggle('hide',!baby);
  if(!baby)selectedAudience='';
- if(baby){const opts=source().categories.filter(x=>['girl','boy'].includes(x.toLowerCase()));if(selectedAudience&&!opts.includes(selectedAudience))selectedAudience='';aud.innerHTML='<span class="filter-label">Baby</span><div class="tag-row"><button class="chip" data-audience="" aria-pressed="'+(!selectedAudience)+'">All</button>'+opts.map(x=>'<button class="chip" data-audience="'+esc(x)+'" aria-pressed="'+(x===selectedAudience)+'">'+esc(x)+'</button>').join('')+'</div>'}
+ if(baby){const opts=source().categories.filter(x=>['girl','boy'].includes(x.toLowerCase())&&!source().pausedFilters.includes(x));if(selectedAudience&&!opts.includes(selectedAudience))selectedAudience='';aud.innerHTML='<span class="filter-label">Baby</span><div class="tag-row"><button class="chip" data-audience="" aria-pressed="'+(!selectedAudience)+'">All</button>'+opts.map(x=>'<button class="chip" data-audience="'+esc(x)+'" aria-pressed="'+(x===selectedAudience)+'">'+esc(x)+'</button>').join('')+'</div>'}
  else aud.innerHTML='';
 }
 function updateShop(){
  if(!isShopPage(page))return;
  updateCollectionView();renderSubcategoryFilters();
- const catalogue=source(),relevant=activeProducts().filter(categoryMatch),baby=page==='printing'&&selectedCollection==='baby',cats=catalogue.categories.filter(c=>page==='printing'?(!['uv gel','nail care'].includes(c.toLowerCase())&&(!['girl','boy'].includes(c.toLowerCase())||!baby&&relevant.some(p=>p.categories.includes(c)))):relevant.some(p=>p.categories.includes(c)));
+ const catalogue=source(),relevant=activeProducts().filter(categoryMatch),baby=page==='printing'&&selectedCollection==='baby',cats=catalogue.categories.filter(c=>!catalogue.pausedFilters.includes(c)).filter(c=>page==='printing'?(!['uv gel','nail care'].includes(c.toLowerCase())&&(!['girl','boy'].includes(c.toLowerCase())||!baby&&relevant.some(p=>p.categories.includes(c)))):relevant.some(p=>p.categories.includes(c)));
  themes=new Set([...themes].filter(c=>cats.includes(c)));
  $('draftBanner').classList.toggle('hide',!preview);$('demoBanner').classList.toggle('hide',!relevant.some(p=>p.demo));
  document.querySelectorAll('[data-dept]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.dept===department)));
@@ -3412,9 +3415,9 @@ function updateShop(){
 $('search').addEventListener('input',e=>{search=e.target.value.trim();updateShop()});$('sort').addEventListener('change',e=>{sorting=e.target.value;updateShop()});$('clearFilters').onclick=()=>resetFilters();
 document.addEventListener('click',e=>{
  const sub=e.target.closest('[data-subcategory]');if(sub){const id=sub.dataset.subcategory;navigate(page+'/'+selectedCollection+(id==='all'?'':'/'+id));return}
- const audience=e.target.closest('[data-audience]');if(audience){selectedAudience=audience.dataset.audience;updateShop();return}
+ const audience=e.target.closest('[data-audience]');if(audience){selectedAudience=audience.dataset.audience;if(selectedAudience)themes.clear();updateShop();return}
  const d=e.target.closest('[data-dept]');if(d&&page==='nail-it'){department=d.dataset.dept;themes.clear();updateShop()}
- const c=e.target.closest('[data-theme]');if(c){const v=c.dataset.theme;themes.has(v)?themes.delete(v):themes.add(v);updateShop()}
+ const c=e.target.closest('[data-theme]');if(c){const v=c.dataset.theme;const on=themes.has(v);themes.clear();selectedAudience='';if(!on)themes.add(v);updateShop()}
  if(e.target.closest('[data-theme-all]')){themes.clear();updateShop()}if(e.target.closest('[data-reset]'))resetFilters();
 });
 function productPhotoViews(p,v=null){

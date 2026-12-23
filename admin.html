@@ -1353,6 +1353,8 @@ details.pf-section{display:block}details.pf-section>summary{display:flex;align-i
 .footer-role{display:block;font-size:12px;opacity:.8}
 .footer-column a:has(.footer-role){display:block;white-space:nowrap}
 @media(max-width:720px){.footer-column:has(.footer-role){grid-column:1/-1}.footer-column a:has(.footer-role){padding:6px 0}}
+.hold-flag{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:3px;background:#fbe8cf;color:#7a4a10;margin-left:4px}.admin-row.filter-row{grid-template-columns:minmax(0,1fr) auto}.filter-row.is-held{background:#fffaf2;border-color:#ecd3ac}
+@media(max-width:720px){.admin-row.filter-row{grid-template-columns:minmax(0,1fr)}}
 /* Larger product window and photo */
 .detail-dialog{width:min(1240px,calc(100% - 26px));max-height:calc(100dvh - 20px)}
 .detail-dialog #detailPhoto>.photo{width:100%;max-width:max(440px,calc(100dvh - 215px));margin:0 auto}
@@ -3308,14 +3310,17 @@ function normalizeCatalog(raw){
   const collectionId=defaultCollectionFor(p,collections),collection=collections.find(c=>c.id===collectionId);
   return {id:p.id,name:p.name.trim().slice(0,120),sku:typeof p.sku==='string'?p.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',price:roundPrice(p.price),department:p.department,collectionId,subcategoryId:defaultSubcategoryFor(p,collection),printType:printTypeFor(p,collectionId),launchingSoon:p.launchingSoon===true,promotion:p.department==='printing'&&p.promotion===true,categories:[...new Set((Array.isArray(p.categories)?p.categories:[]).filter(c=>categories.includes(c)))],description:typeof p.description==='string'?p.description.slice(0,2000):'',image:validImage(p.image)?p.image:'',frontImage:validImage(p.frontImage)?p.frontImage:'',backImage:validImage(p.backImage)?p.backImage:'',active:p.active!==false,demo:p.demo===true,variantLabel:!isPressOnSize(p.department,p.variantLabel)&&typeof p.variantLabel==='string'&&p.variantLabel.trim()?p.variantLabel.trim().slice(0,60):'Colour',variants};
  });
- return {version:7,collections,promotionImage:validImage(raw.promotionImage)&&!raw.promotionImage.startsWith('demo:')?raw.promotionImage:'',revision:typeof raw.revision==='string'?raw.revision:'legacy',categories,products,descriptions:normalizeDescriptions(raw.descriptions,collections),siteContent:normalizeSiteContent(raw.siteContent)};
+ return {version:7,collections,promotionImage:validImage(raw.promotionImage)&&!raw.promotionImage.startsWith('demo:')?raw.promotionImage:'',revision:typeof raw.revision==='string'?raw.revision:'legacy',categories,pausedFilters:categories.filter(c=>Array.isArray(raw.pausedFilters)&&raw.pausedFilters.includes(c)),products,descriptions:normalizeDescriptions(raw.descriptions,collections),siteContent:normalizeSiteContent(raw.siteContent)};
 }
 let published=normalizeCatalog(JSON.parse($('embeddedCatalog').textContent));
 let draft=null,preview=false,page='home',department='printing',selectedCollection='',selectedSubcategory='',selectedAudience='',themes=new Set(),search='',sorting='default',delivery='',adminTab='products',editingId=null,editingImage='',editingExtraImages={front:'',back:''},editingExtraTokens={front:0,back:0},editingVariants=[],editingSession=0,imageBusy=0,selectedDetail=null,selectedVariant=null,selectedVariants=new Set(),selectedPhotoView='main',variantQuery='',draftNotice='';
 function cleanBag(b){if(!b||typeof b!=='object'||Array.isArray(b))return {};return Object.fromEntries(Object.entries(b).filter(([k,v])=>k.split('::').length<=2&&k.split('::').every(safeId)&&Number.isInteger(v)&&v>0).map(([k,v])=>[k,Math.min(v,999)]))}
 let bag=cleanBag(readStore(KEY.cart,readStore('rose-cart-v1',{}))),previewBag={};
 const source=()=>preview&&draft?draft:published;
-const productVisible=(p,catalogue=source())=>!!p.active&&collectionFor(p,catalogue)?.active!==false&&subcategoryFor(p,catalogue)?.active!==false;
+// A product with any filter on hold stays off the website, whatever its other filters are.
+const holdsOn=(p,catalogue=source())=>p.categories.filter(c=>catalogue.pausedFilters.includes(c));
+let heldPreviewId=''; // lets the owner preview one product that is on hold
+const productVisible=(p,catalogue=source())=>!!p.active&&(!holdsOn(p,catalogue).length||p.id===heldPreviewId)&&collectionFor(p,catalogue)?.active!==false&&subcategoryFor(p,catalogue)?.active!==false;
 const activeProducts=()=>source().products.filter(p=>productVisible(p)&&(p.launchingSoon||!p.variants.length||activeVariants(p).length));
 const productById=id=>activeProducts().find(p=>p.id===id);
 const activeVariants=p=>p.variants.filter(v=>v.active);
@@ -3505,13 +3510,13 @@ function renderSubcategoryFilters(){
  row.classList.add('hide');row.innerHTML='';
  aud.classList.toggle('hide',!baby);
  if(!baby)selectedAudience='';
- if(baby){const opts=source().categories.filter(x=>['girl','boy'].includes(x.toLowerCase()));if(selectedAudience&&!opts.includes(selectedAudience))selectedAudience='';aud.innerHTML='<span class="filter-label">Baby</span><div class="tag-row"><button class="chip" data-audience="" aria-pressed="'+(!selectedAudience)+'">All</button>'+opts.map(x=>'<button class="chip" data-audience="'+esc(x)+'" aria-pressed="'+(x===selectedAudience)+'">'+esc(x)+'</button>').join('')+'</div>'}
+ if(baby){const opts=source().categories.filter(x=>['girl','boy'].includes(x.toLowerCase())&&!source().pausedFilters.includes(x));if(selectedAudience&&!opts.includes(selectedAudience))selectedAudience='';aud.innerHTML='<span class="filter-label">Baby</span><div class="tag-row"><button class="chip" data-audience="" aria-pressed="'+(!selectedAudience)+'">All</button>'+opts.map(x=>'<button class="chip" data-audience="'+esc(x)+'" aria-pressed="'+(x===selectedAudience)+'">'+esc(x)+'</button>').join('')+'</div>'}
  else aud.innerHTML='';
 }
 function updateShop(){
  if(!isShopPage(page))return;
  updateCollectionView();renderSubcategoryFilters();
- const catalogue=source(),relevant=activeProducts().filter(categoryMatch),baby=page==='printing'&&selectedCollection==='baby',cats=catalogue.categories.filter(c=>page==='printing'?(!['uv gel','nail care'].includes(c.toLowerCase())&&(!['girl','boy'].includes(c.toLowerCase())||!baby&&relevant.some(p=>p.categories.includes(c)))):relevant.some(p=>p.categories.includes(c)));
+ const catalogue=source(),relevant=activeProducts().filter(categoryMatch),baby=page==='printing'&&selectedCollection==='baby',cats=catalogue.categories.filter(c=>!catalogue.pausedFilters.includes(c)).filter(c=>page==='printing'?(!['uv gel','nail care'].includes(c.toLowerCase())&&(!['girl','boy'].includes(c.toLowerCase())||!baby&&relevant.some(p=>p.categories.includes(c)))):relevant.some(p=>p.categories.includes(c)));
  themes=new Set([...themes].filter(c=>cats.includes(c)));
  $('draftBanner').classList.toggle('hide',!preview);$('demoBanner').classList.toggle('hide',!relevant.some(p=>p.demo));
  document.querySelectorAll('[data-dept]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.dept===department)));
@@ -3530,9 +3535,9 @@ function updateShop(){
 $('search').addEventListener('input',e=>{search=e.target.value.trim();updateShop()});$('sort').addEventListener('change',e=>{sorting=e.target.value;updateShop()});$('clearFilters').onclick=()=>resetFilters();
 document.addEventListener('click',e=>{
  const sub=e.target.closest('[data-subcategory]');if(sub){const id=sub.dataset.subcategory;navigate(page+'/'+selectedCollection+(id==='all'?'':'/'+id));return}
- const audience=e.target.closest('[data-audience]');if(audience){selectedAudience=audience.dataset.audience;updateShop();return}
+ const audience=e.target.closest('[data-audience]');if(audience){selectedAudience=audience.dataset.audience;if(selectedAudience)themes.clear();updateShop();return}
  const d=e.target.closest('[data-dept]');if(d&&page==='nail-it'){department=d.dataset.dept;themes.clear();updateShop()}
- const c=e.target.closest('[data-theme]');if(c){const v=c.dataset.theme;themes.has(v)?themes.delete(v):themes.add(v);updateShop()}
+ const c=e.target.closest('[data-theme]');if(c){const v=c.dataset.theme;const on=themes.has(v);themes.clear();selectedAudience='';if(!on)themes.add(v);updateShop()}
  if(e.target.closest('[data-theme-all]')){themes.clear();updateShop()}if(e.target.closest('[data-reset]'))resetFilters();
 });
 function productPhotoViews(p,v=null){
@@ -3853,9 +3858,10 @@ function productGroups(){
  });
 }
 function groupCard(g){return '<button type="button" class="group-card" data-group="'+esc(g.key)+'">'+photo({image:g.image,name:g.name})+'<span class="group-card-text">'+(g.parent?'<small>'+esc(g.parent)+'</small>':'')+'<strong>'+esc(g.name)+'</strong><span>'+g.count+' '+(g.count===1?'product':'products')+'</span></span></button>'}
+function canPreview(p){const before=heldPreviewId;heldPreviewId=p.id;const ok=productVisible(p,draft);heldPreviewId=before;return ok}
 function productTile(p){
- const flags=[p.active&&!productVisible(p,draft)?'Category hidden':!p.active?'Hidden':'',p.promotion?'Promotion':'',p.launchingSoon?'Launching soon':'',p.demo?'Sample':''].filter(Boolean),sku=p.variants.length?p.variants.map(v=>v.sku).filter(Boolean).sort(skuOrder).reverse().join(', '):p.sku;
- return '<article class="product-tile">'+photo(p,null,draft)+'<div class="tile-main"><h4>'+esc(p.name)+'</h4><div class="tile-line"><span class="'+(sku?'':'tile-missing')+'">'+(sku?'SKU '+esc(sku):'No SKU')+'</span><strong>'+(p.launchingSoon?'–':priceLabel(p))+'</strong></div><div class="tile-tags">'+flags.map(f=>'<span class="tile-flag">'+f+'</span>').join('')+p.categories.map(c=>'<span class="tiny-tag">'+esc(c)+'</span>').join('')+'</div></div><div class="tile-actions"><button class="btn btn-outline btn-small" data-edit="'+esc(p.id)+'">Edit</button><details class="tile-menu"><summary aria-label="More actions for '+esc(p.name)+'">⋯</summary><div><button data-preview-product="'+esc(p.id)+'" '+(!productVisible(p,draft)?'disabled':'')+'>Preview</button><button data-toggle="'+esc(p.id)+'">'+(p.active?'Hide':'Show')+'</button><button class="tile-delete" data-delete="'+esc(p.id)+'">Delete</button></div></details></div></article>';
+ const held=holdsOn(p,draft),shown=canPreview(p),flags=[held.length?'On hold: '+esc(held.join(', ')):'',p.active&&!shown?'Category hidden':!p.active?'Hidden':'',p.promotion?'Promotion':'',p.launchingSoon?'Launching soon':'',p.demo?'Sample':''].filter(Boolean),sku=p.variants.length?p.variants.map(v=>v.sku).filter(Boolean).sort(skuOrder).reverse().join(', '):p.sku;
+ return '<article class="product-tile">'+photo(p,null,draft)+'<div class="tile-main"><h4>'+esc(p.name)+'</h4><div class="tile-line"><span class="'+(sku?'':'tile-missing')+'">'+(sku?'SKU '+esc(sku):'No SKU')+'</span><strong>'+(p.launchingSoon?'–':priceLabel(p))+'</strong></div><div class="tile-tags">'+flags.map(f=>'<span class="tile-flag">'+f+'</span>').join('')+p.categories.map(c=>'<span class="tiny-tag">'+esc(c)+'</span>').join('')+'</div></div><div class="tile-actions"><button class="btn btn-outline btn-small" data-edit="'+esc(p.id)+'">Edit</button><details class="tile-menu"><summary aria-label="More actions for '+esc(p.name)+'">⋯</summary><div><button data-preview-product="'+esc(p.id)+'" '+(!shown?'disabled':'')+'>Preview</button><button data-toggle="'+esc(p.id)+'">'+(p.active?'Hide':'Show')+'</button><button class="tile-delete" data-delete="'+esc(p.id)+'">Delete</button></div></details></div></article>';
 }
 function renderProductsAdmin(){
  const area=$('adminContent');
@@ -3891,14 +3897,25 @@ document.addEventListener('click',e=>{
  document.querySelectorAll('.tile-menu[open]').forEach(m=>{if(!m.contains(e.target)||e.target.closest('.tile-menu div'))m.open=false});
 },true);
 $('adminContent').addEventListener('click',e=>{const b=e.target.closest('[data-group]');if(b){adminGroup=b.dataset.group;paintProducts();$('adminDialog').scrollTop=0}});
+function renderFiltersAdmin(){
+ const using=c=>draft.products.filter(p=>p.categories.includes(c)).length,row=c=>{const n=using(c),held=draft.pausedFilters.includes(c);return '<div class="admin-row filter-row'+(held?' is-held':'')+'"><div><h4>'+esc(c)+(held?' <span class="hold-flag">On hold</span>':'')+'</h4><div class="quiet">'+n+' '+(n===1?'product':'products')+(held?' not showing on the website':'')+'</div></div><div class="admin-actions"><button class="btn '+(held?'btn-main':'btn-outline')+' btn-small" data-hold-cat="'+esc(c)+'">'+(held?'Show on website':'Put on hold')+'</button><button class="btn btn-outline btn-small" data-rename-cat="'+esc(c)+'">Rename</button><button class="btn btn-danger btn-small" data-delete-cat="'+esc(c)+'">Delete</button></div></div>'};
+ $('adminContent').innerHTML='<h3 class="admin-title">Filter options</h3><p class="admin-tip">Create themes such as Christian, Gifts or Valentines, and use as many as you like on a product. Put a filter on hold to keep its products off the website until you are ready. A product with any filter on hold doesn’t show anywhere, even under its other filters.</p><form id="addCategoryForm" class="admin-form admin-box"><div class="admin-field"><label for="newCategory">New filter option</label><input id="newCategory" maxlength="80" required placeholder="e.g. Valentines"></div><label class="check-label"><input type="checkbox" id="newCategoryHold"> Start on hold: don’t show its products on the website yet</label><div class="admin-actions"><button class="btn btn-main" type="submit">Add filter option</button></div></form><div class="admin-list">'+([...draft.pausedFilters,...draft.categories.filter(c=>!draft.pausedFilters.includes(c))].map(row).join('')||'<div class="empty"><p>No filters yet.</p></div>')+'</div>';
+ $('addCategoryForm').onsubmit=e=>{e.preventDefault();const name=$('newCategory').value.trim(),hold=$('newCategoryHold').checked;if(!name||draft.categories.some(c=>c.toLowerCase()===name.toLowerCase())){status('Choose a unique filter name.',true);return}draft.categories.push(name);if(hold)draft.pausedFilters.push(name);renderAdmin('categories');draftSaved('“'+name+'” added'+(hold?' on hold.':'.'))};
+}
+$('adminContent').addEventListener('click',e=>{
+ const b=e.target.closest('[data-hold-cat]');if(!b)return;
+ const name=b.dataset.holdCat,held=draft.pausedFilters.includes(name),list=draft.products.filter(p=>p.categories.includes(name)),n=list.length,other=held?list.filter(p=>holdsOn(p,draft).length>1).length:0;
+ if(!held&&n&&!confirm('Put “'+name+'” on hold? '+n+' '+(n===1?'product':'products')+' will not show on the website, also not under other filters. This happens after you click Publish changes.'))return;
+ draft.pausedFilters=held?draft.pausedFilters.filter(c=>c!==name):[...draft.pausedFilters,name];heldPreviewId='';
+ renderAdmin('categories');draftSaved(held?'“'+name+'” is off hold.'+(other?' '+other+' of its products stay hidden because another filter is still on hold.':''):'“'+name+'” is on hold.');
+});
 function renderAdmin(tab=adminTab){
  collectionImageSession++;adminTab=tab;document.querySelectorAll('[data-admin-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.adminTab===tab)));const area=$('adminContent');status('');
  if(tab==='products'){
   renderProductsAdmin();
  }else if(tab==='collections'){renderCollectionsAdmin();
  }else if(tab==='categories'){
-  area.innerHTML='<h3 class="admin-title">Filter options</h3><p class="admin-tip">Create themes, audiences and other filters such as Christian, Afrikaans, Book merch, Women, Men, Kids, Girl and Boy. Assign several to the same product.</p><form id="addCategoryForm" class="inline-form"><div class="admin-field"><label for="newCategory">New filter option</label><input id="newCategory" maxlength="80" required placeholder="e.g. Teacher gifts"></div><button class="btn btn-main" type="submit">Add filter option</button></form><div class="admin-list">'+(draft.categories.length?draft.categories.map(c=>'<div class="admin-row" style="grid-template-columns:1fr auto"><div><h4>'+esc(c)+'</h4><div class="quiet">'+draft.products.filter(p=>p.categories.includes(c)).length+' assigned products</div></div><div class="admin-actions"><button class="btn btn-outline btn-small" data-rename-cat="'+esc(c)+'">Rename</button><button class="btn btn-danger btn-small" data-delete-cat="'+esc(c)+'">Delete</button></div></div>').join(''):'<div class="empty"><p>No categories yet.</p></div>')+'</div>';
-  $('addCategoryForm').onsubmit=e=>{e.preventDefault();const name=$('newCategory').value.trim();if(!name||draft.categories.some(c=>c.toLowerCase()===name.toLowerCase())){status('Choose a unique category name.',true);return}draft.categories.push(name);renderAdmin('categories');draftSaved('Filter option added.')};
+  renderFiltersAdmin();
  }else if(tab==='descriptions'){renderDescriptionsAdmin();
  }else if(tab==='promotions'){renderPromotionAdmin();
  }else if(tab==='pages'){renderPagesAdmin();
@@ -3927,6 +3944,7 @@ function startDraftPreview(route,productId=''){
  if(productId)setTimeout(()=>{$('product-'+productId)?.scrollIntoView({block:'center',behavior:'smooth'});},150);
 }
 function previewSavedProduct(p){
+ heldPreviewId=holdsOn(p,draft).length?p.id:'';if(heldPreviewId)setTimeout(()=>toast('Preview only: this product is on hold ('+holdsOn(p,draft).join(', ')+') and customers can’t see it.'),600);
  if(!productVisible(p,draft)){status('This product is saved but hidden. Show the product, its category and its subcategory to preview it.',true);return false;}
  const shop=p.department==='printing'?'printing':'nail-it',collection=collectionFor(p,draft),sub=collection?.subcategories?.filter(s=>s.active)||[];
  const route=shop+'/'+p.collectionId+(sub.length?'/'+(p.subcategoryId||'all'):'');
@@ -4193,8 +4211,8 @@ $('adminContent').addEventListener('click',e=>{
  const edit=e.target.closest('[data-edit]');if(edit)editProduct(edit.dataset.edit);
  const toggle=e.target.closest('[data-toggle]');if(toggle){const p=draft.products.find(x=>x.id===toggle.dataset.toggle);if(p){p.active=!p.active;renderAdmin('products');draftSaved(p.active?'Product shown.':'Product hidden.')}}
  const del=e.target.closest('[data-delete]');if(del){const p=draft.products.find(x=>x.id===del.dataset.delete);if(p&&confirm('Delete “'+p.name+'” from your draft?')){draft.products=draft.products.filter(x=>x.id!==p.id);renderAdmin('products');draftSaved('Product deleted.')}}
- const rn=e.target.closest('[data-rename-cat]');if(rn){const old=rn.dataset.renameCat,next=prompt('Rename category:',old)?.trim();if(!next||next===old)return;if(next.length>80||draft.categories.some(c=>c!==old&&c.toLowerCase()===next.toLowerCase())){status('Choose a unique category under 80 characters.',true);return}draft.categories=draft.categories.map(c=>c===old?next:c);draft.products.forEach(p=>p.categories=p.categories.map(c=>c===old?next:c));renderAdmin('categories');draftSaved('Category renamed on all assigned products.')}
- const dc=e.target.closest('[data-delete-cat]');if(dc){const name=dc.dataset.deleteCat;if(confirm('Remove “'+name+'” from this draft and all assigned products?')){draft.categories=draft.categories.filter(c=>c!==name);draft.products.forEach(p=>p.categories=p.categories.filter(c=>c!==name));renderAdmin('categories');draftSaved('Category removed.')}}
+ const rn=e.target.closest('[data-rename-cat]');if(rn){const old=rn.dataset.renameCat,next=prompt('Rename category:',old)?.trim();if(!next||next===old)return;if(next.length>80||draft.categories.some(c=>c!==old&&c.toLowerCase()===next.toLowerCase())){status('Choose a unique category under 80 characters.',true);return}draft.categories=draft.categories.map(c=>c===old?next:c);draft.pausedFilters=draft.pausedFilters.map(c=>c===old?next:c);draft.products.forEach(p=>p.categories=p.categories.map(c=>c===old?next:c));renderAdmin('categories');draftSaved('Category renamed on all assigned products.')}
+ const dc=e.target.closest('[data-delete-cat]');if(dc){const name=dc.dataset.deleteCat;if(confirm('Remove “'+name+'” from this draft and all assigned products?'+(draft.pausedFilters.includes(name)?' It is on hold, so its products will show on the website again once you publish.':''))){draft.categories=draft.categories.filter(c=>c!==name);draft.pausedFilters=draft.pausedFilters.filter(c=>c!==name);draft.products.forEach(p=>p.categories=p.categories.filter(c=>c!==name));renderAdmin('categories');draftSaved('Category removed.')}}
 });
 
 function updateSubcategorySelect(selected=''){
@@ -4209,7 +4227,7 @@ $('productCollection').addEventListener('change',()=>{updateSubcategorySelect();
 $('productSubcategory').addEventListener('change',()=>applyDescriptionDefault());
 $('quickNewCategory').onclick=()=>openTaxonomy('category','', '',true);
 $('quickNewSubcategory').onclick=()=>openTaxonomy('subcategory',$('productCollection').value,'',true);
-function renderEditorTags(selected=[]){$('editorTags').innerHTML=draft.categories.map(c=>'<label class="check-chip"><input type="checkbox" name="tag" value="'+esc(c)+'" '+(selected.includes(c)?'checked':'')+'>'+esc(c)+'</label>').join('')||'<span class="quiet">No filter options yet.</span>'}
+function renderEditorTags(selected=[]){$('editorTags').innerHTML=draft.categories.map(c=>'<label class="check-chip"><input type="checkbox" name="tag" value="'+esc(c)+'" '+(selected.includes(c)?'checked':'')+'>'+esc(c)+(draft.pausedFilters.includes(c)?' <span class="hold-flag">On hold</span>':'')+'</label>').join('')||'<span class="quiet">No filter options yet.</span>'}
 $('quickAddFilter').onclick=()=>{const name=$('quickFilterName').value.trim();if(!name||name.length>80){editorMessage('Enter a filter name under 80 characters.');return}const selected=[...$('editorTags').querySelectorAll('input:checked')].map(x=>x.value);let existing=draft.categories.find(x=>x.toLowerCase()===name.toLowerCase());if(!existing){draft.categories.push(name);existing=name;draftSaved('Filter option added.')}renderEditorTags([...selected,existing]);$('quickFilterName').value='';editorMessage('Filter option selected.')};
 function updateLaunchEditor(){$('productPrice').required=!$('productLaunchingSoon').checked}
 $('productLaunchingSoon').onchange=updateLaunchEditor;
