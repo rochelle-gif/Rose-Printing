@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1235d1c7-e93f-4cc8-ab0b-22dfedba05a8",
+  "revision": "release-ea89bd3a-18e6-430f-8280-d5f7d63a943f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3450,6 +3450,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/2c69dc3b69af239ac81c7793aa8e904db4d0e29d.png",
       "frontImage": "catalogue-images/bf43116bcaa8a86159ae1bde9dfc993911047221.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-dd17f638-1196-4bb6-9338-a66f639d7e6e",
+      "name": "Genade Op Genade",
+      "sku": "38",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/7c47279240f698a6c39edeea85050be5e3e8b6f1.png",
+      "frontImage": "catalogue-images/2647927ed3c3eeb61fa6b722d94b3400e36863b7.png",
       "backImage": "",
       "active": true,
       "demo": false,
