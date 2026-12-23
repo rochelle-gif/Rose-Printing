@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-c59b5149-576e-4cd7-81d8-7bd436353271",
+  "revision": "release-7fcb3d3c-8c8f-4d42-82d2-396f4a06377e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -748,8 +748,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Book merch",
-        "English"
+        "Book merch"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/d0878d82fd5c95fb36fc655dac60ddfe82ee98f5.png",
@@ -1789,6 +1788,30 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/a330cdbbb57450542960c6f88939d3c42cb91846.png",
       "frontImage": "catalogue-images/691a4c8ffffa3c7a98ea2f92265f9c86ef5fe732.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-7a1cf2f7-6b3b-46f3-b9c3-69d23722f2eb",
+      "name": "Just One More Chaper",
+      "sku": "12",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/c1046a8e395c0f521f530c8f21d8c19c6ee99d26.png",
+      "frontImage": "catalogue-images/fa65c81c6a32b217738b0fa1874d06f9f646c6f4.png",
       "backImage": "",
       "active": true,
       "demo": false,
