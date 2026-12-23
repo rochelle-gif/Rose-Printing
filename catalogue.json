@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-cd504588-0a91-457d-83b4-f409552bf356",
+  "revision": "release-48d962b4-142c-4b35-9564-8b1622dbb517",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3398,6 +3398,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/6798fa55f5543d966915a73ead3456f986ffc11a.png",
       "frontImage": "catalogue-images/e041a1876b60c9bc9d3abce6739e40298db16bff.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-3f4a389c-0225-460f-9d93-da147a6f2b96",
+      "name": "Jy Is Geseënd en Gelief",
+      "sku": "36",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/a7503ef2d39d61678e07e4605e60ee6c58b53549.png",
+      "frontImage": "catalogue-images/9ce96e13d7274e4e0dc2f112faa4d944f38d64b3.png",
       "backImage": "",
       "active": true,
       "demo": false,
