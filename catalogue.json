@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9c07c36a-d1a9-4ff4-9a0d-c4884933881c",
+  "revision": "release-a25cf8d0-2457-4836-a340-641407e43d88",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1744,6 +1744,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/373f1e2321db8ea4576c370e67e3e335b1b17e7b.png",
       "frontImage": "catalogue-images/97303704f5cdd4b5e60a5ccf9af1f94e264e130d.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-13c32710-4cca-40eb-ba40-e9b31094542e",
+      "name": "But First Coffee",
+      "sku": "10",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/f2f8c628afb6f7a68bdff091190e41c12123bd98.png",
+      "frontImage": "catalogue-images/c62ff0e59bae8ada176c1412cd1d30891b3999db.png",
       "backImage": "",
       "active": true,
       "demo": false,
