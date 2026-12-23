@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4d31ec81-edd6-4d03-b463-3b94815c54dc",
+  "revision": "release-9aab8210-6675-4abb-b0e1-6df4633b2392",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -965,6 +965,29 @@
       "description": "Jude Tote Bag",
       "image": "catalogue-images/d44d1489ee7602cbaff95650e6b53286efa87322.png",
       "frontImage": "catalogue-images/22e4820750a9508f492f98007cf91e1b4c342a6e.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-ca14a62c-e913-43e5-a5d7-095c1e5c13b8",
+      "name": "Emroided Efecfft Book & Butterflies",
+      "sku": "3.10",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "DTF Printed Jute Tote Bag",
+      "image": "catalogue-images/93b178d7498308377fbcd8e14325e7076336ebfc.png",
+      "frontImage": "catalogue-images/67f8b8c86f15564146f43f086f1a044cd03664df.png",
       "backImage": "",
       "active": true,
       "demo": false,
