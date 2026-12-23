@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0003360c-75bd-4d9d-b23c-bfc926b78bbb",
+  "revision": "release-e8204f17-291e-4a6c-8a18-a65492138c80",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1339,6 +1339,30 @@
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/e2500b5fb3655fe61bc5a92ffc6294ee83d14d29.png",
       "frontImage": "catalogue-images/ec4f1dd083cf0b7057debe0c8f29108c8403d656.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-27180037-d6b0-4372-8a4a-6f7e5ed681b3",
+      "name": "Masked Men",
+      "sku": "2.22",
+      "price": 120,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/c6debd56d3db22542fba68f0134add9698bfa00b.png",
+      "frontImage": "catalogue-images/23e7655aa94aa187ba01a2a8f03a3373a0c2e3dd.png",
       "backImage": "",
       "active": true,
       "demo": false,
