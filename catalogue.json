@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a917a94e-1b36-4591-be52-b4e68a4bae00",
+  "revision": "release-fd8edfd7-4a5d-48e9-af91-d266bb76be82",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3010,6 +3010,58 @@
           "image": "catalogue-images/a9e9b79a7d17955a08af1d7cb94dd261f8e7319f.png",
           "images": [
             "catalogue-images/45ee148371ae937f3422ce2439f2a70c7a0f3e4a.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-d8a845b8-a8e5-4652-8157-b59905d2549d",
+      "name": "Stitch",
+      "sku": "",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Kids",
+        "Christmas"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/503cd8a8844ff347cdd62f106d310b6b10945da1.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-55120a2c-5c3b-4c43-893f-b660efea7d54",
+          "name": "Stitch Pink Heart",
+          "sku": "19",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/503cd8a8844ff347cdd62f106d310b6b10945da1.png",
+          "images": [
+            "catalogue-images/23fcbad281d062fe1df7c6e63114ad0aac90bbda.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-be117d71-69e0-45c4-90bf-a0b2fcee57fb",
+          "name": "Stitch Blue Bubbles",
+          "sku": "20",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/5010e92da4d251e41ad586cdaea9cfd289af20aa.png",
+          "images": [
+            "catalogue-images/d8ac9007a51cb695ba87f49aa0a23a375b388cbe.png"
           ],
           "stock": null,
           "active": true
