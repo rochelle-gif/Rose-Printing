@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f1a66cb2-3a1e-461e-bf1e-dbdae657d9d9",
+  "revision": "release-43140519-3d17-4c5f-bc89-a3c5538427f7",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -807,8 +807,8 @@
       "sku": "2.12",
       "price": 130,
       "department": "printing",
-      "collectionId": "glass-can-cups",
-      "subcategoryId": "",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
       "launchingSoon": false,
       "promotion": false,
       "categories": [
