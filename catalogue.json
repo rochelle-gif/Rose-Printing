@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4c588b18-80a2-4bdc-8792-e66885ae26f0",
+  "revision": "release-7b077579-9fee-4db5-bbcc-cdd2025bc237",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3093,6 +3093,32 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-0a231198-0fb6-46ae-a723-b1981f198ec9",
+      "name": "Hy Maak Alles Nuut",
+      "sku": "23",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/d0be7a5938c92f7ff9821962aeb5ff37f2b8aa3d.png",
+      "frontImage": "catalogue-images/5b23a288f54ca8e10fe70fce287dabc9500e4546.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
