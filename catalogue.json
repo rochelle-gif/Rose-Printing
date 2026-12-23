@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4725c804-0761-44f4-868a-526b6c69ee46",
+  "revision": "release-8d3255f8-d0ed-44d2-8556-4b0e103b5d33",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -844,6 +844,31 @@
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/b1374ae68feb483e7ae86e8c785c48ac2fbbcb8a.png",
       "frontImage": "catalogue-images/7a1d46ca06b1943ad992df017fa3e88b2dd0beeb.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-a8c916cc-0ee0-4ff5-b738-521558ff376c",
+      "name": "Conrad",
+      "sku": "2.10",
+      "price": 130,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Kids",
+        "Girl",
+        "Boy"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/543b532d2e38da06aca62c9bc47daccf5f5e0885.png",
+      "frontImage": "catalogue-images/3d8e681f87178f742099bb12aace78e987ca798e.png",
       "backImage": "",
       "active": true,
       "demo": false,
