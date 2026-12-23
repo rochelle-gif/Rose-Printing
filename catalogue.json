@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1f5e6ccc-e716-4e09-9e3b-7d90d9e68a84",
+  "revision": "release-c68af62d-a0a3-4afe-84cc-ce9fb6193d55",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1098,6 +1098,31 @@
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/99b024565894b05ce5f88ecc0beffd524b396bff.png",
       "frontImage": "catalogue-images/057443c1eabcf865f722318e284ff6fe8c3f9153.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-56452eb4-dd67-41e0-9eaf-a8a7cbfb1c55",
+      "name": "Just One More Chapter",
+      "sku": "2.17",
+      "price": 120,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts",
+        "Women"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/67c206980397880ba87f87a546e06fc1ffa22a8f.png",
+      "frontImage": "catalogue-images/955b12b3dd77f3a83f53f75dbebc76a9684bbf03.png",
       "backImage": "",
       "active": true,
       "demo": false,
