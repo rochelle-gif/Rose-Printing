@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b686e162-ada8-431a-9b3b-4fa97e3cfb85",
+  "revision": "release-57db70b9-e403-43cc-a16e-c15209b83e33",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1860,6 +1860,30 @@
       "description": "Drawstring Bag",
       "image": "catalogue-images/c72c1c5ad65dcbe7b515b342c906a728dd5eb190.png",
       "frontImage": "catalogue-images/58ae502336fab2717ed9c71bcd42720b95fcc000.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-8411c7ad-bcac-44cb-8e4f-8529b12e317b",
+      "name": "Surfing Santa",
+      "sku": "5.2",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans",
+        "Christmas"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/95aa7c6f8bfc80f8c65a48fbbd10a9c74861b03d.png",
+      "frontImage": "catalogue-images/f9d128207a7271484da76d3ae321d791e6d63f31.png",
       "backImage": "",
       "active": true,
       "demo": false,
