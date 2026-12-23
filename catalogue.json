@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-60d69ab1-6363-4b17-9bc6-0b65dd3fdc8b",
+  "revision": "release-a0649630-b87b-466f-8411-4869a7a73682",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1593,6 +1593,30 @@
       "description": "Jute Tote Bag",
       "image": "catalogue-images/7f0baab5768c601a640ef99343ba1783410aefee.png",
       "frontImage": "catalogue-images/b625000b871252b3e0590c90d860faa3688c0b50.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-fe156b2f-6737-44f6-8a5c-ac888d230a9f",
+      "name": "Pastel Gift Bow",
+      "sku": "3.9",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "Jute Tote Bag",
+      "image": "catalogue-images/00385416a0c66aff18037e7cf128bed97214f9c7.png",
+      "frontImage": "catalogue-images/dfdadb153ac68705998c9d7998104b60af228c1a.png",
       "backImage": "",
       "active": true,
       "demo": false,
