@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1c00e631-1341-41ab-9ee4-f0dfe7189a04",
+  "revision": "release-4b7bdbdd-5554-4b66-a2f4-f3b16d63ccbf",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1375,6 +1375,30 @@
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/c6debd56d3db22542fba68f0134add9698bfa00b.png",
       "frontImage": "catalogue-images/23e7655aa94aa187ba01a2a8f03a3373a0c2e3dd.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-8d1c9a5d-5281-477b-88a1-143c43c34b37",
+      "name": "ACOTAR",
+      "sku": "2.24",
+      "price": 120,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/11b6b0f0f1403234cd477dd89ba2dbc9a3fe3208.png",
+      "frontImage": "catalogue-images/c29f3e0196f84e49a2161b9347b35853deda333a.png",
       "backImage": "",
       "active": true,
       "demo": false,
