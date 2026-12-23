@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ee2ea393-25c0-43e7-b939-0548f95ec589",
+  "revision": "release-919c5592-c173-4587-b100-058b68be504f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2155,6 +2155,30 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-8dc5b1f6-0931-4421-b3cf-3e106444eecf",
+      "name": "Meerkat",
+      "sku": "5.3",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/45d7540b0810b2552edfceeed19e5453c8678db2.png",
+      "frontImage": "catalogue-images/bfd2f0d1d571e1c67cb3c4e8673c7fde3413e93a.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
