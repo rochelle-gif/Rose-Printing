@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-7232c9c9-e594-4432-ae9b-29dc291aae22",
+  "revision": "release-b7f6a60b-9a64-4f89-94f6-28082de7db0d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1448,6 +1448,30 @@
       "description": "Jute Tote Bag",
       "image": "catalogue-images/3dbcd7b0c9bc28f7e126df425895618d2a2df845.png",
       "frontImage": "catalogue-images/ca4c2c2b02efaa6f75511dfcd7fae444bddb8b8a.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-407aabc3-a543-4765-a5bf-502b16ea30fd",
+      "name": "Sunflower & Bee",
+      "sku": "3.2",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "Jute Tote Bag",
+      "image": "catalogue-images/74756402a3faa385d947062d4fb61e5dd85ae346.png",
+      "frontImage": "catalogue-images/5244a92ff59a256c350338360c37601fef712916.png",
       "backImage": "",
       "active": true,
       "demo": false,
