@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-68a86caa-6cfb-408e-ac1d-234bcffbe25c",
+  "revision": "release-af1c36d5-fd9d-4436-bbfc-bb2977a08781",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1641,6 +1641,31 @@
       "description": "Jute Tote Bag",
       "image": "catalogue-images/683f932dd596279abea077cdbb3dff48859bc464.png",
       "frontImage": "catalogue-images/48959aac9d343d6b635d18d1d809196015d65e05.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-f13ec149-573d-4a29-91ef-12ec0bf9c0f5",
+      "name": "Vroue Glans",
+      "sku": "3.14",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans",
+        "Gifts",
+        "Women"
+      ],
+      "description": "Jute Tote Bag",
+      "image": "catalogue-images/6caece0923b0a6c7bce51b56818fc388718f4a77.png",
+      "frontImage": "catalogue-images/b46ad2f515da0b5ca9de3d02be25f11c8a03af0c.png",
       "backImage": "",
       "active": true,
       "demo": false,
