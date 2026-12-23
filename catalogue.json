@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-36f608ac-1fd5-4ca2-bb21-ed188cac2b29",
+  "revision": "release-9c07c36a-d1a9-4ff4-9a0d-c4884933881c",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1718,6 +1718,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/5622761a09bb0bc4e94848dee0402af0bfea5b41.png",
       "frontImage": "catalogue-images/a9b1ad9d242a0670c2ab548e253047367be1fc40.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-3e89c023-5b92-44ed-87a1-09a33547d49d",
+      "name": "Die Here Is My Herder",
+      "sku": "9",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/373f1e2321db8ea4576c370e67e3e335b1b17e7b.png",
+      "frontImage": "catalogue-images/97303704f5cdd4b5e60a5ccf9af1f94e264e130d.png",
       "backImage": "",
       "active": true,
       "demo": false,
