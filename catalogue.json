@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-8d3255f8-d0ed-44d2-8556-4b0e103b5d33",
+  "revision": "release-1d3b3c50-350d-4105-ad12-153a4c509bc3",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -861,6 +861,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
+        "Book merch",
         "Gifts",
         "Kids",
         "Girl",
