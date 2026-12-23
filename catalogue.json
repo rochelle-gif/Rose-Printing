@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-925cf76a-c70f-4491-8b2c-33ac5c1077b0",
+  "revision": "release-f0b5c188-3ebf-4ecf-a9df-e674c78646b6",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3192,6 +3192,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/beb0e32ffc23a73c0977ce329f50fed014a21d89.png",
       "frontImage": "catalogue-images/f2e8cab717dcdafa19204178ccac68a61236e1cc.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-df00444a-ce26-4e06-9882-167729f8302b",
+      "name": "Bee & Yellow Bow",
+      "sku": "28",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/5f1f88313cfa2cf8c1649f073754dfae64bafb2c.png",
+      "frontImage": "catalogue-images/be41f72efb6e3f3419fcb81543a9fe2a78d62ebb.png",
       "backImage": "",
       "active": true,
       "demo": false,
