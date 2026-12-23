@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-00ebf5fd-cb69-401c-8bc1-33c70c4186bd",
+  "revision": "release-4c588b18-80a2-4bdc-8792-e66885ae26f0",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3062,6 +3062,32 @@
           "image": "catalogue-images/5010e92da4d251e41ad586cdaea9cfd289af20aa.png",
           "images": [
             "catalogue-images/d8ac9007a51cb695ba87f49aa0a23a375b388cbe.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-3bcf62be-3fc2-4c48-ad1f-0cf9fe23eeea",
+          "name": "Stitch Pink Bows",
+          "sku": "21",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/5d61a94b726c0699236a36a7c18388825c1ea6e7.png",
+          "images": [
+            "catalogue-images/c66ca55a51c8dfb6556d47f32f5e6527ba67103f.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-b666b85f-0454-412b-973e-22cb152fba70",
+          "name": "Stitch Pink Bubbles",
+          "sku": "22",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/fb8db93b654ecd6e18a6f255dcd2267792d5e3b8.png",
+          "images": [
+            "catalogue-images/1f09d082e19976127fb7093eb2ef6eb379fea8b7.png"
           ],
           "stock": null,
           "active": true
