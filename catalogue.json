@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-00cb9af8-1fa5-4425-b072-2d05843f67a7",
+  "revision": "release-4d53b913-bfc5-4539-9bfa-6da4ed6c4e60",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1022,7 +1022,7 @@
     },
     {
       "id": "p-ae3f0a4a-ca69-4073-a7e9-6f6021c9ed17",
-      "name": "Grinch Heart",
+      "name": "The Grinch",
       "sku": "2.9",
       "price": 130,
       "department": "printing",
@@ -1044,7 +1044,7 @@
       "variants": [
         {
           "id": "v-aed1414b-fd60-4c98-a98e-8533ca6ae903",
-          "name": "Grinch Joy",
+          "name": "The Grinch Joy",
           "sku": "2.8",
           "color": "",
           "price": 130,
@@ -1056,7 +1056,7 @@
         },
         {
           "id": "v-078baff2-3f01-4137-a296-815299ebb663",
-          "name": "Grinch Window",
+          "name": "The Grinch Window",
           "sku": "2.7",
           "color": "",
           "price": 130,
@@ -1068,7 +1068,7 @@
         },
         {
           "id": "v-62024905-0a7b-4849-8ddf-c37b64333336",
-          "name": "Grinch Heart",
+          "name": "The Grinch Heart",
           "sku": "2.9",
           "color": "",
           "price": 130,
