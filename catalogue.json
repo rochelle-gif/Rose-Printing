@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a091b664-047b-4a2e-b9b0-9170a036bab9",
+  "revision": "release-7970898e-bbdc-4b1b-876e-2eeeb8007e65",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1279,6 +1279,30 @@
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/73fdbdc217d2585b83b4077b893f1c2d70caefb2.png",
       "frontImage": "catalogue-images/ef7006e9891e072148741b13f7efb3d8d08493b5.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-d5ed5581-ccc9-4e4c-9b0d-acae3cfa58dd",
+      "name": "Haunting Adeline",
+      "sku": "2.19",
+      "price": 120,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "Canvas Tote Bag",
+      "image": "catalogue-images/036413c4f016f0649d33670cb314f3135011ca23.png",
+      "frontImage": "catalogue-images/3afb3207c8549f76f5a104d44321d8069e87b215.png",
       "backImage": "",
       "active": true,
       "demo": false,
