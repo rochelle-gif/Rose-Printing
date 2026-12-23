@@ -1333,6 +1333,26 @@ details.pf-section{display:block}details.pf-section>summary{display:flex;align-i
 #productEditor .dialog-body{padding-bottom:0}
 .desc-row{grid-template-columns:minmax(0,1fr) auto!important}.desc-text{font-size:13.5px;white-space:pre-line;margin:3px 0;overflow-wrap:anywhere}
 @media(max-width:720px){.pf-grid{grid-template-columns:minmax(0,1fr)}.pf-details{grid-template-columns:repeat(2,minmax(0,1fr))}.pf-details>*{grid-column:span 1}.pf-details>.pf-wide,.pf-details>#printTypeField{grid-column:span 2}.pf-photos{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.pf-actions .spacer{display:none}.pf-footer{margin-inline:-14px;padding:8px 14px}.pf-actions [data-close]{display:none}.pf-actions .check-label{width:100%;min-height:30px}.pf-actions .btn{flex:1 1 44%;padding-inline:8px}.desc-row{grid-template-columns:minmax(0,1fr)!important}}
+/* Products tab */
+.group-shop{margin:18px 0 10px;font-size:17px;font-weight:700}.group-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:12px}
+.group-card{display:flex;align-items:center;gap:12px;padding:10px;text-align:left;background:#fffdfb;border:1px solid var(--line);border-radius:6px;font:inherit;color:inherit;cursor:pointer;min-width:0}.group-card:hover{border-color:#a53660;background:#fdf3f6}.group-card .photo{flex:0 0 66px;width:66px;height:66px;border-radius:5px}.group-card-text{display:grid;gap:2px;min-width:0;font-size:12.5px;color:var(--muted)}.group-card-text strong{font-size:14.5px;line-height:1.25;color:var(--ink);overflow-wrap:anywhere}.group-card-text small{font-size:11px}
+.group-empty{margin-top:20px}.group-empty>summary{cursor:pointer;font-size:13.5px;font-weight:650;color:var(--muted);margin-bottom:10px}
+.group-head{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:4px 0 12px}.group-head h3{margin:0;font-size:18px}
+.tile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.product-tile{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:12px;align-items:start;padding:10px;background:#fffdfb;border:1px solid var(--line);border-radius:6px}.product-tile>.photo{border-radius:5px}
+.tile-main{display:grid;gap:5px;min-width:0}.tile-main h4{margin:0;font-size:15px;line-height:1.3;overflow-wrap:anywhere}.tile-line{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.5px}.tile-line span{color:var(--muted)}.tile-line .tile-missing{color:#a23c1f;font-weight:700}.tile-tags{display:flex;flex-wrap:wrap;gap:4px}.tile-flag{font-size:11px;font-weight:700;padding:3px 7px;border-radius:3px;background:#e6f1ec;color:#2f5b50}
+.tile-actions{display:grid;gap:6px;justify-items:end}.tile-menu{position:relative}.tile-menu>summary{list-style:none;cursor:pointer;width:40px;height:32px;display:grid;place-items:center;border:1px solid var(--line);border-radius:4px;font-size:18px;line-height:1}.tile-menu>summary::-webkit-details-marker{display:none}.tile-menu>div{position:absolute;right:0;top:36px;z-index:5;display:grid;min-width:120px;background:#fff;border:1px solid var(--line);border-radius:5px;box-shadow:0 8px 22px #302a3726;overflow:hidden}.tile-menu>div button{border:0;background:none;text-align:left;padding:10px 14px;font:inherit;font-size:13.5px;cursor:pointer}.tile-menu>div button:hover:not(:disabled){background:#fdf3f6}.tile-menu>div button:disabled{opacity:.45;cursor:default}.tile-menu>div .tile-delete{color:#a23c58}
+/* Several photos on each variation */
+.variant-editor-row .variant-row-bottom{grid-template-columns:minmax(0,1fr) auto;align-items:end}.variant-photos{display:grid;gap:6px;min-width:0}.variant-photos .field-title{font-size:12px;font-weight:700}.variant-photo-list{display:flex;flex-wrap:wrap;gap:9px}.variant-photo{position:relative;width:78px;text-align:center;font-size:11px}.variant-photo .photo{width:78px;height:78px;border:1px solid var(--line);border-radius:5px;margin-bottom:3px}.variant-photo .text-btn{font-size:11px;min-height:0;padding:0}.variant-photo-x{position:absolute;top:-7px;right:-7px;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);background:#fff;color:#a23c58;font-size:16px;line-height:1;cursor:pointer;padding:0;z-index:1}
+.variant-photo-add{position:relative;width:78px;height:78px;display:grid;place-items:center;text-align:center;border:1.5px dashed #cfaeba;border-radius:5px;background:#fdf6f8;color:#8b3557;font-size:12px;font-weight:650;cursor:pointer}.variant-photo-add input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;min-height:0!important;padding:0!important}.variant-photo-add:focus-within,.variant-photo-add:hover{outline:2px solid #42756c}
+.desc-group{border:1px solid var(--line);border-radius:6px;background:#fffdfb;padding:11px 14px}.desc-group+.desc-group{margin-top:9px}.desc-group>summary{cursor:pointer;font-weight:700;font-size:15px}.desc-group>summary span{font-weight:400;color:var(--muted);font-size:13px}.desc-group .admin-list{margin-top:11px}
+@media(max-width:820px){.tile-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.group-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.group-card{flex-direction:column;align-items:flex-start}.group-card .photo{width:100%;height:auto;flex:none}.product-tile{grid-template-columns:76px minmax(0,1fr) auto;gap:10px}.variant-editor-row .variant-row-bottom{grid-template-columns:minmax(0,1fr)}}
+.product .options-line{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:auto}.product .options-line+.product-bottom{margin-top:0}
+.product .options-available{margin-left:auto;text-align:right;font-size:12.5px;font-weight:700;color:#8b3557}
+@media(max-width:720px){.product .options-available{margin-left:0;text-align:left;font-size:12px}}
+.footer-role{display:block;font-size:12px;opacity:.8}
+.footer-column a:has(.footer-role){display:block;white-space:nowrap}
+@media(max-width:720px){.footer-column:has(.footer-role){grid-column:1/-1}.footer-column a:has(.footer-role){padding:6px 0}}
 /* Larger product window and photo */
 .detail-dialog{width:min(1240px,calc(100% - 26px));max-height:calc(100dvh - 20px)}
 .detail-dialog #detailPhoto>.photo{width:100%;max-width:max(440px,calc(100dvh - 215px));margin:0 auto}
@@ -1471,9 +1491,9 @@ details.pf-section{display:block}details.pf-section>summary{display:flex;align-i
     </section>
   </main>
   <section class="contact-strip">
-    <div class="wrap contact-contents"><div><h2>Need a little help?</h2><p>Ask us about designs, colours, availability or your order.</p></div><div class="contact-actions"><a class="btn btn-outline" href="https://wa.me/27732611410" target="_blank" rel="noopener noreferrer">Message Rose</a><a class="btn btn-outline" href="https://wa.me/27710095361" target="_blank" rel="noopener noreferrer">Message Rochelle</a></div></div>
+    <div class="wrap contact-contents"><div><h2>Need a little help?</h2><p>Ask us about designs, colours, availability or your order.</p></div><div class="contact-actions"><a class="btn btn-outline" href="https://wa.me/27732611410" target="_blank" rel="noopener noreferrer">Message Rose for Printing</a><a class="btn btn-outline" href="https://wa.me/27710095361" target="_blank" rel="noopener noreferrer">Message Rochelle for Nails</a></div></div>
   </section>
-  <footer class="footer"><div class="wrap footer-inner"><div class="footer-brand"><strong>Rose Printing × Nail It</strong><p>Small Gifts, Big Smiles</p><p>East Rand, Gauteng · Nationwide courier</p></div><div class="footer-column"><h3>Shop</h3><a data-site-route="home" href="/">Home</a><a data-site-route="printing" href="/roseprinting">Rose Printing</a><a data-site-route="nail-it" href="/nailit">Nail It</a></div><div class="footer-column"><h3>Information</h3><a data-site-route="about" href="/aboutus">About Us</a><a data-site-route="faqs" href="/FAQs">FAQs</a><a data-site-route="contact" href="/contactdetails">Contact Details</a></div><div class="footer-column"><h3>Get in touch</h3><a href="https://wa.me/27732611410" target="_blank" rel="noopener noreferrer">Rose · 073 261 1410</a><a href="https://wa.me/27710095361" target="_blank" rel="noopener noreferrer">Rochelle · 071 009 5361</a><p>Orders are confirmed on WhatsApp.</p></div><div class="footer-bottom"><span>© <span id="year"></span> Rose Printing × Nail It</span><button id="adminButton" hidden>Manage catalogue</button></div></div></footer>
+  <footer class="footer"><div class="wrap footer-inner"><div class="footer-brand"><strong>Rose Printing × Nail It</strong><p>Small Gifts, Big Smiles</p><p>East Rand, Gauteng · Nationwide courier</p></div><div class="footer-column"><h3>Shop</h3><a data-site-route="home" href="/">Home</a><a data-site-route="printing" href="/roseprinting">Rose Printing</a><a data-site-route="nail-it" href="/nailit">Nail It</a></div><div class="footer-column"><h3>Information</h3><a data-site-route="about" href="/aboutus">About Us</a><a data-site-route="faqs" href="/FAQs">FAQs</a><a data-site-route="contact" href="/contactdetails">Contact Details</a></div><div class="footer-column"><h3>Get in touch</h3><a href="https://wa.me/27732611410" target="_blank" rel="noopener noreferrer"><span class="footer-role">Printing enquiries</span>Rose · +27 73 261 1410</a><a href="https://wa.me/27710095361" target="_blank" rel="noopener noreferrer"><span class="footer-role">Nail enquiries</span>Rochelle · +27 71 009 5361</a><p>Orders are confirmed on WhatsApp.</p></div><div class="footer-bottom"><span>© <span id="year"></span> Rose Printing × Nail It</span><button id="adminButton" hidden>Manage catalogue</button></div></div></footer>
 </div>
 
 <dialog id="cartDialog" class="drawer" aria-labelledby="cartHeading">
@@ -1555,7 +1575,7 @@ details.pf-section{display:block}details.pf-section>summary{display:flex;align-i
   <section class="pf-section"><h3><b>3</b> Description</h3>
     <div class="admin-field"><label for="descriptionPick">Use a saved description</label><select id="descriptionPick"></select></div>
     <div class="admin-field"><label for="productDescription">Description shown to customers</label><textarea id="productDescription" maxlength="2000" rows="3" placeholder="Choose a saved description above, or type one here."></textarea></div>
-    <details class="pf-more" id="descriptionSaveBox"><summary>Save this description to use again</summary><div class="inline-form"><div class="admin-field"><label for="descriptionHeading">Heading (only you see this)</label><input id="descriptionHeading" maxlength="80" placeholder="e.g. Glass Can Cup"></div><button type="button" class="btn btn-outline btn-small" id="descriptionSave">Save description</button></div></details>
+    <details class="pf-more" id="descriptionSaveBox"><summary>+ Add a new description to the list</summary><p class="quiet pf-hint">Type the text in the box above, give it a heading and save it.</p><div class="inline-form"><div class="admin-field"><label for="descriptionHeading">Heading (only you see this)</label><input id="descriptionHeading" maxlength="80" placeholder="e.g. Glass Can Cup"></div><button type="button" class="btn btn-outline btn-small" id="descriptionSave">Save description</button></div></details>
   </section>
   <section class="pf-section"><h3><b>4</b> Photos</h3>
     <div class="pf-photos">
@@ -3229,14 +3249,38 @@ function singular(name){
   if(l.endsWith('ies'))return w.slice(0,-3)+'y';
   return w.slice(0,/(ches|shes|sses|xes)$/.test(l)?-2:-1)})).join(' & ');
 }
+// "Design" shows as "3 Designs", "Finish" as "2 Finishes".
+function optionLabel(label,count){
+ if(count===1)return singular(label);if(/s$/i.test(label)&&!/ss$/i.test(label))return label;
+ return /[^aeiou]y$/i.test(label)?label.slice(0,-1)+'ies':label+(/(s|x|z|ch|sh)$/i.test(label)?'es':'s');
+}
 // 2.12 comes after 2.1 and 2.2, and 101 after 81. Products with variations use their highest SKU.
 const skuOrder=new Intl.Collator('en',{numeric:true}).compare;
 function sortSku(p){return p.variants.map(v=>v.sku).concat(p.variants.length?[]:p.sku).filter(Boolean).sort(skuOrder).pop()||p.sku}
 function highestSkuFirst(a,b){const x=sortSku(a),y=sortSku(b);return x&&y?skuOrder(y,x):x?-1:y?1:0}
 const STARTER_DESCRIPTIONS=[['d-glass-can-cup','Glass Can Cup','One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml'],['d-canvas-tote-bag','Canvas Tote Bag','Canvas Tote Bag'],['d-jute-tote-bag','Jute Tote Bag','Jute Tote Bag']].map(([id,title,text])=>({id,title,text}));
-function normalizeDescriptions(list){
- if(!Array.isArray(list))return clone(STARTER_DESCRIPTIONS);
- const ids=new Set();return list.filter(d=>d&&safeId(d.id)&&!ids.has(d.id)&&typeof d.title==='string'&&d.title.trim()&&typeof d.text==='string'&&d.text.trim()&&ids.add(d.id)).map(d=>({id:d.id,title:d.title.trim().slice(0,80),text:d.text.trim().slice(0,2000)}));
+const STARTER_LINKS={'d-glass-can-cup':'glass-can-cups','d-canvas-tote-bag':'tote-bags/tote-bags','d-jute-tote-bag':'tote-bags/jute-tote-bags'};
+// Every subcategory, and every category without subcategories, has its own description.
+// New ones are added by themselves; "auto" remembers the text we filled in, so edited text is never replaced.
+function syncDescriptions(list,collections){
+ const leaves=collections.flatMap(c=>c.subcategories.length?c.subcategories.map(s=>({link:c.id+'/'+s.id,name:/^(women|men|kids|girls?|boys?)$/i.test(s.name)?singular(c.name)+' for '+s.name:singular(s.name)})):[{link:c.id,name:singular(c.name)}]);
+ const own=[],linked=new Map();
+ for(const d of list){
+  if(!d.link&&STARTER_LINKS[d.id])d.link=STARTER_LINKS[d.id];
+  const leaf=d.link&&!linked.has(d.link)&&leaves.find(l=>l.link===d.link);
+  if(leaf)linked.set(d.link,d);else if(!(d.link&&d.text===d.auto)){delete d.link;delete d.auto;own.push(d)}
+ }
+ for(const l of leaves){
+  let d=linked.get(l.link);
+  if(!d){const i=own.findIndex(x=>x.title.toLowerCase()===l.name.toLowerCase());d=i>=0?own.splice(i,1)[0]:{id:'d-'+l.link.replace('/','--').slice(0,110),title:l.name,text:l.name};d.link=l.link;linked.set(l.link,d)}
+  else if(d.auto&&d.auto!==l.name){if(d.title===d.auto)d.title=l.name;if(d.text===d.auto)d.text=l.name}
+  d.auto=l.name;
+ }
+ return [...leaves.map(l=>linked.get(l.link)),...own];
+}
+function normalizeDescriptions(list,collections){
+ const ids=new Set(),clean=(Array.isArray(list)?list:clone(STARTER_DESCRIPTIONS)).filter(d=>d&&safeId(d.id)&&!ids.has(d.id)&&typeof d.title==='string'&&d.title.trim()&&typeof d.text==='string'&&d.text.trim()&&ids.add(d.id)).map(d=>({id:d.id,title:d.title.trim().slice(0,120),text:d.text.trim().slice(0,2000),...(typeof d.link==='string'?{link:d.link}:{}),...(typeof d.auto==='string'?{auto:d.auto}:{})}));
+ return syncDescriptions(clean,collections);
 }
 function normalizeCatalog(raw){
  if(!raw||!Array.isArray(raw.categories)||!Array.isArray(raw.products))throw Error('Catalogue must contain categories and products.');
@@ -3259,12 +3303,12 @@ function normalizeCatalog(raw){
    const n=v.name.trim(),lk=n.toLowerCase(),color=normalizeHex(v.color);
    if(variantNames.has(lk)||color===null||v.price!==null&&v.price!==undefined&&!validPrice(v.price))throw Error('Invalid or duplicate variation on '+p.name+'.');
    variantIds.add(v.id);variantNames.add(lk);
-   return {id:v.id,name:n,sku:typeof v.sku==='string'?v.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',color,price:v.price==null?null:roundPrice(v.price),image:validImage(v.image)?v.image:'',active:v.active!==false};
+   return {id:v.id,name:n,sku:typeof v.sku==='string'?v.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',color,price:v.price==null?null:roundPrice(v.price),image:validImage(v.image)?v.image:'',images:(Array.isArray(v.images)?v.images:[]).filter(validImage).slice(0,5),active:v.active!==false};
   });
   const collectionId=defaultCollectionFor(p,collections),collection=collections.find(c=>c.id===collectionId);
   return {id:p.id,name:p.name.trim().slice(0,120),sku:typeof p.sku==='string'?p.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',price:roundPrice(p.price),department:p.department,collectionId,subcategoryId:defaultSubcategoryFor(p,collection),printType:printTypeFor(p,collectionId),launchingSoon:p.launchingSoon===true,promotion:p.department==='printing'&&p.promotion===true,categories:[...new Set((Array.isArray(p.categories)?p.categories:[]).filter(c=>categories.includes(c)))],description:typeof p.description==='string'?p.description.slice(0,2000):'',image:validImage(p.image)?p.image:'',frontImage:validImage(p.frontImage)?p.frontImage:'',backImage:validImage(p.backImage)?p.backImage:'',active:p.active!==false,demo:p.demo===true,variantLabel:!isPressOnSize(p.department,p.variantLabel)&&typeof p.variantLabel==='string'&&p.variantLabel.trim()?p.variantLabel.trim().slice(0,60):'Colour',variants};
  });
- return {version:7,collections,promotionImage:validImage(raw.promotionImage)&&!raw.promotionImage.startsWith('demo:')?raw.promotionImage:'',revision:typeof raw.revision==='string'?raw.revision:'legacy',categories,products,descriptions:normalizeDescriptions(raw.descriptions),siteContent:normalizeSiteContent(raw.siteContent)};
+ return {version:7,collections,promotionImage:validImage(raw.promotionImage)&&!raw.promotionImage.startsWith('demo:')?raw.promotionImage:'',revision:typeof raw.revision==='string'?raw.revision:'legacy',categories,products,descriptions:normalizeDescriptions(raw.descriptions,collections),siteContent:normalizeSiteContent(raw.siteContent)};
 }
 let published=normalizeCatalog(JSON.parse($('embeddedCatalog').textContent));
 let draft=null,preview=false,page='home',department='printing',selectedCollection='',selectedSubcategory='',selectedAudience='',themes=new Set(),search='',sorting='default',delivery='',adminTab='products',editingId=null,editingImage='',editingExtraImages={front:'',back:''},editingExtraTokens={front:0,back:0},editingVariants=[],editingSession=0,imageBusy=0,selectedDetail=null,selectedVariant=null,selectedVariants=new Set(),selectedPhotoView='main',variantQuery='',draftNotice='';
@@ -3281,7 +3325,8 @@ const format=n=>'R '+(n/100).toFixed(2);
 function priceRange(p){const vs=activeVariants(p),ps=vs.length?vs.map(v=>cents(p,v)):[cents(p)];return {min:Math.min(...ps),max:Math.max(...ps)}}
 function priceLabel(p){if(p.launchingSoon)return '';const {min,max}=priceRange(p);return (min!==max?'<small>From </small>':'')+format(min)}
 function canBuy(p){return !p.launchingSoon&&(!p.variants.length||activeVariants(p).length>0)}
-function photo(p,v,catalogue=source()){const image=v?.image||p.image||(p.collectionId?subcategoryFor(p,catalogue)?.image||collectionFor(p,catalogue)?.image:'')||'',name=p.name+(v?' — '+v.name:'');if(/^demo:(?:[0-5]|gel|mug|apparel|water-bottles|gift-packs|kitchenware|baby|key-chains|stationery|button-pins|3d-prints|bags|mugs-new|bookmarks-new|book-accessories|sub-[a-z0-9-]+)$/.test(image))return '<div class="photo demo-'+image.slice(5)+'" role="img" aria-label="'+esc(name)+'"></div>';if(validImage(image))return '<div class="photo"><img loading="lazy" src="'+esc(assetSrc(image))+'" alt="'+esc(name)+'"></div>';return '<div class="photo"><div class="missing" aria-label="No product photo">♡</div></div>'}
+function firstVariantImage(p){return p.variants?.find(v=>v.active&&v.image)?.image||''}
+function photo(p,v,catalogue=source()){const image=v?.image||p.image||firstVariantImage(p)||(p.collectionId?subcategoryFor(p,catalogue)?.image||collectionFor(p,catalogue)?.image:'')||'',name=p.name+(v?' — '+v.name:'');if(/^demo:(?:[0-5]|gel|mug|apparel|water-bottles|gift-packs|kitchenware|baby|key-chains|stationery|button-pins|3d-prints|bags|mugs-new|bookmarks-new|book-accessories|sub-[a-z0-9-]+)$/.test(image))return '<div class="photo demo-'+image.slice(5)+'" role="img" aria-label="'+esc(name)+'"></div>';if(validImage(image))return '<div class="photo"><img loading="lazy" src="'+esc(assetSrc(image))+'" alt="'+esc(name)+'"></div>';return '<div class="photo"><div class="missing" aria-label="No product photo">♡</div></div>'}
 document.addEventListener('error',e=>{if(e.target.tagName==='IMG'&&e.target.closest('.photo'))e.target.parentElement.innerHTML='<div class="missing" aria-label="Photo unavailable">♡</div>'},true);
 const toast=message=>{const el=$('toast');el.textContent=message;el.classList.add('visible');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove('visible'),2400)};
 function bounceBag(){const b=$('bagButton');b.classList.remove('bag-bounce');void b.offsetWidth;b.classList.add('bag-bounce')}
@@ -3412,7 +3457,7 @@ function visibleProducts(){
 function swatchMarkup(p){
  if(!p.variants.length)return '';
  const vs=activeVariants(p),colored=vs.filter(v=>v.color),shown=colored.slice(0,6);
- if(!shown.length)return '<div class="variant-text">'+vs.length+' '+esc(p.variantLabel.toLowerCase())+' option'+(vs.length===1?'':'s')+'</div>';
+ if(!shown.length)return '';
  return '<div class="swatches" aria-label="'+vs.length+' options">'+shown.map(v=>'<button class="card-swatch" style="--swatch:'+v.color+'" data-detail="'+esc(p.id)+'" data-preselect="'+esc(v.id)+'" aria-label="'+esc(v.name)+'" title="'+esc(v.name)+'"></button>').join('')+(vs.length>shown.length?'<button class="swatch-more" data-detail="'+esc(p.id)+'">+'+(vs.length-shown.length)+'</button>':'')+'</div>';
 }
 function collectionMarkup(c,i){
@@ -3475,10 +3520,10 @@ function updateShop(){
  const items=visibleProducts();$('resultCount').textContent=items.length+' '+(items.length===1?'product':'products');
  $('clearFilters').classList.toggle('hide',!themes.size&&!search&&!selectedAudience&&sorting==='default'&&(page==='printing'||department==='nails'));
  $('productGrid').innerHTML=items.length?items.map((p,i)=>{
-  const vs=activeVariants(p),has=p.variants.length>0,label=p.variantLabel.toLowerCase();const badgeText=label==='colour'||label==='color'?vs.length+' '+(vs.length===1?'colour':'colours'):label==='size'?vs.length+' '+(vs.length===1?'size':'sizes'):vs.length+' '+(vs.length===1?'option':'options');const badge=has?'<span class="variant-badge">'+badgeText+' available</span>':'';
+  const vs=activeVariants(p),has=p.variants.length>0;const badgeText=vs.length+' '+optionLabel(p.variantLabel,vs.length);const badge=has?'<span class="options-available">'+badgeText+' available</span>':'';
   
   const action=p.launchingSoon?'<span class="launch-status">'+LAUNCH_MESSAGE+'</span>':!canBuy(p)?'<button class="add" disabled>Choose options</button>':has?'<button class="add" data-detail="'+esc(p.id)+'">Choose options</button>':'<button class="add" data-add="'+esc(p.id)+'">+ Add to bag</button>';
-  return '<article class="product" id="product-'+esc(p.id)+'" style="animation-delay:'+Math.min(i,9)*40+'ms"><button class="product-image-btn" data-detail="'+esc(p.id)+'" aria-label="View '+esc(p.name)+'">'+photo(p)+(p.demo?'<span class="image-caption">Sample</span>':!p.image&&collectionFor(p)?.image?'<span class="image-caption">Illustration</span>':'')+badge+'</button><div class="product-content"><div class="listing-meta"><div class="dept">'+esc(singular(subcategoryFor(p)?.name||collectionFor(p)?.name||DEPT[p.department]))+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div>'+(p.printType?'<span class="print-type">'+esc(p.printType)+'</span>':'')+'</div><button class="product-name" data-detail="'+esc(p.id)+'">'+esc(p.name)+'</button>'+(p.description?'<p class="product-description">'+esc(p.description)+'</p>':'')+swatchMarkup(p)+'<div class="product-bottom"><span class="price">'+priceLabel(p)+'</span>'+action+'</div></div></article>';
+  return '<article class="product" id="product-'+esc(p.id)+'" style="animation-delay:'+Math.min(i,9)*40+'ms"><button class="product-image-btn" data-detail="'+esc(p.id)+'" aria-label="View '+esc(p.name)+'">'+photo(p)+(p.demo?'<span class="image-caption">Sample</span>':!p.image&&!firstVariantImage(p)&&collectionFor(p)?.image?'<span class="image-caption">Illustration</span>':'')+'</button><div class="product-content"><div class="listing-meta"><div class="dept">'+esc(singular(subcategoryFor(p)?.name||collectionFor(p)?.name||DEPT[p.department]))+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div>'+(p.printType?'<span class="print-type">'+esc(p.printType)+'</span>':'')+'</div><button class="product-name" data-detail="'+esc(p.id)+'">'+esc(p.name)+'</button>'+(p.description?'<p class="product-description">'+esc(p.description)+'</p>':'')+(has?'<div class="options-line">'+swatchMarkup(p)+badge+'</div>':'')+'<div class="product-bottom"><span class="price">'+priceLabel(p)+'</span>'+action+'</div></div></article>';
  }).join(''):(selectedCollection===PROMOTIONS&&!relevant.length?'<div class="empty launch-empty"><h3>New promotions coming soon</h3><p>Check back for our next special offer.</p></div>':!relevant.length?'<div class="empty launch-empty"><h3>'+LAUNCH_MESSAGE+'</h3></div>':'<div class="empty"><h3>No products found</h3><p>Try another theme or search term.</p><button class="btn btn-outline" data-reset>Clear filters</button></div>');
  updateBagCount();
 }
@@ -3491,6 +3536,8 @@ document.addEventListener('click',e=>{
  if(e.target.closest('[data-theme-all]')){themes.clear();updateShop()}if(e.target.closest('[data-reset]'))resetFilters();
 });
 function productPhotoViews(p,v=null){
+ // An option with several photos of its own shows only those.
+ if(v?.images?.length)return [v.image,...v.images].filter(Boolean).map((image,i)=>({key:i?'option-'+i:'main',label:'Photo '+(i+1),markup:photo({image,name:p.name+' — '+v.name})}));
  const views=[{key:'main',label:'Main',markup:photo(p,v)}];
  for(const [key,label] of [['front','Front'],['back','Back']]){
   const image=p[key+'Image'];if(image&&validImage(image))views.push({key,label,markup:photo({image,name:p.name+' — '+label})});
@@ -3776,7 +3823,7 @@ $('taxonomyForm').onsubmit=e=>{
    if(i<0)draft.collections.push(item);else draft.collections[i]=item;parentId=id;
   }
   closeDialog('taxonomyDialog');
-  if(ctx.fromProduct){$('productDepartment').value=department;updateCollectionSelect(parentId,kind==='subcategory'?id:'');editorMessage((kind==='subcategory'?'Subcategory':'Category')+' added and selected.');}
+  if(ctx.fromProduct){$('productDepartment').value=department;updateCollectionSelect(parentId,kind==='subcategory'?id:'');applyDescriptionDefault();editorMessage((kind==='subcategory'?'Subcategory':'Category')+' added and selected.');}
   else renderAdmin('collections');
   draftSaved((kind==='subcategory'?'Subcategory':'Product category')+' saved.');
  }catch(err){$('taxonomyError').textContent=err.message}
@@ -3790,12 +3837,62 @@ function renderPromotionAdmin(){
  $('promotionImageForm').onsubmit=e=>{e.preventDefault();if(!ownerUnlocked)return;const url=$('promotionImageUrl').value.trim();if(url&&(!validImage(url)||url.startsWith('demo:'))){status('Enter a valid photo URL.',true);return}draft.promotionImage=url||image;image=draft.promotionImage;applyPromotionImage($('promotionPreview'),image);draftSaved('Promotions banner image saved.')};
  $('resetPromotionImage').onclick=()=>{if(!ownerUnlocked)return;token++;$('savePromotionImage').disabled=false;image='';draft.promotionImage='';$('promotionImageFile').value='';$('promotionImageUrl').value='';applyPromotionImage($('promotionPreview'),'');draftSaved('Default promotions banner restored.')};
 }
+/* Products tab: one card per subcategory, then the products inside it */
+let adminGroup='',adminQuery='',adminPromos=false;
+function groupKey(p){const c=collectionFor(p,draft);return !c?'':c.subcategories.length?c.id+'/'+(subcategoryFor(p,draft)?.id||''):c.id}
+function productGroups(){
+ const count=new Map();for(const p of draft.products){const k=groupKey(p);count.set(k,(count.get(k)||0)+1)}
+ return draft.collections.flatMap(c=>{
+  const make=(key,name,parent,image)=>({key,name,parent,image,department:c.department,count:count.get(key)||0});
+  if(!c.subcategories.length)return [make(c.id,c.name,'',c.image)];
+  const list=c.subcategories.map(s=>make(c.id+'/'+s.id,s.name,c.name,s.image));
+  if(count.get(c.id+'/'))list.push(make(c.id+'/','No subcategory',c.name,c.image));
+  return list;
+ });
+}
+function groupCard(g){return '<button type="button" class="group-card" data-group="'+esc(g.key)+'">'+photo({image:g.image,name:g.name})+'<span class="group-card-text">'+(g.parent?'<small>'+esc(g.parent)+'</small>':'')+'<strong>'+esc(g.name)+'</strong><span>'+g.count+' '+(g.count===1?'product':'products')+'</span></span></button>'}
+function productTile(p){
+ const flags=[p.active&&!productVisible(p,draft)?'Category hidden':!p.active?'Hidden':'',p.promotion?'Promotion':'',p.launchingSoon?'Launching soon':'',p.demo?'Sample':''].filter(Boolean),sku=p.variants.length?p.variants.map(v=>v.sku).filter(Boolean).sort(skuOrder).reverse().join(', '):p.sku;
+ return '<article class="product-tile">'+photo(p,null,draft)+'<div class="tile-main"><h4>'+esc(p.name)+'</h4><div class="tile-line"><span class="'+(sku?'':'tile-missing')+'">'+(sku?'SKU '+esc(sku):'No SKU')+'</span><strong>'+(p.launchingSoon?'–':priceLabel(p))+'</strong></div><div class="tile-tags">'+flags.map(f=>'<span class="tile-flag">'+f+'</span>').join('')+p.categories.map(c=>'<span class="tiny-tag">'+esc(c)+'</span>').join('')+'</div></div><div class="tile-actions"><button class="btn btn-outline btn-small" data-edit="'+esc(p.id)+'">Edit</button><details class="tile-menu"><summary aria-label="More actions for '+esc(p.name)+'">⋯</summary><div><button data-preview-product="'+esc(p.id)+'" '+(!productVisible(p,draft)?'disabled':'')+'>Preview</button><button data-toggle="'+esc(p.id)+'">'+(p.active?'Hide':'Show')+'</button><button class="tile-delete" data-delete="'+esc(p.id)+'">Delete</button></div></details></div></article>';
+}
+function renderProductsAdmin(){
+ const area=$('adminContent');
+ area.innerHTML='<div class="admin-actions"><h3 class="admin-title">Products ('+draft.products.length+')</h3><span class="spacer"></span>'+(draft.products.some(p=>p.demo)?'<button class="btn btn-outline btn-small" id="removeSamples">Remove sample products</button>':'')+'<button class="btn btn-main btn-small" id="newProduct">+ Add product</button></div><div class="admin-search-row"><input type="search" class="search" id="adminSearch" placeholder="Search all products by name, SKU or filter…" aria-label="Search your products"><label class="check-label"><input type="checkbox" id="adminPromotionsOnly"> Promotions only</label></div><div id="adminProductList"></div>';
+ $('adminSearch').value=adminQuery;$('adminPromotionsOnly').checked=adminPromos;
+ $('adminSearch').oninput=e=>{adminQuery=e.target.value;paintProducts()};$('adminPromotionsOnly').onchange=e=>{adminPromos=e.target.checked;paintProducts()};
+ $('newProduct').onclick=()=>addProductTo(adminQuery||adminPromos?'':adminGroup);
+ if($('removeSamples'))$('removeSamples').onclick=()=>{if(!confirm('Remove all sample products from this private draft?'))return;draft.products=draft.products.filter(p=>!p.demo);renderAdmin('products');draftSaved('Sample products removed.')};
+ paintProducts();
+}
+function paintProducts(){
+ const box=$('adminProductList'),q=adminQuery.toLowerCase().trim(),groups=productGroups(),tiles=list=>'<div class="tile-grid">'+list.sort(highestSkuFirst).map(productTile).join('')+'</div>';
+ if(q||adminPromos){
+  const items=draft.products.filter(p=>(!adminPromos||p.promotion)&&[p.name,p.sku,DEPT[p.department],p.printType,collectionFor(p,draft)?.name,subcategoryFor(p,draft)?.name,p.promotion?'Promotions':'',...p.categories,...p.variants.flatMap(v=>[v.name,v.sku])].join(' ').toLowerCase().includes(q));
+  box.innerHTML='<p class="quiet">'+items.length+' '+(items.length===1?'product':'products')+' found</p>'+(items.length?tiles(items):'<div class="empty"><h3>No products found</h3><p>Try another name, SKU or filter.</p></div>');return;
+ }
+ const g=adminGroup&&groups.find(x=>x.key===adminGroup);
+ if(g){
+  const items=draft.products.filter(p=>groupKey(p)===g.key);
+  box.innerHTML='<div class="group-head"><button type="button" class="btn btn-outline btn-small" data-group="">← All categories</button><h3>'+(g.parent?esc(g.parent)+' / ':'')+esc(g.name)+' <span class="quiet">('+items.length+')</span></h3></div>'+(items.length?tiles(items):'<div class="empty"><h3>No products here yet</h3><p>Click + Add product to add the first one.</p></div>');return;
+ }
+ adminGroup='';
+ const shops=[['Rose Printing',['printing']],['Nail It',['presson','nailproduct']]],empty=groups.filter(x=>!x.count);
+ box.innerHTML=shops.map(([name,depts])=>{const list=groups.filter(x=>x.count&&depts.includes(x.department));return list.length?'<h3 class="group-shop">'+name+'</h3><div class="group-grid">'+list.map(groupCard).join('')+'</div>':''}).join('')+(empty.length?'<details class="group-empty"><summary>Categories without products ('+empty.length+')</summary><div class="group-grid">'+empty.map(groupCard).join('')+'</div></details>':'');
+}
+function addProductTo(key=''){
+ editProduct(null);if(!key)return;
+ const [cid,sid='']=key.split('/'),c=categoryById(cid,draft);if(!c)return;
+ $('productDepartment').value=c.department;updateCollectionSelect(cid,sid);updatePromotionEditor();applyDescriptionDefault();
+}
+document.addEventListener('click',e=>{
+ if(e.target.closest('[data-admin-tab="products"]')){adminGroup='';adminQuery='';adminPromos=false}
+ document.querySelectorAll('.tile-menu[open]').forEach(m=>{if(!m.contains(e.target)||e.target.closest('.tile-menu div'))m.open=false});
+},true);
+$('adminContent').addEventListener('click',e=>{const b=e.target.closest('[data-group]');if(b){adminGroup=b.dataset.group;paintProducts();$('adminDialog').scrollTop=0}});
 function renderAdmin(tab=adminTab){
  collectionImageSession++;adminTab=tab;document.querySelectorAll('[data-admin-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.adminTab===tab)));const area=$('adminContent');status('');
  if(tab==='products'){
-  area.innerHTML='<div class="admin-actions"><h3 class="admin-title">Products ('+draft.products.length+')</h3><span class="spacer"></span><button class="btn btn-outline btn-small" id="removeSamples">Remove sample products</button><button class="btn btn-main btn-small" id="newProduct">+ Add product</button></div><p class="admin-tip">Select the shop, product category and optional subcategory. Create new categories, images and filter options while editing a product. Tick Promotions to feature a Rose Printing item in both the promotion collection and its normal category. No stock quantities are tracked. Save &amp; preview shows your draft; click Publish changes to update your live catalogue.</p><div class="admin-search-row"><input type="search" class="search" id="adminSearch" placeholder="Search products, SKUs, themes or variants…" aria-label="Search your products"><label class="check-label"><input type="checkbox" id="adminPromotionsOnly"> Promotions only</label></div><div id="adminProductList" class="admin-list"></div>';
-  const list=()=>{const q=$('adminSearch').value.toLowerCase().trim(),items=draft.products.filter(p=>(!$('adminPromotionsOnly').checked||p.promotion)&&[p.name,p.sku,DEPT[p.department],collectionFor(p,draft)?.name,subcategoryFor(p,draft)?.name,p.promotion?'Promotions':'',...p.categories,...p.variants.flatMap(v=>[v.name,v.sku])].join(' ').toLowerCase().includes(q)).sort(highestSkuFirst);$('adminProductList').innerHTML=items.length?items.map(p=>'<div class="admin-row">'+photo(p,null,draft)+'<div><h4>'+esc(p.name)+'</h4><div class="quiet">'+(sortSku(p)?'SKU '+esc(p.variants.length?p.variants.map(v=>v.sku).join(', '):p.sku):'<b>No SKU</b>')+' · '+esc(DEPT[p.department])+' · '+esc(collectionFor(p,draft)?.name||'')+(subcategoryFor(p,draft)?' / '+esc(subcategoryFor(p,draft).name):'')+' · '+(p.launchingSoon?LAUNCH_MESSAGE:format(cents(p))+' base')+' · '+(productVisible(p,draft)?'Visible in draft':p.active?'Hidden by category':'Hidden')+(p.promotion?' · Promotion':'')+(p.demo?' · Sample':'')+(p.variants.length?' · '+p.variants.length+' variants':'')+'</div><div class="quiet">'+esc(p.categories.join(', '))+'</div></div><div class="admin-actions"><button class="btn btn-outline btn-small" data-edit="'+esc(p.id)+'">Edit</button><button class="btn btn-outline btn-small" data-preview-product="'+esc(p.id)+'" '+(!productVisible(p,draft)?'disabled':'')+'>Preview</button><button class="btn btn-outline btn-small" data-toggle="'+esc(p.id)+'">'+(p.active?'Hide':'Show')+'</button><button class="btn btn-danger btn-small" data-delete="'+esc(p.id)+'">Delete</button></div></div>').join(''):'<div class="empty"><h3>No products here</h3><p>Add your first product or change the search.</p></div>'};list();$('adminSearch').oninput=list;$('adminPromotionsOnly').onchange=list;$('newProduct').onclick=()=>editProduct(null);
-  $('removeSamples').onclick=()=>{if(!draft.products.some(p=>p.demo)){status('There are no sample products.');return}if(!confirm('Remove all sample products from this private draft?'))return;draft.products=draft.products.filter(p=>!p.demo);renderAdmin('products');draftSaved('Sample products removed.')};
+  renderProductsAdmin();
  }else if(tab==='collections'){renderCollectionsAdmin();
  }else if(tab==='categories'){
   area.innerHTML='<h3 class="admin-title">Filter options</h3><p class="admin-tip">Create themes, audiences and other filters such as Christian, Afrikaans, Book merch, Women, Men, Kids, Girl and Boy. Assign several to the same product.</p><form id="addCategoryForm" class="inline-form"><div class="admin-field"><label for="newCategory">New filter option</label><input id="newCategory" maxlength="80" required placeholder="e.g. Teacher gifts"></div><button class="btn btn-main" type="submit">Add filter option</button></form><div class="admin-list">'+(draft.categories.length?draft.categories.map(c=>'<div class="admin-row" style="grid-template-columns:1fr auto"><div><h4>'+esc(c)+'</h4><div class="quiet">'+draft.products.filter(p=>p.categories.includes(c)).length+' assigned products</div></div><div class="admin-actions"><button class="btn btn-outline btn-small" data-rename-cat="'+esc(c)+'">Rename</button><button class="btn btn-danger btn-small" data-delete-cat="'+esc(c)+'">Delete</button></div></div>').join(''):'<div class="empty"><p>No categories yet.</p></div>')+'</div>';
@@ -3874,7 +3971,7 @@ async function ghSignIn(repo,branch,token){
 function ghImageFields(c){
  const fields=[];
  for(const x of c.collections){fields.push([x,'image']);for(const sub of x.subcategories)fields.push([sub,'image'])}
- for(const p of c.products){for(const k of ['image','frontImage','backImage'])fields.push([p,k]);for(const v of p.variants)fields.push([v,'image'])}
+ for(const p of c.products){for(const k of ['image','frontImage','backImage'])fields.push([p,k]);for(const v of p.variants){fields.push([v,'image']);(v.images||[]).forEach((_,i)=>fields.push([v.images,i]))}}
  fields.push([c,'promotionImage']);return fields;
 }
 async function ghPrepareImages(c,tree,publishedStatus){
@@ -4105,8 +4202,9 @@ function updateSubcategorySelect(selected=''){
 }
 function updateCollectionSelect(selected='',sub=''){const dept=$('productDepartment').value,choices=draft.collections.filter(c=>c.department===dept);$('productCollection').innerHTML=choices.map(c=>'<option value="'+esc(c.id)+'">'+esc(c.name)+(c.active?'':' (hidden)')+'</option>').join('');$('productCollection').value=choices.some(c=>c.id===selected)?selected:(choices[0]?.id||'');updateSubcategorySelect(sub);applyPrintDefault();}
 function updatePromotionEditor(){const print=$('productDepartment').value==='printing';$('promotionField').classList.toggle('hide',!print);$('productPromotion').disabled=!print;if(!print)$('productPromotion').checked=false;}
-$('productDepartment').addEventListener('change',()=>{updateCollectionSelect();updatePromotionEditor()});
-$('productCollection').addEventListener('change',()=>{updateSubcategorySelect();applyPrintDefault()});
+$('productDepartment').addEventListener('change',()=>{updateCollectionSelect();updatePromotionEditor();applyDescriptionDefault()});
+$('productCollection').addEventListener('change',()=>{updateSubcategorySelect();applyPrintDefault();applyDescriptionDefault()});
+$('productSubcategory').addEventListener('change',()=>applyDescriptionDefault());
 $('quickNewCategory').onclick=()=>openTaxonomy('category','', '',true);
 $('quickNewSubcategory').onclick=()=>openTaxonomy('subcategory',$('productCollection').value,'',true);
 function renderEditorTags(selected=[]){$('editorTags').innerHTML=draft.categories.map(c=>'<label class="check-chip"><input type="checkbox" name="tag" value="'+esc(c)+'" '+(selected.includes(c)?'checked':'')+'>'+esc(c)+'</label>').join('')||'<span class="quiet">No filter options yet.</span>'}
@@ -4121,22 +4219,36 @@ function applyPrintDefault(){
 }
 $('productPrintType').innerHTML='<option value="">None / not printed</option>'+PRINT_TYPES.map(t=>'<option>'+t+'</option>').join('');
 $('productPrintType').addEventListener('change',()=>{printTypeTouched=true});
+function formLink(){const c=categoryById($('productCollection').value,draft);return !c?'':c.subcategories.length?c.id+'/'+$('productSubcategory').value:c.id}
+function descriptionGroups(){
+ draft.descriptions=syncDescriptions(draft.descriptions,draft.collections);
+ const groups=draft.collections.map(c=>({name:c.name,items:draft.descriptions.filter(d=>d.link&&d.link.split('/')[0]===c.id)}));
+ const own=draft.descriptions.filter(d=>!d.link);if(own.length)groups.unshift({name:'My own descriptions',items:own});
+ return groups.filter(g=>g.items.length);
+}
+function matchDescription(text){return draft.descriptions.find(d=>d.link===formLink()&&d.text===text)||draft.descriptions.find(d=>d.text===text)}
 function renderDescriptionPick(){
- const text=$('productDescription').value.trim(),match=draft.descriptions.find(d=>d.text===text);
- $('descriptionPick').innerHTML='<option value="">'+(draft.descriptions.length?'Choose a description…':'No saved descriptions yet')+'</option>'+draft.descriptions.map(d=>'<option value="'+esc(d.id)+'">'+esc(d.title)+'</option>').join('');
- $('descriptionPick').value=match?.id||'';
+ $('descriptionPick').innerHTML='<option value="">Choose a description…</option><option value="+new">+ Add a new description…</option>'+descriptionGroups().map(g=>'<optgroup label="'+esc(g.name)+'">'+g.items.map(d=>'<option value="'+esc(d.id)+'">'+esc(d.title)+'</option>').join('')+'</optgroup>').join('');
+ $('descriptionPick').value=matchDescription($('productDescription').value.trim())?.id||'';
+}
+// Choosing a category fills in its description, unless you typed your own.
+function applyDescriptionDefault(){
+ const now=$('productDescription').value.trim();descriptionGroups();
+ if(!now||draft.descriptions.some(d=>d.text===now))$('productDescription').value=draft.descriptions.find(d=>d.link===formLink())?.text||'';
+ renderDescriptionPick();
 }
 $('descriptionPick').addEventListener('change',e=>{
+ const now=$('productDescription').value.trim(),saved=draft.descriptions.some(x=>x.text===now);
+ if(e.target.value==='+new'){if(saved)$('productDescription').value='';$('descriptionSaveBox').open=true;$('productDescription').focus();return}
  const d=draft.descriptions.find(x=>x.id===e.target.value);if(!d)return;
- const now=$('productDescription').value.trim();
- if(now&&!draft.descriptions.some(x=>x.text===now)&&!confirm('Replace the description you typed with “'+d.title+'”?')){renderDescriptionPick();return}
+ if(now&&!saved&&!confirm('Replace the description you typed with “'+d.title+'”?')){renderDescriptionPick();return}
  $('productDescription').value=d.text;
 });
-$('productDescription').addEventListener('input',()=>{const text=$('productDescription').value.trim();$('descriptionPick').value=draft.descriptions.find(d=>d.text===text)?.id||''});
+$('productDescription').addEventListener('input',()=>{if($('descriptionPick').value!=='+new')$('descriptionPick').value=matchDescription($('productDescription').value.trim())?.id||''});
 function checkDescription(title,text,id=''){
  if(!title||title.length>80)throw Error('Give the description a heading under 80 characters.');
  if(!text||text.length>2000)throw Error('Type the description text first.');
- if(draft.descriptions.some(d=>d.id!==id&&d.title.toLowerCase()===title.toLowerCase()))throw Error('You already have a saved description called “'+title+'”.');
+ if(!draft.descriptions.find(d=>d.id===id)?.link&&draft.descriptions.some(d=>d.id!==id&&!d.link&&d.title.toLowerCase()===title.toLowerCase()))throw Error('You already have a saved description called “'+title+'”.');
 }
 $('descriptionSave').onclick=()=>{
  try{const title=$('descriptionHeading').value.trim(),text=$('productDescription').value.trim();checkDescription(title,text);
@@ -4146,7 +4258,7 @@ $('descriptionSave').onclick=()=>{
 $('descriptionHeading').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('descriptionSave').click()}});
 function setupProductForm(p){
  printTypeTouched=false;applyPrintDefault();if(p)$('productPrintType').value=p.printType;
- renderDescriptionPick();$('descriptionHeading').value='';$('nextNote').classList.add('hide');$('saveProductNext').disabled=false;
+ if(p)renderDescriptionPick();else applyDescriptionDefault();$('descriptionHeading').value='';$('nextNote').classList.add('hide');$('saveProductNext').disabled=false;
  $('productForm').querySelectorAll('details').forEach(d=>d.open=false);
  $('variationSection').open=!!p?.variants.length;$('moreOptions').open=!!(p&&(p.promotion||p.launchingSoon||p.demo));
 }
@@ -4157,16 +4269,17 @@ function addNextProduct(last){
  $('nextNote').classList.remove('hide');$('productEditor').scrollTop=0;$('productName').focus({preventScroll:true});
 }
 /* Descriptions tab */
-let editingDescription='';
+let editingDescription='',lastDescription='';
 function renderDescriptionsAdmin(){
  const d=draft.descriptions.find(x=>x.id===editingDescription);if(!d)editingDescription='';
- $('adminContent').innerHTML='<h3 class="admin-title">Saved descriptions</h3><p class="admin-tip">Save the descriptions you use often, each with a heading. When you add a product, choose the heading and the description fills in. Customers never see the headings.</p><form id="descForm" class="admin-form admin-box"><div class="admin-field"><label for="descTitle">Heading</label><input id="descTitle" maxlength="80" required placeholder="e.g. Glass Can Cup"></div><div class="admin-field"><label for="descText">Description</label><textarea id="descText" rows="3" maxlength="2000" required placeholder="e.g. One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml"></textarea></div><div class="admin-actions"><button class="btn btn-main" type="submit">'+(d?'Save changes':'+ Add description')+'</button>'+(d?'<button class="btn btn-outline" type="button" data-desc-cancel>Cancel</button>':'')+'</div></form><div class="admin-list">'+(draft.descriptions.map(x=>{const n=draft.products.filter(p=>p.description===x.text).length;return '<div class="admin-row desc-row"><div><h4>'+esc(x.title)+'</h4><div class="desc-text">'+esc(x.text)+'</div><div class="quiet">Used on '+n+' '+(n===1?'product':'products')+'</div></div><div class="admin-actions"><button class="btn btn-outline btn-small" data-desc-edit="'+esc(x.id)+'">Edit</button><button class="btn btn-danger btn-small" data-desc-delete="'+esc(x.id)+'">Delete</button></div></div>'}).join('')||'<p class="quiet">No saved descriptions yet.</p>')+'</div>';
+ const groups=descriptionGroups(),used=x=>draft.products.filter(p=>p.description===x.text).length,openGroup=groups.find(g=>g.items.some(x=>x.id===(editingDescription||lastDescription)))?.name;
+ $('adminContent').innerHTML='<h3 class="admin-title">Saved descriptions</h3><p class="admin-tip">Every category and subcategory has its own description here, and new ones are added by themselves. Edit the text once, and it fills in when you add a product. Customers never see the headings.</p><form id="descForm" class="admin-form admin-box"><div class="admin-field"><label for="descTitle">Heading</label><input id="descTitle" maxlength="80" required placeholder="e.g. Glass Can Cup"></div><div class="admin-field"><label for="descText">Description</label><textarea id="descText" rows="3" maxlength="2000" required placeholder="e.g. One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml"></textarea></div><div class="admin-actions"><button class="btn btn-main" type="submit">'+(d?'Save changes':'+ Add description')+'</button>'+(d?'<button class="btn btn-outline" type="button" data-desc-cancel>Cancel</button>':'')+'</div></form>'+groups.map(g=>'<details class="desc-group"'+(g.items.some(x=>used(x))||g.items.some(x=>!x.link)||openGroup===g.name?' open':'')+'><summary>'+esc(g.name)+' <span>('+g.items.length+')</span></summary><div class="admin-list">'+g.items.map(x=>{const n=used(x);return '<div class="admin-row desc-row"><div><h4>'+esc(x.title)+'</h4><div class="desc-text">'+esc(x.text)+'</div><div class="quiet">Used on '+n+' '+(n===1?'product':'products')+'</div></div><div class="admin-actions"><button class="btn btn-outline btn-small" data-desc-edit="'+esc(x.id)+'">Edit</button>'+(x.link?'':'<button class="btn btn-danger btn-small" data-desc-delete="'+esc(x.id)+'">Delete</button>')+'</div></div>'}).join('')+'</div></details>').join('');
  $('descTitle').value=d?.title||'';$('descText').value=d?.text||'';
  $('descForm').onsubmit=e=>{e.preventDefault();
   try{const title=$('descTitle').value.trim(),text=$('descText').value.trim();checkDescription(title,text,editingDescription);let extra='';
    if(d){const using=draft.products.filter(p=>p.description===d.text);if(text!==d.text&&using.length&&confirm('Also update the '+using.length+' '+(using.length===1?'product':'products')+' using this description?')){using.forEach(p=>p.description=text);extra=' '+using.length+' '+(using.length===1?'product':'products')+' updated.'}d.title=title;d.text=text}
    else draft.descriptions.push({id:uid('d'),title,text});
-   editingDescription='';renderAdmin('descriptions');draftSaved('Description saved.'+extra);
+   lastDescription=editingDescription;editingDescription='';renderAdmin('descriptions');draftSaved('Description saved.'+extra);
   }catch(err){status(err.message,true)}};
 }
 $('adminContent').addEventListener('click',e=>{
@@ -4233,11 +4346,18 @@ for(const slot of ['front','back']){
  });
 }
 const newVariant=(name='',color='',price='',sku='')=>({id:uid('v'),name,sku,color,price,image:'',imageUrl:'',active:true});
+const MAX_VARIANT_PHOTOS=6;
+const variantPhotos=v=>[v.image,...(v.images||[])].filter(Boolean);
+function setVariantPhotos(v,list){v.image=list[0]||'';v.images=list.slice(1,MAX_VARIANT_PHOTOS);v.imageUrl=''}
+function variantPhotoStrip(v){
+ const list=variantPhotos(v);
+ return '<div class="variant-photos"><span class="field-title">Photos ('+list.length+' of '+MAX_VARIANT_PHOTOS+')</span><div class="variant-photo-list">'+list.map((image,i)=>'<div class="variant-photo">'+photo({image,name:(v.name||'Variation')+' photo '+(i+1)})+'<button type="button" class="variant-photo-x" data-photo-remove="'+i+'" aria-label="Remove photo '+(i+1)+'">×</button>'+(i?'<button type="button" class="text-btn" data-photo-main="'+i+'">Make main</button>':'<span class="quiet">Main</span>')+'</div>').join('')+(list.length<MAX_VARIANT_PHOTOS?'<label class="variant-photo-add"><span>+ Add photos</span><input type="file" multiple data-variant-file accept="image/png,image/jpeg,image/webp" aria-label="Add photos for this variation"></label>':'')+'</div><small class="quiet">'+(list.length?'Customers see these photos when they choose this option.':'No photos yet: the main product photo is shown.')+'</small></div>';
+}
 function renderVariantEditor(){
  $('variantCount').textContent=editingVariants.length+' '+(editingVariants.length===1?'variant':'variants');$('clearVariants').classList.toggle('hide',!editingVariants.length);
  $('variantEditorList').innerHTML=editingVariants.length?editingVariants.map(v=>{
   const color=normalizeHex(v.color)||'#d9d9d9';
-  return '<div class="variant-editor-row" data-variant-row="'+esc(v.id)+'"><div class="admin-field"><label>Option name</label><input data-field="name" aria-label="Option name" maxlength="80" value="'+esc(v.name)+'" placeholder="e.g. Shade 01"></div><div class="admin-field"><label>SKU (required)</label><input data-field="sku" aria-label="Option SKU" aria-required="true" maxlength="100" value="'+esc(v.sku||'')+'" placeholder="e.g. RP-001-PINK"></div><div class="admin-field"><label>Hex colour (optional)</label><div class="variant-colour-box"><span class="variant-color-preview" style="--swatch:'+color+'"></span><input data-field="color" aria-label="Swatch hex colour" value="'+esc(v.color)+'" placeholder="#fd6698" maxlength="7"></div></div><div class="admin-field"><label>Price override</label><input data-field="price" aria-label="Variant price, blank uses base price" type="number" min="0" max="999999" step="0.01" value="'+esc(v.price)+'" placeholder="Base price"></div><button type="button" class="btn btn-danger btn-small" data-variant-remove="'+esc(v.id)+'">Remove</button><div class="variant-row-bottom">'+(v.image?photo({image:v.image,name:v.name||'Variant'}):'<div class="photo"><div class="missing" style="font-size:15px">—</div></div>')+'<div class="admin-field"><label>Optional variant photo (1:1)</label><input type="file" data-variant-file accept="image/png,image/jpeg,image/webp" aria-label="Upload variant photo"><input data-field="imageUrl" aria-label="Variant photo URL" value="'+esc(v.imageUrl||'')+'" placeholder="Or HTTPS photo URL"><button type="button" class="text-btn" data-variant-clear-image="'+esc(v.id)+'">Use main photo</button></div><label class="check-label"><input type="checkbox" data-field="active" '+(v.active?'checked':'')+'> Display option</label></div></div>';
+  return '<div class="variant-editor-row" data-variant-row="'+esc(v.id)+'"><div class="admin-field"><label>Option name</label><input data-field="name" aria-label="Option name" maxlength="80" value="'+esc(v.name)+'" placeholder="e.g. Shade 01"></div><div class="admin-field"><label>SKU (required)</label><input data-field="sku" aria-label="Option SKU" aria-required="true" maxlength="100" value="'+esc(v.sku||'')+'" placeholder="e.g. RP-001-PINK"></div><div class="admin-field"><label>Hex colour (optional)</label><div class="variant-colour-box"><span class="variant-color-preview" style="--swatch:'+color+'"></span><input data-field="color" aria-label="Swatch hex colour" value="'+esc(v.color)+'" placeholder="#fd6698" maxlength="7"></div></div><div class="admin-field"><label>Price override</label><input data-field="price" aria-label="Variant price, blank uses base price" type="number" min="0" max="999999" step="0.01" value="'+esc(v.price)+'" placeholder="Base price"></div><button type="button" class="btn btn-danger btn-small" data-variant-remove="'+esc(v.id)+'">Remove</button><div class="variant-row-bottom">'+variantPhotoStrip(v)+'<label class="check-label"><input type="checkbox" data-field="active" '+(v.active?'checked':'')+'> Display option</label></div></div>';
  }).join(''):'<p class="quiet">No variants yet. This product will be added directly to the bag.</p>';
 }
 $('addVariant').onclick=()=>{if(editingVariants.length>=500){editorMessage('Maximum 500 options per product.');return}editingVariants.push(newVariant());renderVariantEditor();$('variantEditorList').lastElementChild?.scrollIntoView({block:'nearest'});$('variantEditorList').lastElementChild?.querySelector('input')?.focus()};
@@ -4247,10 +4367,15 @@ $('importVariants').onclick=()=>{try{const rows=$('bulkText').value.split(/\r?\n
 $('variantEditorList').addEventListener('input',e=>{const field=e.target.dataset.field,row=e.target.closest('[data-variant-row]');if(!field||!row)return;const v=editingVariants.find(v=>v.id===row.dataset.variantRow);if(!v)return;v[field]=field==='active'?e.target.checked:e.target.value;if(field==='color'){const color=normalizeHex(v.color);row.querySelector('.variant-color-preview').style.setProperty('--swatch',color||'#d9d9d9')}if(field==='imageUrl'&&!v.imageUrl&&!v.image.startsWith('data:')&&!v.image.startsWith('demo:'))v.image=''});
 $('variantEditorList').addEventListener('change',async e=>{
  const row=e.target.closest('[data-variant-row]');if(!row)return;const v=editingVariants.find(v=>v.id===row.dataset.variantRow);if(!v)return;
- if(e.target.dataset.field==='imageUrl'){const value=v.imageUrl.trim();if(value&&!validImage(value)){editorMessage('Use a valid HTTPS variant photo URL.');return}if(value)v.image=value;renderVariantEditor();return}
- if(!e.target.hasAttribute('data-variant-file'))return;const file=e.target.files[0];if(!file)return;const session=editingSession;beginImage();let error='';try{const url=await prepareImage(file);if(session===editingSession&&editingVariants.includes(v)){v.image=url;v.imageUrl='';renderVariantEditor()}}catch(err){error='Variant photo failed: '+err.message}finally{finishImage(session,error)}
+
+ if(!e.target.hasAttribute('data-variant-file'))return;
+ const room=MAX_VARIANT_PHOTOS-variantPhotos(v).length,files=[...e.target.files].slice(0,room),extra=e.target.files.length-files.length;if(!files.length)return;
+ const session=editingSession;beginImage();let error=extra>0?'Each variation can have '+MAX_VARIANT_PHOTOS+' photos, so '+extra+' '+(extra===1?'was':'were')+' left out.':'';
+ try{for(const file of files){const url=await prepareImage(file);if(session!==editingSession||!editingVariants.includes(v))return;setVariantPhotos(v,[...variantPhotos(v),url])}}
+ catch(err){error='Variation photo failed: '+err.message}
+ finally{if(session===editingSession)renderVariantEditor();finishImage(session,error)}
 });
-$('variantEditorList').addEventListener('click',e=>{const r=e.target.closest('[data-variant-remove]');if(r){editingVariants=editingVariants.filter(v=>v.id!==r.dataset.variantRemove);renderVariantEditor()}const c=e.target.closest('[data-variant-clear-image]');if(c){const v=editingVariants.find(v=>v.id===c.dataset.variantClearImage);if(v){v.image='';v.imageUrl='';renderVariantEditor()}}});
+$('variantEditorList').addEventListener('click',e=>{const r=e.target.closest('[data-variant-remove]');if(r){editingVariants=editingVariants.filter(v=>v.id!==r.dataset.variantRemove);renderVariantEditor()}const x=e.target.closest('[data-photo-remove],[data-photo-main]');if(x){const v=editingVariants.find(v=>v.id===x.closest('[data-variant-row]').dataset.variantRow);if(!v)return;const list=variantPhotos(v),n=Number(x.dataset.photoRemove??x.dataset.photoMain),[one]=list.splice(n,1);if(x.dataset.photoMain!==undefined)list.unshift(one);setVariantPhotos(v,list);renderVariantEditor()}});
 function skuOwner(sku,productId){
  const key=sku.toLowerCase();
  for(const p of draft.products){if(p.id===productId)continue;if((p.sku||'').toLowerCase()===key&&!p.variants.length)return p.name;const v=p.variants.find(v=>(v.sku||'').toLowerCase()===key);if(v)return p.name+' ('+v.name+')'}
@@ -4258,18 +4383,17 @@ function skuOwner(sku,productId){
 }
 function variantError(message,v,field){const e=Error(message);e.variant=v.id;e.field=field;return e}
 function finalVariants(variants){const names=new Set(),ids=new Set(),skus=new Set();return variants.map(v=>{
- const name=String(v.name).trim(),color=normalizeHex(v.color),price=String(v.price??'').trim(),imageUrl=String(v.imageUrl||'').trim();
+ const name=String(v.name).trim(),color=normalizeHex(v.color),price=String(v.price??'').trim();
  if(!name||name.length>80)throw Error('Every variation needs a unique name under 80 characters.');
  if(names.has(name.toLowerCase()))throw Error('Duplicate variant name: '+name);
  if(!safeId(v.id)||ids.has(v.id))throw Error('Invalid variant ID.');
  if(color===null)throw Error('Use a valid hex colour for '+name+' or leave it empty.');
  if(price&&!validPrice(Number(price)))throw Error('Invalid price for '+name+'.');
- if(imageUrl&&!validImage(imageUrl))throw Error('Invalid image URL for '+name+'.');
  const sku=String(v.sku||'').replace(/[\r\n]/g,' ').trim().slice(0,100);
  if(!sku)throw variantError('Add a SKU for the variation “'+name+'”. Every variation needs its own SKU.',v,'sku');
  if(skus.has(sku.toLowerCase()))throw variantError('SKU '+sku+' is used twice. “'+name+'” needs its own SKU.',v,'sku');
  const owner=skuOwner(sku,editingId);if(owner)throw variantError('SKU '+sku+' is already used by '+owner+'. “'+name+'” needs its own SKU.',v,'sku');
- skus.add(sku.toLowerCase());names.add(name.toLowerCase());ids.add(v.id);return {id:v.id,name,sku,color,price:price===''?null:roundPrice(Number(price)),image:imageUrl||v.image||'',active:v.active!==false};
+ skus.add(sku.toLowerCase());names.add(name.toLowerCase());ids.add(v.id);return {id:v.id,name,sku,color,price:price===''?null:roundPrice(Number(price)),image:v.image||'',images:(v.images||[]).slice(0,MAX_VARIANT_PHOTOS-1),active:v.active!==false};
 })}
 $('productForm').onsubmit=e=>{
  e.preventDefault();if(!OWNER_LOCAL||!ownerUnlocked||!draft||imageBusy)return;
@@ -4282,6 +4406,7 @@ $('productForm').onsubmit=e=>{
   const subcategoryId=$('productSubcategory').value;if(subcategoryId&&!categoryById(collectionId,draft).subcategories.some(s=>s.id===subcategoryId))throw Error('Choose a valid subcategory.');
   const p={id,name,sku:$('productSku').value.replace(/[\r\n]/g,' ').trim().slice(0,100),price:roundPrice(price),printType:department==='printing'?$('productPrintType').value:'',launchingSoon,department,collectionId,subcategoryId,promotion:department==='printing'&&$('productPromotion').checked,categories:[...$('editorTags').querySelectorAll('input:checked')].map(x=>x.value),description:$('productDescription').value.trim(),image:url||editingImage,frontImage,backImage,active:$('productActive').checked,demo:$('productDemo').checked,variantLabel,variants};
   const i=draft.products.findIndex(x=>x.id===id);if(i>=0)draft.products[i]=p;else draft.products.push(p);
+  if(i<0){adminQuery='';adminPromos=false}if(i<0||adminGroup)adminGroup=groupKey(p);
   closeDialog('productEditor');renderAdmin('products');
   const message='Product saved'+(variants.length?' with '+variants.length+' variants':'')+'.';
   const saving=draftSaved(message);
