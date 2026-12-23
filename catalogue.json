@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e97af7ee-306c-457e-bcb2-f5d7343bb3ed",
+  "revision": "release-ee2ea393-25c0-43e7-b939-0548f95ec589",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -460,6 +460,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -486,6 +487,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -511,6 +513,7 @@
           "price": 150,
           "image": "catalogue-images/280c8cb2198c24d93e85354663ed58773fe9cc4c.png",
           "images": [],
+          "stock": null,
           "active": true
         },
         {
@@ -521,6 +524,7 @@
           "price": 150,
           "image": "catalogue-images/3ce8b44e5d5e5f20a091584d36eb7aed852a5934.png",
           "images": [],
+          "stock": null,
           "active": true
         },
         {
@@ -531,6 +535,7 @@
           "price": 150,
           "image": "catalogue-images/de9fbd43ca799874018a2194333c3f216b71f7b2.png",
           "images": [],
+          "stock": null,
           "active": true
         }
       ]
@@ -544,6 +549,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -568,6 +574,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -593,6 +600,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -620,6 +628,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -644,6 +653,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -669,6 +679,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -696,6 +707,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -722,6 +734,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -745,6 +758,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -768,6 +782,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -792,6 +807,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -816,6 +832,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -840,6 +857,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -864,6 +882,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -888,6 +907,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -903,18 +923,6 @@
       "variantLabel": "Colour",
       "variants": [
         {
-          "id": "v-e84bf993-42d2-4e9c-ab68-53bd3829eb58",
-          "name": "Fourth Wing",
-          "sku": "2.25",
-          "color": "",
-          "price": 120,
-          "image": "catalogue-images/7f9c9e182aa3e97b513caecf1ea007e86c20cd3a.png",
-          "images": [
-            "catalogue-images/eae759228e0e3b865f2f03a4b23496b9c22a72b9.png"
-          ],
-          "active": true
-        },
-        {
           "id": "v-7bc93bb7-2cdf-424f-b8b5-a16ef8d1a4c8",
           "name": "Fourth Wing 2",
           "sku": "2.1",
@@ -924,6 +932,20 @@
           "images": [
             "catalogue-images/0f2c84f519150a8672ef4c4e26f3d4dbb6f626da.png"
           ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-e84bf993-42d2-4e9c-ab68-53bd3829eb58",
+          "name": "Fourth Wing",
+          "sku": "2.25",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/7f9c9e182aa3e97b513caecf1ea007e86c20cd3a.png",
+          "images": [
+            "catalogue-images/eae759228e0e3b865f2f03a4b23496b9c22a72b9.png"
+          ],
+          "stock": null,
           "active": true
         }
       ]
@@ -937,6 +959,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -962,6 +985,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -987,6 +1011,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1011,6 +1036,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1035,6 +1061,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1058,6 +1085,7 @@
           "images": [
             "catalogue-images/cc1db33ac1149b09eed503a620464a1b620f2b85.png"
           ],
+          "stock": null,
           "active": true
         },
         {
@@ -1070,6 +1098,7 @@
           "images": [
             "catalogue-images/37776442f184bfd2790be5a0b431f05fca805a97.png"
           ],
+          "stock": null,
           "active": true
         },
         {
@@ -1082,6 +1111,7 @@
           "images": [
             "catalogue-images/608e95fa1123d43644ea9e80f2657ba8a9ff27f3.png"
           ],
+          "stock": null,
           "active": true
         },
         {
@@ -1094,6 +1124,7 @@
           "images": [
             "catalogue-images/17213e2dff8b03e20576f29151fe935a883e3290.png"
           ],
+          "stock": null,
           "active": true
         },
         {
@@ -1106,6 +1137,7 @@
           "images": [
             "catalogue-images/87f3366d635fe70df0376059289999b978c5ea81.png"
           ],
+          "stock": null,
           "active": true
         }
       ]
@@ -1119,6 +1151,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1144,6 +1177,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1168,6 +1202,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1191,6 +1226,7 @@
           "images": [
             "catalogue-images/a32f4de5980daae1c7f0b60877cb9cf28b439549.png"
           ],
+          "stock": null,
           "active": true
         },
         {
@@ -1203,6 +1239,7 @@
           "images": [
             "catalogue-images/41957d5c8e311faf0f4a457ed3aea277ec50d1e7.png"
           ],
+          "stock": null,
           "active": true
         }
       ]
@@ -1216,6 +1253,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1240,6 +1278,7 @@
           "images": [
             "catalogue-images/306d3e3d8b1605a948524779532ecd93b3058e83.png"
           ],
+          "stock": null,
           "active": true
         },
         {
@@ -1252,6 +1291,7 @@
           "images": [
             "catalogue-images/d98c548609962772e95e5a9b4823a3e4c006b947.png"
           ],
+          "stock": null,
           "active": true
         }
       ]
@@ -1265,6 +1305,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1290,6 +1331,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1314,6 +1356,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1338,6 +1381,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1362,6 +1406,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1385,6 +1430,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1409,6 +1455,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1433,6 +1480,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1457,6 +1505,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1481,6 +1530,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1505,6 +1555,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1529,6 +1580,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1553,6 +1605,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1578,6 +1631,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1602,6 +1656,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1626,6 +1681,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1650,6 +1706,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1675,6 +1732,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1701,6 +1759,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1727,6 +1786,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1753,6 +1813,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1778,6 +1839,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1803,6 +1865,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1827,6 +1890,7 @@
       "collectionId": "glass-can-cups",
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1851,6 +1915,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "drawstring-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1875,6 +1940,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "drawstring-bags",
       "printType": "DTF Printed",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1899,6 +1965,7 @@
       "collectionId": "nail-products",
       "subcategoryId": "nail-lamps-equipment",
       "printType": "",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
@@ -1920,6 +1987,7 @@
       "collectionId": "nail-products",
       "subcategoryId": "nail-lamps-equipment",
       "printType": "",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
@@ -1941,6 +2009,7 @@
       "collectionId": "nail-products",
       "subcategoryId": "nail-nail-care-removers",
       "printType": "",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
@@ -1960,6 +2029,7 @@
           "price": null,
           "image": "catalogue-images/d8e6d7ed79dcab51d259350f24d6bae24deef321.webp",
           "images": [],
+          "stock": null,
           "active": true
         },
         {
@@ -1970,6 +2040,7 @@
           "price": null,
           "image": "catalogue-images/052ac8cd3773a852bef69899149fb2839170b4f7.webp",
           "images": [],
+          "stock": null,
           "active": true
         },
         {
@@ -1980,6 +2051,7 @@
           "price": null,
           "image": "catalogue-images/a74087d10b2411f771100221aecd26a8c53e9e25.webp",
           "images": [],
+          "stock": null,
           "active": true
         },
         {
@@ -1990,6 +2062,7 @@
           "price": null,
           "image": "catalogue-images/f0f2ab691264ac51ccb78b5c6aa0c02259c7ce6a.webp",
           "images": [],
+          "stock": null,
           "active": true
         },
         {
@@ -2000,6 +2073,7 @@
           "price": null,
           "image": "catalogue-images/663234affdb0ed0bb45a149a6da75781c9c25e4b.webp",
           "images": [],
+          "stock": null,
           "active": true
         }
       ]
@@ -2013,6 +2087,7 @@
       "collectionId": "nail-products",
       "subcategoryId": "nail-brushes",
       "printType": "",
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
@@ -2032,6 +2107,7 @@
           "price": null,
           "image": "catalogue-images/8df0507306296458b3a780ee9331a7487b0dce9e.webp",
           "images": [],
+          "stock": null,
           "active": true
         },
         {
@@ -2042,6 +2118,7 @@
           "price": null,
           "image": "catalogue-images/d1ac82e9847f02ba81a24796d5436b179fa11d73.webp",
           "images": [],
+          "stock": null,
           "active": true
         },
         {
@@ -2052,6 +2129,7 @@
           "price": null,
           "image": "catalogue-images/075d8dd051f4584542735dbb8cc6ce7bc497e915.webp",
           "images": [],
+          "stock": null,
           "active": true
         },
         {
@@ -2062,6 +2140,7 @@
           "price": null,
           "image": "catalogue-images/7be7f605506c15487ca0797ad7659c4cdf9bd646.webp",
           "images": [],
+          "stock": null,
           "active": true
         },
         {
@@ -2072,6 +2151,7 @@
           "price": null,
           "image": "catalogue-images/af7383c1fd2aee5c8e27e81c6779492ccda98a40.webp",
           "images": [],
+          "stock": null,
           "active": true
         }
       ]
@@ -2083,28 +2163,32 @@
       "title": "Glass Can Cup",
       "text": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "link": "glass-can-cups",
-      "auto": "Glass Can Cup"
+      "auto": "Glass Can Cup",
+      "price": 150
     },
     {
       "id": "d-canvas-tote-bag",
       "title": "Canvas Tote Bag",
       "text": "Canvas Tote Bag",
       "link": "tote-bags/tote-bags",
-      "auto": "Tote Bag"
+      "auto": "Tote Bag",
+      "price": 120
     },
     {
       "id": "d-jute-tote-bag",
       "title": "Jute Tote Bag",
       "text": "Jute Tote Bag",
       "link": "tote-bags/jute-tote-bags",
-      "auto": "Jute Tote Bag"
+      "auto": "Jute Tote Bag",
+      "price": 90
     },
     {
       "id": "d-tote-bags--drawstring-bags",
       "title": "Drawstring Bag",
       "text": "Drawstring Bag",
       "link": "tote-bags/drawstring-bags",
-      "auto": "Drawstring Bag"
+      "auto": "Drawstring Bag",
+      "price": 40
     },
     {
       "id": "d-bookmarks--acrylic-bookmarks",
@@ -2448,8 +2532,21 @@
       "text": "Lamp & Equipment",
       "link": "nail-products/nail-lamps-equipment",
       "auto": "Lamp & Equipment"
+    },
+    {
+      "id": "d-gift-cup-tote",
+      "title": "Gift Set: Glass Can Cup + Tote Bag",
+      "text": "Gift Set with One Glass Can Cup and One Tote Bag",
+      "price": 260
+    },
+    {
+      "id": "d-gift-cup-tote-bookmark",
+      "title": "Gift Set: Glass Can Cup + Tote Bag + Acrylic Bookmark",
+      "text": "Gift Set with One Glass Can Cup, One Tote Bag and One Acrylic Bookmark",
+      "price": 300
     }
   ],
+  "usualPrices": true,
   "siteContent": {
     "about": {
       "title": "A little about us",
