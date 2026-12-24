@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9fd815af-6350-4406-bd0b-87972235222a",
+  "revision": "release-c3179ff6-ac16-484c-b89b-389502cebbb7",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4914,6 +4914,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/7781afe73734c9a620584a8c5cde11ae85746e36.png",
       "frontImage": "catalogue-images/f9f2450bd897272bb148d00c92f77b5f37a39c68.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-dae67e24-6d38-47d5-a239-c50c26daf804",
+      "name": "Be Mine",
+      "sku": "109",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Valentines"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/7b90e8a9c75f0a1b3f146dbcb1074caf44f99aae.png",
+      "frontImage": "catalogue-images/78719425b595998ff138e64c73b731525740b064.png",
       "backImage": "",
       "active": true,
       "demo": false,
