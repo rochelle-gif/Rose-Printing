@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-5d0ee8c7-412a-42b7-9252-db830c08e7f3",
+  "revision": "release-cb222893-6fef-4f9e-8ef4-dab6d39c1d36",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4492,6 +4492,97 @@
           "image": "catalogue-images/4638e4ee933a1559d81d756299a40203e254157c.png",
           "images": [
             "catalogue-images/f3cfc023d73cfef66aa5ae39c07344b644a93740.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-f005219b-2ef8-491b-8344-8d4683acc61c",
+      "name": "Floral Pink",
+      "sku": "",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/78b1149069cc7e5a1507fd2ec015bd7a1f334b86.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-a6b9caaf-2cfd-42a8-84b8-473f9d61038d",
+          "name": "Floral Pink 1",
+          "sku": "90",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/78b1149069cc7e5a1507fd2ec015bd7a1f334b86.png",
+          "images": [
+            "catalogue-images/3c67e2372c7b80e78ab033b64fd08a5f11233849.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-20a35993-cf00-4000-8abc-f086c306e92c",
+          "name": "Floral Pink 2",
+          "sku": "91",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/3a53fb29e0f87821150e2171e978ac8f4dee9a66.png",
+          "images": [
+            "catalogue-images/ffa7890900255460ab7ed88428c68681e32420c1.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-8f3360ad-af5e-416f-9f39-f7966201b327",
+          "name": "Floral Pink 3",
+          "sku": "92",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/0543f078ef7bdbd5bd9e0e83b300b9baa8f00333.png",
+          "images": [
+            "catalogue-images/acfeb4502935d42ce1c16f93f4350ac3fc7383e0.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-44e3079c-e872-4023-8134-393335051064",
+          "name": "Floral Pink 4",
+          "sku": "93",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/1992f92e735ec026385dffd4523c141ef1362af2.png",
+          "images": [
+            "catalogue-images/e558fe092c9f8d629bb3d7fcf493b6323348dd83.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-2d42288c-dd7f-4116-bf3e-586f1491c372",
+          "name": "Floral Pink 5",
+          "sku": "94",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/6663a5e6c24285baa9199756cd445940fe5fff7b.png",
+          "images": [
+            "catalogue-images/c32d1be2288ff5a1f2b9186f1b850f095e26ef5c.png"
           ],
           "stock": null,
           "active": true
