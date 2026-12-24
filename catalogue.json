@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-86b3dc3e-8a7c-425d-a2c1-f8f76898c1dd",
+  "revision": "release-60dbfc17-a3d7-422a-9a2c-4af24ae5a528",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3623,6 +3623,30 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-8635e91f-ea32-408b-b971-9168a5ba6239",
+      "name": "Cowgirl",
+      "sku": "47",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/adc634bafd5d328705e9cff6fb6e40ca405ad052.png",
+      "frontImage": "catalogue-images/18614aaf06a40fb5e662e0f0e904a7f80ea7175e.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
