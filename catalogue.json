@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4a0d9d0a-3bf8-415f-904b-865804d6465c",
+  "revision": "release-ee931c14-0f2c-4d09-8826-962999485991",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3953,6 +3953,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/885d8e185bbd6bc96a849c87b9e048d0340ac948.png",
       "frontImage": "catalogue-images/885d8e185bbd6bc96a849c87b9e048d0340ac948.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-ebfd113f-b7c6-42f2-b7ee-ec47ed18a1ae",
+      "name": "Hello Kitty",
+      "sku": "59",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Kids",
+        "Girl"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/d9b78bb7edde93e036a77bb54d7512237b306904.png",
+      "frontImage": "catalogue-images/3bde7f67e0c5507b0635f3bd6621bbd13888b50e.png",
       "backImage": "",
       "active": true,
       "demo": false,
