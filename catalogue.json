@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-980b4930-83e7-4ad7-9017-08bb89c90d49",
+  "revision": "release-8e52391f-2c5a-45b2-9a32-8e0f94930903",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4965,6 +4965,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/8496056339642fafb8a4401d64cccad6a3d0de41.png",
       "frontImage": "catalogue-images/a80b5b182f7347f690d66f49350bbfed35d126a8.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-4bad2a21-5183-457f-ab79-1b8d2c03ea06",
+      "name": "Vir Elke Kosbare Oomblik",
+      "sku": "118",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/78409a8cc2731951eb2587ee9797d0e47f32e81a.png",
+      "frontImage": "catalogue-images/5010fdef1560248bbcf97865fa9ef8879bcd210a.png",
       "backImage": "",
       "active": true,
       "demo": false,
