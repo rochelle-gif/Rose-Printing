@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-14823805-ebf9-4e74-8431-0154d7d704e5",
+  "revision": "release-4b278850-7b2b-4561-a8c1-5d4dde2bb549",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4083,6 +4083,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/5f8f8d62fd7b86d2b6858a408c9bc254b16da0b9.png",
       "frontImage": "catalogue-images/03db68cc8c0b8c3e865461b25928d2c8122e8fac.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-fb8b7413-9670-49d2-b345-9882c6dd6716",
+      "name": "God Of Pain",
+      "sku": "64",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/e1e359347ade96b778190ae80755d87ba691a466.png",
+      "frontImage": "catalogue-images/103c5590642dcf9db691b2ba423b89ef105ea0ff.png",
       "backImage": "",
       "active": true,
       "demo": false,
