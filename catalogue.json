@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6861211d-e6f7-4e2b-a0e7-81657a737737",
+  "revision": "release-6dc529db-f358-437a-8fc4-2ca69081e6f1",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3667,6 +3667,30 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/d102fe067e0681f7b3db051fcf19e042b06abadc.png",
       "frontImage": "catalogue-images/a63d71415337f79bc4ba598f3c74f34718f5ea36.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-ccf770b5-2b28-4221-846e-8094bf9c219f",
+      "name": "Highland Cow with Lemon",
+      "sku": "49",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/3480188fb403f3bae241567be5b326ce780547c5.png",
+      "frontImage": "catalogue-images/ced45c39d492f3816a1b4d7a36d2d2c95bde867b.png",
       "backImage": "",
       "active": true,
       "demo": false,
