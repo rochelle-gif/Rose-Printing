@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a340f86b-10c9-40bf-aa96-730674f14e29",
+  "revision": "release-14823805-ebf9-4e74-8431-0154d7d704e5",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4058,6 +4058,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/d838dfbbeaadc1c84baeea1f7cd0d63d0a14a952.png",
       "frontImage": "catalogue-images/a6f3ed8843b1527f26c630e92269992773d28794.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-fcd77b5a-07fc-4365-9056-35a63f89c8fa",
+      "name": "God Of Malice",
+      "sku": "63",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/5f8f8d62fd7b86d2b6858a408c9bc254b16da0b9.png",
+      "frontImage": "catalogue-images/03db68cc8c0b8c3e865461b25928d2c8122e8fac.png",
       "backImage": "",
       "active": true,
       "demo": false,
