@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-405d7a0e-76ca-4523-ac49-35c514000307",
+  "revision": "release-a1229cd3-979a-4403-ae20-dccdb123610e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4710,6 +4710,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/5f38acfe6b62d8fd00e7e69bad213deb16f23f95.png",
       "frontImage": "catalogue-images/3aa9b1c8b0a785432726f14e1896b3bc9dd4487c.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-5fb0e425-fda0-43a3-8a61-c5caed297e6d",
+      "name": "Gentle Daily Encouragement",
+      "sku": "100",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/726952c7a582bfaed52d76654af3e47e26356b04.png",
+      "frontImage": "catalogue-images/198f97a631b3c2ab58c1dbf3b765db6e76f2b9e4.png",
       "backImage": "",
       "active": true,
       "demo": false,
