@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ee931c14-0f2c-4d09-8826-962999485991",
+  "revision": "release-e1cca918-7e43-4983-80d8-fa2af1e374f7",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3979,6 +3979,33 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/d9b78bb7edde93e036a77bb54d7512237b306904.png",
       "frontImage": "catalogue-images/3bde7f67e0c5507b0635f3bd6621bbd13888b50e.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-9f29a79f-3556-428e-9fc6-7a0dd4123263",
+      "name": "Reindeer",
+      "sku": "60",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Kids",
+        "Girl",
+        "Christmas"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/2ad2b3e3d81a99a09e91e6d73fd114cc40b1ab36.png",
+      "frontImage": "catalogue-images/9873eae42954676655d420eb763cb0de68c95dcf.png",
       "backImage": "",
       "active": true,
       "demo": false,
