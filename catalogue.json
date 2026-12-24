@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-25ea0180-1bbc-4249-acf5-dcdb354cd953",
+  "revision": "release-fffa344d-46e4-4386-ae77-c59fbcf96ebf",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -449,7 +449,8 @@
     "Christmas",
     "Gaming",
     "Valentines",
-    "Teacher"
+    "Teacher",
+    "Christelik"
   ],
   "pausedFilters": [],
   "products": [
@@ -4950,8 +4951,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christian",
-        "Afrikaans"
+        "Christelik"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/78409a8cc2731951eb2587ee9797d0e47f32e81a.png",
