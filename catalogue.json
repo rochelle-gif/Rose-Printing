@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4b278850-7b2b-4561-a8c1-5d4dde2bb549",
+  "revision": "release-515f59cd-fe6c-4d41-a050-2859aa1ab01a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4108,6 +4108,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/e1e359347ade96b778190ae80755d87ba691a466.png",
       "frontImage": "catalogue-images/103c5590642dcf9db691b2ba423b89ef105ea0ff.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-f9626ef6-37bc-4b9b-92e6-254b4cb69558",
+      "name": "Kiss The Villain",
+      "sku": "65",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/02bc17ae94230a1086ded5d2e81b6be50e171bd3.png",
+      "frontImage": "catalogue-images/bde337ebc0857e55c0bcc6c7798436b186f0d6cd.png",
       "backImage": "",
       "active": true,
       "demo": false,
