@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-74e46d92-06a8-4bf1-aa85-153eb1224cee",
+  "revision": "release-a340f86b-10c9-40bf-aa96-730674f14e29",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4033,6 +4033,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/8ab7303fe1a1e072b7841717f3a8df12a7856ed4.png",
       "frontImage": "catalogue-images/4492481dc71190ac1b9f6d31497e250dce327a30.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-9b2ec67a-d3c8-4eac-b1cc-d17cc35a0863",
+      "name": "Ghosting Reality",
+      "sku": "62",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/d838dfbbeaadc1c84baeea1f7cd0d63d0a14a952.png",
+      "frontImage": "catalogue-images/a6f3ed8843b1527f26c630e92269992773d28794.png",
       "backImage": "",
       "active": true,
       "demo": false,
