@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-98534273-322f-44d0-898c-4ed631469431",
+  "revision": "release-cddf49b5-a35e-4776-a05e-9a28d07eb02e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3877,31 +3877,6 @@
     },
     {
       "id": "p-2aecc452-bd9b-4cbc-8f04-c0ee975c4346",
-      "name": "Butterfly Floral",
-      "sku": "56",
-      "price": 150,
-      "department": "printing",
-      "collectionId": "glass-can-cups",
-      "subcategoryId": "",
-      "printType": "UV Printed Wrap",
-      "stock": null,
-      "launchingSoon": false,
-      "promotion": false,
-      "categories": [
-        "Gifts",
-        "Women"
-      ],
-      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/01bba264eb602311ae2e5de7ec5e91aa494e7619.png",
-      "frontImage": "catalogue-images/cbed703124c6657092c57554d845a046d9c3bf59.png",
-      "backImage": "",
-      "active": true,
-      "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
-      "id": "p-d29a1aac-05a4-4c97-8056-37525115f805",
       "name": "Butterfly Floral",
       "sku": "56",
       "price": 150,
