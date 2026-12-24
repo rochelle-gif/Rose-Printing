@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-bdd00e42-820e-49c8-92ab-d1bfcf1ae1ff",
+  "revision": "release-405d7a0e-76ca-4523-ac49-35c514000307",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4685,6 +4685,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/e844dd11882b761402cb349d981f4f1e18de0148.png",
       "frontImage": "catalogue-images/84724f4605fac104500c63ebdeb85d6922f37a3e.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-d6395695-89f7-4ffc-ae42-4fc2bead124a",
+      "name": "Books & Flowers",
+      "sku": "99",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/5f38acfe6b62d8fd00e7e69bad213deb16f23f95.png",
+      "frontImage": "catalogue-images/3aa9b1c8b0a785432726f14e1896b3bc9dd4487c.png",
       "backImage": "",
       "active": true,
       "demo": false,
