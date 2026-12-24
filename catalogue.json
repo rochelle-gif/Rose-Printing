@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-da7c4c2e-d3cb-409c-b846-864408b23fa4",
+  "revision": "release-5af88bad-ff51-4897-ae6d-494a03784464",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4634,6 +4634,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/f5767d59e7977a17bd14518d666f90a19232b1aa.png",
       "frontImage": "catalogue-images/6bdd236c17666a1e931254ea50b812a8bcd7882f.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-c0aec261-7938-42d5-a4c5-d2518f1730c5",
+      "name": "Pink Balloon Dagger & Bow",
+      "sku": "97",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women",
+        "Girl"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/853cc443faafbf6f3380ecb2f9ec7c0eda6ff20e.png",
+      "frontImage": "catalogue-images/69d487931eb918d20752a00a2a1b8db65f5d3132.png",
       "backImage": "",
       "active": true,
       "demo": false,
