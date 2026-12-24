@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-8ed9f2e3-9fb2-49ab-9c76-2b4ca6e1596b",
+  "revision": "release-23f655bd-cc33-488c-b46c-8dbc35620d4d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -5108,6 +5108,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/4eb23e09df827a8a6907ceaae3f1dd5ca1299ceb.png",
       "frontImage": "catalogue-images/be5b6219a26f7971ca71d68270f4e542546e39dc.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-8f7821be-6695-46f5-b519-7699e6083339",
+      "name": "Wees Mune Vir Ewig",
+      "sku": "120",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans",
+        "Gifts",
+        "Valentines"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/21e24583b47ae77aebc6f137ba264a55320c0daf.png",
+      "frontImage": "catalogue-images/4b81910a712aaf2ec071c4bd789b499c13053d82.png",
       "backImage": "",
       "active": true,
       "demo": false,
