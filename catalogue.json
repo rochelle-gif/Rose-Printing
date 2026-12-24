@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6dc529db-f358-437a-8fc4-2ca69081e6f1",
+  "revision": "release-3ca306de-52bd-4404-a6a9-18bdcea304b4",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -447,7 +447,8 @@
     "Boy",
     "English",
     "Christmas",
-    "Gaming"
+    "Gaming",
+    "Valentines"
   ],
   "pausedFilters": [],
   "products": [
@@ -3691,6 +3692,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/3480188fb403f3bae241567be5b326ce780547c5.png",
       "frontImage": "catalogue-images/ced45c39d492f3816a1b4d7a36d2d2c95bde867b.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-e5ef017f-b6a9-49cf-942c-c691d038aa1c",
+      "name": "Heart Bows and Arrows",
+      "sku": "50",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Valentines"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/6d04edd4927da31b0964829dc380fcef93a5f958.png",
+      "frontImage": "catalogue-images/a3001cf46cf223921cc3c28313e4180db87c7652.png",
       "backImage": "",
       "active": true,
       "demo": false,
