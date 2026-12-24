@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-29391ac9-6d18-4ae5-a4ee-468c0eddfea6",
+  "revision": "release-37288ad6-40f4-4f15-9efa-d95e6c5ca093",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3726,7 +3726,7 @@
     {
       "id": "p-58f4d14a-90be-4621-ab1a-4469fea51090",
       "name": "Graceful Grounde & Strong",
-      "sku": "51",
+      "sku": "",
       "price": 150,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -3743,12 +3743,39 @@
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/7af6f869d5889aee642a558eb5931b1860195165.png",
-      "frontImage": "catalogue-images/4831ce1a0527dfb4b4001566a43c40c1db847751.png",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "id": "v-6720afdb-e122-4c79-a3b0-c88564c7662f",
+          "name": "Graceful Grounded & Strong",
+          "sku": "51",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/7af6f869d5889aee642a558eb5931b1860195165.png",
+          "images": [
+            "catalogue-images/4831ce1a0527dfb4b4001566a43c40c1db847751.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-e325309a-a233-4c7a-99d8-b8c6d69864ef",
+          "name": "Graceful Grounded & Strong 1",
+          "sku": "52",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/0524d180824f0d9f3f29f4ad48ccefca8fdb22c7.png",
+          "images": [
+            "catalogue-images/abbe3ff3341c4278a3d169402bd82c55f082d042.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
