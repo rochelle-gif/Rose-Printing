@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-35887685-833d-4557-9c30-103556791e68",
+  "revision": "release-39564e93-50c9-4457-bdee-0b511447a9a3",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -5102,9 +5102,20 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
+        "Christian",
         "Afrikaans",
+        "Book merch",
         "Gifts",
-        "Valentines"
+        "Women",
+        "Men",
+        "Kids",
+        "Girl",
+        "Boy",
+        "English",
+        "Christmas",
+        "Gaming",
+        "Valentines",
+        "Teacher"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/21e24583b47ae77aebc6f137ba264a55320c0daf.png",
