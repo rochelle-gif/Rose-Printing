@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4c8dde70-6a56-4b04-bf33-bf5a484ba031",
+  "revision": "release-8ed9f2e3-9fb2-49ab-9c76-2b4ca6e1596b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -5088,6 +5088,31 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-f7d8390c-5897-4b69-bafc-61617af704b9",
+      "name": "Love Hearts",
+      "sku": "119",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Valentines"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/4eb23e09df827a8a6907ceaae3f1dd5ca1299ceb.png",
+      "frontImage": "catalogue-images/be5b6219a26f7971ca71d68270f4e542546e39dc.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
