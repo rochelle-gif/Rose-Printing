@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fffa344d-46e4-4386-ae77-c59fbcf96ebf",
+  "revision": "release-71d1dae8-8e11-4328-94e9-d2fbaa4cdef8",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -494,11 +494,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Book merch",
-        "Gifts",
-        "Women",
-        "Girl",
-        "English"
+        "Book merch"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/20336a8e8bc22b9fa056d57f3a4ebeb18affd0e9.png",
@@ -652,10 +648,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christian",
-        "Gifts",
-        "Women",
-        "English"
+        "Christian"
       ],
       "description": "One Glass Can with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/a276225cee06b80fb53901b4d118d44468884c62.png",
@@ -4730,8 +4723,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Book merch",
-        "Gifts"
+        "Book merch"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/5f38acfe6b62d8fd00e7e69bad213deb16f23f95.png",
@@ -4755,9 +4747,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christian",
-        "Gifts",
-        "Women"
+        "English"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/726952c7a582bfaed52d76654af3e47e26356b04.png",
@@ -4781,7 +4771,6 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Gifts",
         "Christmas"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
@@ -4806,7 +4795,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Afrikaans"
+        "Christelik"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/75e5a2ff77a67e46f8435760dd55cffaae0e9dbc.png",
@@ -4830,7 +4819,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Afrikaans"
+        "Christelik"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/59e12a18a50bccfc46c7b92ec4de8dc47aa6b1cc.png",
@@ -4854,8 +4843,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Book merch",
-        "Gifts"
+        "Book merch"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/f574ba7c4acc6fc849a0cdf3b6240dbda48fe280.png",
@@ -5090,20 +5078,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christian",
-        "Afrikaans",
-        "Book merch",
-        "Gifts",
-        "Women",
-        "Men",
-        "Kids",
-        "Girl",
-        "Boy",
-        "English",
-        "Christmas",
-        "Gaming",
-        "Valentines",
-        "Teacher"
+        "Valentines"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/21e24583b47ae77aebc6f137ba264a55320c0daf.png",
