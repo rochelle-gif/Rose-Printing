@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e46a1c37-bb7c-4f20-93e4-e893a126c0cc",
+  "revision": "release-0851b530-f1b8-4a1f-9508-f1059e97abcd",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4760,6 +4760,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/bff6dc5fd53d0a9dc3ca195245cc53449fbdca1a.png",
       "frontImage": "catalogue-images/2c0d53a80a14238d411f7491f6945b1fdd0d00ac.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-d0ee2b38-e83e-4b35-a7f3-27f31f723b08",
+      "name": "Die Here Sal Voorsien",
+      "sku": "103",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/75e5a2ff77a67e46f8435760dd55cffaae0e9dbc.png",
+      "frontImage": "catalogue-images/329ed30d6e78448eb953f3a5a6eadad44f774e51.png",
       "backImage": "",
       "active": true,
       "demo": false,
