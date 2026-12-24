@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-5f1300b0-442a-408d-ae12-02fc006bab06",
+  "revision": "release-25cb9635-06df-42fc-b62f-c387c59116d8",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4843,6 +4843,32 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-9010b7dc-f7ac-4747-8370-283306a1acbc",
+      "name": "Soet Is Sy Genade",
+      "sku": "106",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/59e12a18a50bccfc46c7b92ec4de8dc47aa6b1cc.png",
+      "frontImage": "catalogue-images/dfd542413a13987984d01a5baf8f5d67ac8d7da4.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
