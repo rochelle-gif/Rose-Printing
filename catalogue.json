@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-84d6d03e-c09f-4e41-b33f-ac142179cc62",
+  "revision": "release-6e250cbe-a2f0-4870-84b1-02614c7c45e6",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4422,7 +4422,7 @@
           "id": "v-465e4da6-9c7f-4862-b820-cbdc995a2638",
           "name": "God Of Malice",
           "sku": "63",
-          "color": "",
+          "color": "#be0e15",
           "price": 150,
           "image": "catalogue-images/5f8f8d62fd7b86d2b6858a408c9bc254b16da0b9.png",
           "images": [
@@ -4435,7 +4435,7 @@
           "id": "v-b9da2e87-101d-4545-964f-9e31a5be6664",
           "name": "God Of Pain",
           "sku": "64",
-          "color": "",
+          "color": "#ad32b5",
           "price": 150,
           "image": "catalogue-images/e1e359347ade96b778190ae80755d87ba691a466.png",
           "images": [
@@ -4448,7 +4448,7 @@
           "id": "v-efa9e8ab-c4c4-424f-9e9b-d77e1a85f769",
           "name": "God Of Wrath",
           "sku": "85",
-          "color": "",
+          "color": "#fe7413",
           "price": 150,
           "image": "catalogue-images/8b6587cf384c1f88c95ccefaf137a03c0f4c4641.png",
           "images": [
@@ -4461,7 +4461,7 @@
           "id": "v-4932fa38-4e1a-48b2-9243-907bbb92092d",
           "name": "God Of Ruin",
           "sku": "88",
-          "color": "",
+          "color": "#0ca1da",
           "price": 150,
           "image": "catalogue-images/22e1f2e2b0ebdc0031995f9a352f587eb0961036.png",
           "images": [
@@ -4474,7 +4474,7 @@
           "id": "v-e0436455-352c-46dc-a980-63049735f222",
           "name": "God Of Fury",
           "sku": "87",
-          "color": "",
+          "color": "#fcca0d",
           "price": 150,
           "image": "catalogue-images/3d5a5b23702c3259266f800d8be163d731d06ef2.png",
           "images": [
@@ -4487,7 +4487,7 @@
           "id": "v-98aee4ea-a5ad-4e4e-bd5b-104c12a5ef82",
           "name": "God Of War",
           "sku": "86",
-          "color": "",
+          "color": "#f6167a",
           "price": 150,
           "image": "catalogue-images/4638e4ee933a1559d81d756299a40203e254157c.png",
           "images": [
