@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-8e52391f-2c5a-45b2-9a32-8e0f94930903",
+  "revision": "release-fc564fc4-bfc4-4696-a65c-60aecf69f3f7",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4996,6 +4996,98 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-a628f604-a661-4a51-b371-b73d53a4df35",
+      "name": "Fourth Wing",
+      "sku": "",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/973d14a2651742b4d330f4d1ce9eb221e6853fa8.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-6480f7ce-122c-40ba-b9d7-896866e5dfb0",
+          "name": "Fourth Wing 1",
+          "sku": "110",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/973d14a2651742b4d330f4d1ce9eb221e6853fa8.png",
+          "images": [],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-ee76ed6a-7d4c-42ea-85cb-5802fac728b4",
+          "name": "Fourth Wing 2",
+          "sku": "111",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/55af195f63b3744d4ed264bb8535a4c8c31f2119.png",
+          "images": [],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-8a0a284e-4f93-4399-acbd-a4df9adbbcba",
+          "name": "Fourth Wing 3",
+          "sku": "112",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/86744b7cd49d67b087d289a64396eff7bc76c574.png",
+          "images": [],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-c05e773f-d92a-4c09-a97d-677cca29eb82",
+          "name": "Fourth Wing 4",
+          "sku": "113",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/f52f0606af1f27778e2d34cccb92bfaf4cc349ce.png",
+          "images": [],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-44afd41e-9a66-44e1-9763-45de2d97f227",
+          "name": "Fourth Wing 5",
+          "sku": "114",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/19ed6869e9c9288c63110af7b75c302b67249312.png",
+          "images": [],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-90293d70-92c7-4f74-aa63-de2eaa9ff6c5",
+          "name": "Fourth Wing 6",
+          "sku": "115",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/43b267b26bcdee600241b40e0dbb99e9fb096b40.png",
+          "images": [],
+          "stock": null,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
