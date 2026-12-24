@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-cb222893-6fef-4f9e-8ef4-dab6d39c1d36",
+  "revision": "release-0b3d8f80-aec4-4637-9449-ad20fbbb68b1",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -448,7 +448,8 @@
     "English",
     "Christmas",
     "Gaming",
-    "Valentines"
+    "Valentines",
+    "Teacher"
   ],
   "pausedFilters": [],
   "products": [
@@ -4588,6 +4589,31 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-33fd422f-b493-4924-9687-aeec1b7c4f68",
+      "name": "Funny Teacher",
+      "sku": "95",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Teacher"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/64b27a1287f5cdb452362ec94eb0bf34cfe63a4a.png",
+      "frontImage": "catalogue-images/c52be62c97a97c8a088d1dccdc155583940e8cbc.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
