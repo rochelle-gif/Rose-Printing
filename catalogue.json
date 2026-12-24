@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-5af88bad-ff51-4897-ae6d-494a03784464",
+  "revision": "release-bdd00e42-820e-49c8-92ab-d1bfcf1ae1ff",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4660,6 +4660,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/853cc443faafbf6f3380ecb2f9ec7c0eda6ff20e.png",
       "frontImage": "catalogue-images/69d487931eb918d20752a00a2a1b8db65f5d3132.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-4adf297b-a02c-4e55-add2-ad8908f66050",
+      "name": "Spread Those Pages",
+      "sku": "98",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/e844dd11882b761402cb349d981f4f1e18de0148.png",
+      "frontImage": "catalogue-images/84724f4605fac104500c63ebdeb85d6922f37a3e.png",
       "backImage": "",
       "active": true,
       "demo": false,
