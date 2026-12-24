@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-60dbfc17-a3d7-422a-9a2c-4af24ae5a528",
+  "revision": "release-6861211d-e6f7-4e2b-a0e7-81657a737737",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3642,6 +3642,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/adc634bafd5d328705e9cff6fb6e40ca405ad052.png",
       "frontImage": "catalogue-images/18614aaf06a40fb5e662e0f0e904a7f80ea7175e.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-14503e19-1235-4deb-8ac9-f8b934165395",
+      "name": "Velaris ACOTAR",
+      "sku": "48",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/d102fe067e0681f7b3db051fcf19e042b06abadc.png",
+      "frontImage": "catalogue-images/a63d71415337f79bc4ba598f3c74f34718f5ea36.png",
       "backImage": "",
       "active": true,
       "demo": false,
