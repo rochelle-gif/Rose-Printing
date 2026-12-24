@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-25cb9635-06df-42fc-b62f-c387c59116d8",
+  "revision": "release-9173472b-d136-48cc-9f40-2a79c6346445",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4864,6 +4864,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/59e12a18a50bccfc46c7b92ec4de8dc47aa6b1cc.png",
       "frontImage": "catalogue-images/dfd542413a13987984d01a5baf8f5d67ac8d7da4.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-ca05ae46-b102-4000-a285-3561809964ab",
+      "name": "Haunting Adeline",
+      "sku": "107",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/f574ba7c4acc6fc849a0cdf3b6240dbda48fe280.png",
+      "frontImage": "catalogue-images/322ea841a6208b9f8f61e08c3afa63a90035383e.png",
       "backImage": "",
       "active": true,
       "demo": false,
