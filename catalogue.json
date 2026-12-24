@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e1cca918-7e43-4983-80d8-fa2af1e374f7",
+  "revision": "release-74e46d92-06a8-4bf1-aa85-153eb1224cee",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4006,6 +4006,33 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/2ad2b3e3d81a99a09e91e6d73fd114cc40b1ab36.png",
       "frontImage": "catalogue-images/9873eae42954676655d420eb763cb0de68c95dcf.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-0508968f-0ce5-43bf-bada-4521141997c6",
+      "name": "Let Your Light Shine",
+      "sku": "61",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Gifts",
+        "Women",
+        "English"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/8ab7303fe1a1e072b7841717f3a8df12a7856ed4.png",
+      "frontImage": "catalogue-images/4492481dc71190ac1b9f6d31497e250dce327a30.png",
       "backImage": "",
       "active": true,
       "demo": false,
