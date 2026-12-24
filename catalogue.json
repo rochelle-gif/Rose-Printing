@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-c3179ff6-ac16-484c-b89b-389502cebbb7",
+  "revision": "release-980b4930-83e7-4ad7-9017-08bb89c90d49",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4939,6 +4939,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/7b90e8a9c75f0a1b3f146dbcb1074caf44f99aae.png",
       "frontImage": "catalogue-images/78719425b595998ff138e64c73b731525740b064.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-964c6280-b998-4816-9d87-7c7a5cf7ed74",
+      "name": "Positiewe Herinneringe",
+      "sku": "117",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/8496056339642fafb8a4401d64cccad6a3d0de41.png",
+      "frontImage": "catalogue-images/a80b5b182f7347f690d66f49350bbfed35d126a8.png",
       "backImage": "",
       "active": true,
       "demo": false,
