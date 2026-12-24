@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e32849e5-8595-4a56-ae94-55ecc094bed8",
+  "revision": "release-75abf054-1030-4112-9028-89f504e6ecd5",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4418,6 +4418,31 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-6cb0e589-ab03-4916-9676-344ff1661e8f",
+      "name": "Bookish Girl",
+      "sku": "84",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/bd4d7bcf47b219d1bc51a82b0a9cc3ea81b9b1bd.png",
+      "frontImage": "catalogue-images/85e34bf14f27a89ed15924df755d68dc11a9161a.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
