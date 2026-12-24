@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-c4c17a9a-5670-4a13-bbda-be69208f9523",
+  "revision": "release-8c9a1db7-3028-4be1-b804-2e97f0d371da",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3771,6 +3771,59 @@
           "image": "catalogue-images/0524d180824f0d9f3f29f4ad48ccefca8fdb22c7.png",
           "images": [
             "catalogue-images/abbe3ff3341c4278a3d169402bd82c55f082d042.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-57039386-0725-4508-be9e-e6b48af8c383",
+      "name": "GTA6",
+      "sku": "",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Boy",
+        "Gaming"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/c707230897a14dc3c13bb56332831b3f21b813d1.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-74e18df4-06ab-4063-a956-ad64aba10cd4",
+          "name": "GTA6 Helicopter",
+          "sku": "53",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/c707230897a14dc3c13bb56332831b3f21b813d1.png",
+          "images": [
+            "catalogue-images/7d0f7f163e5d81c89768c57d5d08b50cff932ed0.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-2d164e42-43df-43c9-a0b4-6b2b00e25596",
+          "name": "GTA6 Car",
+          "sku": "54",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/b66ba60dbc1272c4236e1555a007bc60229fb660.png",
+          "images": [
+            "catalogue-images/a6f56a4f122b97edd4104f5d378ff753ed43b0eb.png"
           ],
           "stock": null,
           "active": true
