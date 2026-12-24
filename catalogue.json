@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a00e8440-a495-4e80-8770-6d8d951e122c",
+  "revision": "release-9e06bda8-acfd-4b29-87b6-48666e1203c3",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3900,6 +3900,33 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/01bba264eb602311ae2e5de7ec5e91aa494e7619.png",
       "frontImage": "catalogue-images/cbed703124c6657092c57554d845a046d9c3bf59.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-54e5bc7a-5521-4f47-890c-148476b2e38b",
+      "name": "Leef In Liefde",
+      "sku": "57",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "Afrikaans",
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/0f8ea4ea851fec1f9ca8d63a4d8ef82580673502.png",
+      "frontImage": "catalogue-images/7a75d49b31df0b3943e36fe6a664049dfe81847f.png",
       "backImage": "",
       "active": true,
       "demo": false,
