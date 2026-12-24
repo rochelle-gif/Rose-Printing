@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e78dd753-5840-4018-9e1d-aa760b85c49c",
+  "revision": "release-3897af2f-b5bd-4e9c-a804-abda5ca139ed",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -499,7 +499,7 @@
         "English"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/9c8d5eb0cc8e66517b7e1845c82975ad82772da1.png",
+      "image": "catalogue-images/20336a8e8bc22b9fa056d57f3a4ebeb18affd0e9.png",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -512,8 +512,10 @@
           "sku": "76",
           "color": "#fee161",
           "price": 150,
-          "image": "catalogue-images/280c8cb2198c24d93e85354663ed58773fe9cc4c.png",
-          "images": [],
+          "image": "catalogue-images/20336a8e8bc22b9fa056d57f3a4ebeb18affd0e9.png",
+          "images": [
+            "catalogue-images/7c5e269b58f5a62ac84d0290d81aaa1eccf5c57b.png"
+          ],
           "stock": null,
           "active": true
         },
@@ -523,8 +525,10 @@
           "sku": "79",
           "color": "#f63c86",
           "price": 150,
-          "image": "catalogue-images/3ce8b44e5d5e5f20a091584d36eb7aed852a5934.png",
-          "images": [],
+          "image": "catalogue-images/6d215f864d42b0a7c01641e5fea6569880b63e6d.png",
+          "images": [
+            "catalogue-images/3ce8b44e5d5e5f20a091584d36eb7aed852a5934.png"
+          ],
           "stock": null,
           "active": true
         },
@@ -534,8 +538,10 @@
           "sku": "81",
           "color": "#8364a0",
           "price": 150,
-          "image": "catalogue-images/de9fbd43ca799874018a2194333c3f216b71f7b2.png",
-          "images": [],
+          "image": "catalogue-images/ba5f8f3eccbb16bfa3976aa161851dcf20b5ba93.png",
+          "images": [
+            "catalogue-images/de9fbd43ca799874018a2194333c3f216b71f7b2.png"
+          ],
           "stock": null,
           "active": true
         }
