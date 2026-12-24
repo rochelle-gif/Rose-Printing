@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d9cb0ae4-650f-40f7-b2e7-49125f14a588",
+  "revision": "release-e78dd753-5840-4018-9e1d-aa760b85c49c",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4315,6 +4315,58 @@
           "image": "catalogue-images/4737257ee7730a828b83d0a6591b14ccfb0a6ccf.png",
           "images": [
             "catalogue-images/80716c774cb65648c15e06c516df9fdaad624d95.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-081ab8b4-cfda-4760-8659-1a1815dfa39e",
+      "name": "ACOTAR",
+      "sku": "",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/b130d4848934120fd3dcacfbd4473d9a06a4b8bf.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-439c1af0-8da9-42fe-8767-906f74e1ceeb",
+          "name": "ACOTAR Couple",
+          "sku": "74",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/b130d4848934120fd3dcacfbd4473d9a06a4b8bf.png",
+          "images": [
+            "catalogue-images/c78405a562b089910682cb996f89aa51c63a9669.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-ecd3ffaa-942f-4213-ab38-22765a17fbca",
+          "name": "ACOTAR Rhysant",
+          "sku": "75",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/fddbe652c6dfb32ec168dbea45bcc74bb444860d.png",
+          "images": [
+            "catalogue-images/2662db23a24b43f6f1c2582a7ea4cf67f7b750c5.png"
           ],
           "stock": null,
           "active": true
