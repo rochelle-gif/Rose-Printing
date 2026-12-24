@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4218de96-b1ba-4453-a7f1-675f488df81c",
+  "revision": "release-afb7a361-049e-4dda-8a38-aa38305f8279",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -654,7 +654,7 @@
     {
       "id": "p-172e2035-da64-4572-a6c6-864a0ed8585e",
       "name": "Meet me at the Bookstore",
-      "sku": "",
+      "sku": "78",
       "price": 150,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -669,8 +669,8 @@
         "Women"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/24c219aabaf0cc9c24996d9d11199d790e2d81e4.png",
-      "frontImage": "catalogue-images/e27ac8b1db2f9d9e6e19de598c3459ee5901ff5c.png",
+      "image": "catalogue-images/ad79f4e1ee4dba80c815840658ca9322ed370fb2.png",
+      "frontImage": "catalogue-images/02bd42095fc671b2f9491da5c9959dcf2bc761b8.png",
       "backImage": "",
       "active": true,
       "demo": false,
