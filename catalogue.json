@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-515f59cd-fe6c-4d41-a050-2859aa1ab01a",
+  "revision": "release-9acf923e-c027-4157-a766-f3eab219d93b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4133,6 +4133,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/02bc17ae94230a1086ded5d2e81b6be50e171bd3.png",
       "frontImage": "catalogue-images/bde337ebc0857e55c0bcc6c7798436b186f0d6cd.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-59d6a9f6-cc3b-4c4b-b287-fdbf34c12904",
+      "name": "The Grinch Lights",
+      "sku": "66",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Kids",
+        "Christmas"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/d4a9ec6405bdbc4df45b79db2122c201ee74fa21.png",
+      "frontImage": "catalogue-images/2c49d16765a60f524dd54a244e6d12b1f130659e.png",
       "backImage": "",
       "active": true,
       "demo": false,
