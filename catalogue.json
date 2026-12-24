@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-11473055-cdba-4e2f-9eae-02dc73a3a4f8",
+  "revision": "release-f0aa20c6-a870-42e4-9e79-9f281c142073",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -555,6 +555,32 @@
           "image": "catalogue-images/ce590c425506053dec2df9f8d0b56033f734dcd1.png",
           "images": [
             "catalogue-images/1449c14722aafe28a697662fa38a1d68f5b593d8.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-2a281a3d-a5c1-403b-9480-02e0244b545c",
+          "name": "Bookstore Red",
+          "sku": "104",
+          "color": "#b21320",
+          "price": 150,
+          "image": "catalogue-images/70c7a307357fbe59c7676582097d57e714d96096.png",
+          "images": [
+            "catalogue-images/829b97200a7505a8a3e2313bd9822684b8c7d289.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-a3cf68a9-b6e1-413d-9426-e72324a8a93a",
+          "name": "Bookstore Green",
+          "sku": "105",
+          "color": "#56643e",
+          "price": 150,
+          "image": "catalogue-images/d73a367c1636404cbf185dbbf264c6913b551a60.png",
+          "images": [
+            "catalogue-images/8b2f5d359925da815ee4e8213e995d7c24811aea.png"
           ],
           "stock": null,
           "active": true
