@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-338b782d-55fa-4395-a1e6-1801e48f7e86",
+  "revision": "release-98534273-322f-44d0-898c-4ed631469431",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4386,6 +4386,58 @@
           "image": "catalogue-images/fddbe652c6dfb32ec168dbea45bcc74bb444860d.png",
           "images": [
             "catalogue-images/2662db23a24b43f6f1c2582a7ea4cf67f7b750c5.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-e0b5aa2c-72d2-46c3-9d0c-23f8e9ca517a",
+      "name": "Fourth Wing",
+      "sku": "",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/6237747e7eb6e559a87e11563d21ddad6cec6ed5.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-ab2ab9d5-a5c1-4438-a932-911b639986c0",
+          "name": "Xaden Fourth Wing",
+          "sku": "82",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/6237747e7eb6e559a87e11563d21ddad6cec6ed5.png",
+          "images": [
+            "catalogue-images/3681b20bdd60636ea65b52a44b5a6cb6dd9f5198.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-84a0abe8-86e8-43a0-b1ea-cabc059081ee",
+          "name": "Violet Fourth Wing",
+          "sku": "83",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/0940d237b31ee9c48f32f66d4b5cb255a2832a53.png",
+          "images": [
+            "catalogue-images/f871e64c9de0652fa2e15984708906d0bbd1d28c.png"
           ],
           "stock": null,
           "active": true
