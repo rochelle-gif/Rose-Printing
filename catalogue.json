@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-efc81d3f-ade3-45e7-aa18-22217800807d",
+  "revision": "release-338b782d-55fa-4395-a1e6-1801e48f7e86",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -541,6 +541,19 @@
           "image": "catalogue-images/ba5f8f3eccbb16bfa3976aa161851dcf20b5ba93.png",
           "images": [
             "catalogue-images/de9fbd43ca799874018a2194333c3f216b71f7b2.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-1f181917-1c17-413c-8145-a2a23c301dad",
+          "name": "Bookstore Orange",
+          "sku": "80",
+          "color": "#f8795a",
+          "price": 150,
+          "image": "catalogue-images/ce590c425506053dec2df9f8d0b56033f734dcd1.png",
+          "images": [
+            "catalogue-images/1449c14722aafe28a697662fa38a1d68f5b593d8.png"
           ],
           "stock": null,
           "active": true
