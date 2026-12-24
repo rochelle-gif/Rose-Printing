@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-cc0e3047-edce-4a13-9ae4-9044e4b54402",
+  "revision": "release-84d6d03e-c09f-4e41-b33f-ac142179cc62",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4059,56 +4059,6 @@
       "variants": []
     },
     {
-      "id": "p-fcd77b5a-07fc-4365-9056-35a63f89c8fa",
-      "name": "God Of Malice",
-      "sku": "63",
-      "price": 150,
-      "department": "printing",
-      "collectionId": "glass-can-cups",
-      "subcategoryId": "",
-      "printType": "UV Printed Wrap",
-      "stock": null,
-      "launchingSoon": false,
-      "promotion": false,
-      "categories": [
-        "Book merch",
-        "Gifts"
-      ],
-      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/5f8f8d62fd7b86d2b6858a408c9bc254b16da0b9.png",
-      "frontImage": "catalogue-images/03db68cc8c0b8c3e865461b25928d2c8122e8fac.png",
-      "backImage": "",
-      "active": true,
-      "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
-      "id": "p-fb8b7413-9670-49d2-b345-9882c6dd6716",
-      "name": "God Of Pain",
-      "sku": "64",
-      "price": 150,
-      "department": "printing",
-      "collectionId": "glass-can-cups",
-      "subcategoryId": "",
-      "printType": "UV Printed Wrap",
-      "stock": null,
-      "launchingSoon": false,
-      "promotion": false,
-      "categories": [
-        "Book merch",
-        "Gifts"
-      ],
-      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/e1e359347ade96b778190ae80755d87ba691a466.png",
-      "frontImage": "catalogue-images/103c5590642dcf9db691b2ba423b89ef105ea0ff.png",
-      "backImage": "",
-      "active": true,
-      "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
       "id": "p-f9626ef6-37bc-4b9b-92e6-254b4cb69558",
       "name": "Kiss The Villain",
       "sku": "65",
@@ -4471,7 +4421,7 @@
         {
           "id": "v-465e4da6-9c7f-4862-b820-cbdc995a2638",
           "name": "God Of Malice",
-          "sku": "63.",
+          "sku": "63",
           "color": "",
           "price": 150,
           "image": "catalogue-images/5f8f8d62fd7b86d2b6858a408c9bc254b16da0b9.png",
@@ -4484,7 +4434,7 @@
         {
           "id": "v-b9da2e87-101d-4545-964f-9e31a5be6664",
           "name": "God Of Pain",
-          "sku": "64.",
+          "sku": "64",
           "color": "",
           "price": 150,
           "image": "catalogue-images/e1e359347ade96b778190ae80755d87ba691a466.png",
