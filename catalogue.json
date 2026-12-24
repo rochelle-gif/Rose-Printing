@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9acf923e-c027-4157-a766-f3eab219d93b",
+  "revision": "release-fde866b2-4c81-45a2-a09a-c46ef4a6dd7f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4164,6 +4164,58 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-d36c485b-9c58-431a-9976-f7e214a16263",
+      "name": "Harry Potter",
+      "sku": "",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/9d7f2b15dbf4330d27cd9a193b01507ec6c628f2.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-797873fb-180e-4507-a85d-83d2e35c4e74",
+          "name": "Harry Potter Black",
+          "sku": "67",
+          "color": "#010101",
+          "price": 150,
+          "image": "catalogue-images/6705c1fe72cf0eeba08da18aa82b1cfc38001c19.png",
+          "images": [
+            "catalogue-images/9d7f2b15dbf4330d27cd9a193b01507ec6c628f2.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-932be17e-6357-4dda-87dd-6f54b6139920",
+          "name": "Harry Potter Brown",
+          "sku": "68",
+          "color": "#cb9543",
+          "price": 150,
+          "image": "catalogue-images/a8276f52c35c84aebc8fd551a602849490666ce7.png",
+          "images": [
+            "catalogue-images/37785d25a09e5ea1ff0d0294d361c8432b181567.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
