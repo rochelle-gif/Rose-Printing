@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0b3d8f80-aec4-4637-9449-ad20fbbb68b1",
+  "revision": "release-da7c4c2e-d3cb-409c-b846-864408b23fa4",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4609,6 +4609,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/64b27a1287f5cdb452362ec94eb0bf34cfe63a4a.png",
       "frontImage": "catalogue-images/c52be62c97a97c8a088d1dccdc155583940e8cbc.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-11cbf173-ac1c-4514-a72c-c3d69ba94631",
+      "name": "Best Mom Magic",
+      "sku": "96",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/f5767d59e7977a17bd14518d666f90a19232b1aa.png",
+      "frontImage": "catalogue-images/6bdd236c17666a1e931254ea50b812a8bcd7882f.png",
       "backImage": "",
       "active": true,
       "demo": false,
