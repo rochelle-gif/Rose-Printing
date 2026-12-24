@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-78e94bd4-9730-4fd2-97a9-f8280df36a8f",
+  "revision": "release-bef081b5-c795-4d13-ac16-a243c992243f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4263,6 +4263,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/8e1751d55fd6f82b09d4fffbd38271aac288c875.png",
       "frontImage": "catalogue-images/92fc5c7529f80d356ca1729bc1e712e646cdce54.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-1dc82495-df51-45bc-aaee-d98d16f956dc",
+      "name": "Real",
+      "sku": "72",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/c2a88242c80e699a6399650b0779e677513a2ced.png",
+      "frontImage": "catalogue-images/1cc8f1ff9fbdd03c33a75bbcaca60985a5fcd673.png",
       "backImage": "",
       "active": true,
       "demo": false,
