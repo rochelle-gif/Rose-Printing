@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-2c91064f-89c8-4c42-b89e-bdd40bc1a700",
+  "revision": "release-e46a1c37-bb7c-4f20-93e4-e893a126c0cc",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4735,6 +4735,31 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/726952c7a582bfaed52d76654af3e47e26356b04.png",
       "frontImage": "catalogue-images/198f97a631b3c2ab58c1dbf3b765db6e76f2b9e4.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-6c51e7db-59f3-443b-a309-d4ad36da2776",
+      "name": "Christmas Holly Berry",
+      "sku": "102",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Christmas"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/bff6dc5fd53d0a9dc3ca195245cc53449fbdca1a.png",
+      "frontImage": "catalogue-images/2c0d53a80a14238d411f7491f6945b1fdd0d00ac.png",
       "backImage": "",
       "active": true,
       "demo": false,
