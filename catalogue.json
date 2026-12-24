@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ca9d2a9a-b230-47ea-84e4-a3172637dfac",
+  "revision": "release-2a8cd8d9-6d67-455f-9655-9d170a27dde7",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3830,6 +3830,31 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-b5d72e50-ce1c-4e1c-bd69-8da5ca55f880",
+      "name": "Daisy Floral",
+      "sku": "55",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/677d0ea0e80476b3703c9ae71acfdfa68b0f9d8e.png",
+      "frontImage": "catalogue-images/692b64253851aad4978252df18b5f531b505f2ae.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
