@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0851b530-f1b8-4a1f-9508-f1059e97abcd",
+  "revision": "release-5f1300b0-442a-408d-ae12-02fc006bab06",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4791,6 +4791,58 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-716b1a84-8208-4a3d-bac6-56339b60c62b",
+      "name": "Bookstore.",
+      "sku": "104",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/70c7a307357fbe59c7676582097d57e714d96096.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-dcb32200-767e-466d-b80b-9635a030ad51",
+          "name": "Bookstore Red & Pink",
+          "sku": "104",
+          "color": "#ac0f1b",
+          "price": 150,
+          "image": "catalogue-images/70c7a307357fbe59c7676582097d57e714d96096.png",
+          "images": [
+            "catalogue-images/829b97200a7505a8a3e2313bd9822684b8c7d289.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-119a9aba-00d8-4507-9693-aee698d5303a",
+          "name": "Bookstore Pink & Green",
+          "sku": "105",
+          "color": "#dd7d80",
+          "price": 150,
+          "image": "catalogue-images/d73a367c1636404cbf185dbbf264c6913b551a60.png",
+          "images": [
+            "catalogue-images/8b2f5d359925da815ee4e8213e995d7c24811aea.png"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
