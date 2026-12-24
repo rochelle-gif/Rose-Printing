@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fde866b2-4c81-45a2-a09a-c46ef4a6dd7f",
+  "revision": "release-1b7986ab-b61e-4034-bd4e-da43bcaab5b8",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4216,6 +4216,34 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-a189249f-a7b6-421b-879f-cb04d2c77d96",
+      "name": "Grinch & Stitch",
+      "sku": "69",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Kids",
+        "Girl",
+        "Boy",
+        "Christmas"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/da83ca68ad4f6efcd52b7efd5ee52848eda866ff.png",
+      "frontImage": "catalogue-images/8478f09dc8134d788e17eae74743c2517a9971a0.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
