@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9e06bda8-acfd-4b29-87b6-48666e1203c3",
+  "revision": "release-4a0d9d0a-3bf8-415f-904b-865804d6465c",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3927,6 +3927,32 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/0f8ea4ea851fec1f9ca8d63a4d8ef82580673502.png",
       "frontImage": "catalogue-images/7a75d49b31df0b3943e36fe6a664049dfe81847f.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-d83efa87-a6c3-468f-ad04-db00961a04d1",
+      "name": "Confidence Looks Good On Her",
+      "sku": "58",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Women",
+        "English"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/885d8e185bbd6bc96a849c87b9e048d0340ac948.png",
+      "frontImage": "catalogue-images/885d8e185bbd6bc96a849c87b9e048d0340ac948.png",
       "backImage": "",
       "active": true,
       "demo": false,
