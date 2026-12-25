@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-bc842a5a-adf5-4471-84b6-eaf3e38a3101",
+  "revision": "release-63b7ec87-a683-4a5f-b4fe-9b7942f26568",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3203,7 +3203,7 @@
     {
       "id": "p-e8ceee93-c8d7-47fa-90a3-5349f5c5a7dd",
       "name": "Book & Glasses Pink",
-      "sku": "",
+      "sku": "31",
       "price": 150,
       "department": "printing",
       "collectionId": "glass-can-cups",
