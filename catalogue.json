@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6cd65ece-5f86-4aec-aeaa-c67381868c6a",
+  "revision": "release-f5cd360e-db03-40c6-b946-dc7d1992a3e9",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -10801,6 +10801,30 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/37468350252ab0d26d09c33179e07bd307c1c98b.jpg",
       "frontImage": "catalogue-images/e510ce803c6cfb897dae4141ec221ec3a932b3e2.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-86c8b42f-0ac8-49ac-a290-0f77c7bc2f2b",
+      "name": "Tree & Presents",
+      "sku": "3.39 Tree & Presents",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/b1c597253180abcba6fa724b23890ff10e8bd7ef.jpg",
+      "frontImage": "catalogue-images/b1c597253180abcba6fa724b23890ff10e8bd7ef.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
