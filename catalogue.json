@@ -289,7 +289,7 @@
       "name": "3D Prints",
       "department": "printing",
       "image": "demo:3d-prints",
-      "active": false,
+      "active": true,
       "subcategories": []
     },
     {
@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-572a6035-ca89-4705-9727-a2c4828246b5",
+  "revision": "release-d8c4c290-ceae-44f6-856c-5a6ed71e456f",
   "categories": [
     "Christian",
     "Afrikaans",
