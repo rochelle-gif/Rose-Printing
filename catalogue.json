@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6e9b6a79-8952-4b2c-850d-2fddae6bd4cf",
+  "revision": "release-d7072477-3d41-422e-8ebb-cfced804a98b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -955,7 +955,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "Jute Tote Bag",
+      "description": "21cm x 18.5cm",
       "image": "catalogue-images/fb0172f26bda6152efce0abd0a828ddffa2e0417.png",
       "frontImage": "catalogue-images/2973f22ba6f999d8931f4b375cd17ce448d63dd5.png",
       "backImage": "",
@@ -1003,7 +1003,7 @@
       "categories": [
         "Gifts"
       ],
-      "description": "Jute Tote Bag",
+      "description": "21cm x 18.5cm",
       "image": "catalogue-images/d44d1489ee7602cbaff95650e6b53286efa87322.png",
       "frontImage": "catalogue-images/22e4820750a9508f492f98007cf91e1b4c342a6e.png",
       "backImage": "",
@@ -1459,7 +1459,7 @@
       "categories": [
         "Gifts"
       ],
-      "description": "Jute Tote Bag",
+      "description": "21xm x 18.5cm",
       "image": "catalogue-images/3dbcd7b0c9bc28f7e126df425895618d2a2df845.png",
       "frontImage": "catalogue-images/ca4c2c2b02efaa6f75511dfcd7fae444bddb8b8a.png",
       "backImage": "",
@@ -1483,7 +1483,7 @@
       "categories": [
         "Gifts"
       ],
-      "description": "Jute Tote Bag",
+      "description": "21cm x 18.5cm",
       "image": "catalogue-images/74756402a3faa385d947062d4fb61e5dd85ae346.png",
       "frontImage": "catalogue-images/5244a92ff59a256c350338360c37601fef712916.png",
       "backImage": "",
@@ -1507,7 +1507,7 @@
       "categories": [
         "Gifts"
       ],
-      "description": "Jute Tote Bag",
+      "description": "21cm x 18.5cm",
       "image": "catalogue-images/b0638782b9c2c5ec74a7c82effba4af363a46965.png",
       "frontImage": "catalogue-images/1573022d6aab06422ea071083c4a04e8d5d3b5f6.png",
       "backImage": "",
@@ -1531,7 +1531,7 @@
       "categories": [
         "Gifts"
       ],
-      "description": "Jute Tote Bag",
+      "description": "21cm x 18.5cm",
       "image": "catalogue-images/10d8ac074761e702a6a8647c98e8d8826c31f200.png",
       "frontImage": "catalogue-images/acf0776eb33a322f37cdeb71dd1928fced1688c6.png",
       "backImage": "",
@@ -1555,7 +1555,7 @@
       "categories": [
         "Gifts"
       ],
-      "description": "Jute Tote Bag",
+      "description": "21cm x 18.5cm",
       "image": "catalogue-images/731e38dd848d9ed610fb70bd179e136ed3866e71.png",
       "frontImage": "catalogue-images/57c1873c0160a34d458427f39aa6492786474abf.png",
       "backImage": "",
@@ -1579,7 +1579,7 @@
       "categories": [
         "Gifts"
       ],
-      "description": "Jute Tote Bag",
+      "description": "21cm x 18.5cm",
       "image": "catalogue-images/bf62941c05d0332645d8429ed0994c9a80d58566.png",
       "frontImage": "catalogue-images/d59b9a8505d4ca7b1516e0f4e227b68d3daae1ce.png",
       "backImage": "",
@@ -1603,7 +1603,7 @@
       "categories": [
         "English"
       ],
-      "description": "Jute Tote Bag",
+      "description": "21cm x 18.5cm",
       "image": "catalogue-images/7f0baab5768c601a640ef99343ba1783410aefee.png",
       "frontImage": "catalogue-images/b625000b871252b3e0590c90d860faa3688c0b50.png",
       "backImage": "",
@@ -1627,7 +1627,7 @@
       "categories": [
         "Gifts"
       ],
-      "description": "Jute Tote Bag",
+      "description": "21cm x 18.5cm",
       "image": "catalogue-images/00385416a0c66aff18037e7cf128bed97214f9c7.png",
       "frontImage": "catalogue-images/dfdadb153ac68705998c9d7998104b60af228c1a.png",
       "backImage": "",
@@ -1651,7 +1651,7 @@
       "categories": [
         "Gifts"
       ],
-      "description": "Jute Tote Bag",
+      "description": "21cm x 18.5cm",
       "image": "catalogue-images/683f932dd596279abea077cdbb3dff48859bc464.png",
       "frontImage": "catalogue-images/48959aac9d343d6b635d18d1d809196015d65e05.png",
       "backImage": "",
@@ -1675,7 +1675,7 @@
       "categories": [
         "Afrikaans"
       ],
-      "description": "Jute Tote Bag",
+      "description": "21cm x 18.5cm",
       "image": "catalogue-images/6caece0923b0a6c7bce51b56818fc388718f4a77.png",
       "frontImage": "catalogue-images/b46ad2f515da0b5ca9de3d02be25f11c8a03af0c.png",
       "backImage": "",
@@ -8822,7 +8822,7 @@
     {
       "id": "d-jute-tote-bag",
       "title": "Jute Tote Bag",
-      "text": "Jute Tote Bag",
+      "text": "21xm x 18.5cm",
       "link": "tote-bags/jute-tote-bags",
       "auto": "Jute Tote Bag",
       "price": 90
