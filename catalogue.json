@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1a52df01-4a26-42ec-bd32-9ae02940e348",
+  "revision": "release-6d37df13-5afe-481e-a08d-9acb8377577d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4955,6 +4955,30 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/21e24583b47ae77aebc6f137ba264a55320c0daf.png",
       "frontImage": "catalogue-images/4b81910a712aaf2ec071c4bd789b499c13053d82.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-4d69b1bd-2d4b-4178-9c57-29ca8379dae4",
+      "name": "Kies die Lig",
+      "sku": "121",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/998ca339a97365b37f16026b5171a4f385b6392f.png",
+      "frontImage": "catalogue-images/b4abc81b103644767ee8847aef0419e80665d9b8.png",
       "backImage": "",
       "active": true,
       "demo": false,
