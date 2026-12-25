@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1937ef7d-6a33-43ff-9eac-a6edf16fde4b",
+  "revision": "release-e6d2aef0-309d-4c34-ae1c-fcf4177c52ad",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8297,7 +8297,7 @@
       "categories": [
         "Christmas"
       ],
-      "description": "3cm x 11.5cm",
+      "description": "3cm x 11.8cm",
       "image": "catalogue-images/b5c9726fa18b27da6cc1a9d41a07070bbbb628be.png",
       "frontImage": "",
       "backImage": "",
@@ -8799,7 +8799,7 @@
     {
       "id": "d-bookmarks--acrylic-bookmarks",
       "title": "Acrylic Bookmark",
-      "text": "Acrylic Bookmark",
+      "text": "3cm x 11.8cm",
       "link": "bookmarks/acrylic-bookmarks",
       "auto": "Acrylic Bookmark"
     },
