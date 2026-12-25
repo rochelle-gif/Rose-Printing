@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-15fccb00-cc25-4f10-a4c8-7005e7626737",
+  "revision": "release-681b2d43-cab1-4bdc-9e13-a99d59fcb525",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8369,10 +8369,34 @@
       "categories": [
         "Book merch"
       ],
-      "description": "Including -  Glass Can Cup, Bamboo Lid, Glass Straw, Canvas Tote Bag",
+      "description": "Gift Set Included - Glass Can Cup, Bamboo Lid, Glass Straw & Canvas Tote Bag",
       "image": "catalogue-images/c18ff3fd84c1f01e1715cf27cb8ad32060e65411.png",
       "frontImage": "catalogue-images/a177413a57b2f528a63889e7961df13e4bb08219.png",
       "backImage": "catalogue-images/c29f3e0196f84e49a2161b9347b35853deda333a.png",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-45dfc8be-7f7d-482b-bbec-9d8dd74172f5",
+      "name": "Fourth Wing",
+      "sku": "6.4 Fourth Wing",
+      "price": 270,
+      "department": "printing",
+      "collectionId": "gift-packs",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Gift Set Includes - Class Can Cup, Bamboo Lid, Glass Straw & Canvas Tote Bag",
+      "image": "catalogue-images/a1b2f9ca8eb875bf19be7cff0b193d499ada1be0.png",
+      "frontImage": "catalogue-images/f4ae573d187aa55ab731ee6811a5eefd418e19f8.png",
+      "backImage": "catalogue-images/0f2c84f519150a8672ef4c4e26f3d4dbb6f626da.png",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
