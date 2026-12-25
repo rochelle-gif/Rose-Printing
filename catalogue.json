@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6a9cbb04-ccc4-4257-8e6e-b0964c1c4311",
+  "revision": "release-66938d12-74a9-4f82-9ab4-3693dcbe7bba",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -9710,6 +9710,30 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/cef430cd67d6af566802de00d18ddb264c1b154d.jpg",
       "frontImage": "catalogue-images/c0c62b5dfc9bf30fba7df933b424c1e24938a1db.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-e4b1e84f-d76d-4cc6-9ed3-2d38e44c2620",
+      "name": "Book Lover",
+      "sku": "3.30 Book Lover",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/59d1aafaf6c32c68f68af399beba811842d6413b.jpg",
+      "frontImage": "catalogue-images/bb4e41829bcf33af217a781d9f7f83d2b5f11320.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
