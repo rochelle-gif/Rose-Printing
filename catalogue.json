@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a5c64d13-e653-4230-ba61-e893df31f26e",
+  "revision": "release-1cab8c30-82dc-4655-9f61-ae83b6730e3d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8381,7 +8381,7 @@
     {
       "id": "p-45dfc8be-7f7d-482b-bbec-9d8dd74172f5",
       "name": "Fourth Wing",
-      "sku": "6.4 Fourth Wing Libbey & Tote",
+      "sku": "6.8 Fourth Wing Libbey & Tote",
       "price": 270,
       "department": "printing",
       "collectionId": "gift-packs",
