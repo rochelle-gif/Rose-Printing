@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9a901073-ae32-4095-b686-11c24601317f",
+  "revision": "release-c7f2ffb6-dca2-44e8-b6d2-67dbbe7b542e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -6961,7 +6961,7 @@
     },
     {
       "id": "p-24f01016-60e8-4fee-84ca-ba294c43bb2e",
-      "name": "Tweezer",
+      "name": "Stainless Steel Tweezer",
       "sku": "",
       "price": 30,
       "department": "nailproduct",
@@ -6972,7 +6972,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "Tool",
+      "description": "Sharp Pointer",
       "image": "catalogue-images/5b7a2fbc940bc66af7875b7337d814c99b7e2092.png",
       "frontImage": "",
       "backImage": "",
