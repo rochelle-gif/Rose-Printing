@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-83db0a60-6bc2-4545-95a5-3c37be75406b",
+  "revision": "release-f5edebe6-a2e5-47bc-af43-1b60fd2ddacc",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -5391,7 +5391,7 @@
       "collectionId": "nail-products",
       "subcategoryId": "nail-stickers",
       "printType": "",
-      "stock": null,
+      "stock": 1,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
@@ -5761,7 +5761,8 @@
       "title": "Sticker",
       "text": "Sticker",
       "link": "nail-products/nail-stickers",
-      "auto": "Sticker"
+      "auto": "Sticker",
+      "price": 15
     },
     {
       "id": "d-nail-products--nail-charms",
@@ -5861,6 +5862,7 @@
     }
   ],
   "usualPrices": true,
+  "stickersPriced": true,
   "siteContent": {
     "about": {
       "title": "A little about us",
