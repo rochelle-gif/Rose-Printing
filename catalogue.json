@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-116b62be-c11d-4d0e-93aa-a52ea3fe275e",
+  "revision": "release-d4524873-76c5-40b6-ae72-3141ed2e625a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -10609,6 +10609,30 @@
       "description": "3D Charms",
       "image": "catalogue-images/318eb80b46ce040e9064b874a6b46b12083e2da0.jpg",
       "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-1265d41f-a73b-4f0b-a562-174dc6f18e23",
+      "name": "Brown Flowers",
+      "sku": "3.31 Brown Flowers",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/9d1804e6957ef139a4f871055202977a09511a61.jpg",
+      "frontImage": "catalogue-images/47b8dd2b07c1a67c3c1259558d9fab2b4f1b407b.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
