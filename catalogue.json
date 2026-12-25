@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b383ef7b-0a2f-423e-8471-4b7885988a5f",
+  "revision": "release-e9b78f48-04ad-49e3-879b-f1316a01bc76",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -7091,7 +7091,7 @@
     {
       "id": "p-98cd72ee-b6a5-4454-961a-329bc93e9d22",
       "name": "Caviar Beads",
-      "sku": "Pastel Caviar Beads",
+      "sku": "5",
       "price": 40,
       "department": "nailproduct",
       "collectionId": "nail-products",
@@ -7941,7 +7941,7 @@
     {
       "id": "p-35a5c110-7449-4d5f-9ad4-32d692ea40aa",
       "name": "Rhinestone",
-      "sku": "Rhinestone Green",
+      "sku": "2",
       "price": 40,
       "department": "nailproduct",
       "collectionId": "nail-products",
@@ -7964,7 +7964,7 @@
     {
       "id": "p-53363fe5-2b11-49b4-a173-2417a927d96e",
       "name": "Rhinestone",
-      "sku": "Rhinestone Pink",
+      "sku": "3",
       "price": 40,
       "department": "nailproduct",
       "collectionId": "nail-products",
@@ -7987,7 +7987,7 @@
     {
       "id": "p-0e1557fd-b510-4b72-b6ff-e5243b2004eb",
       "name": "Rhinestone",
-      "sku": "Rhinestone Silver",
+      "sku": "1",
       "price": 40,
       "department": "nailproduct",
       "collectionId": "nail-products",
@@ -8010,7 +8010,7 @@
     {
       "id": "p-f1ba9f95-db34-44b7-bc02-b71c35c6fc3e",
       "name": "Rhinestone",
-      "sku": "Rhinestone Blue",
+      "sku": "4",
       "price": 40,
       "department": "nailproduct",
       "collectionId": "nail-products",
@@ -8033,7 +8033,7 @@
     {
       "id": "p-86b8dfac-dfd1-4506-b9e6-5a5156f33bdc",
       "name": "Mix Cavair Beads",
-      "sku": "Mix Cavair Beads",
+      "sku": "6",
       "price": 40,
       "department": "nailproduct",
       "collectionId": "nail-products",
@@ -8056,7 +8056,7 @@
     {
       "id": "p-8af1f874-ed53-4403-8cde-52cd87a5a94f",
       "name": "Cavair Beads",
-      "sku": "Cavair Beads Silver and Gold",
+      "sku": "7",
       "price": 30,
       "department": "nailproduct",
       "collectionId": "nail-products",
