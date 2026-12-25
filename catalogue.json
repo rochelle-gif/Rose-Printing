@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9d2bf6be-19d4-4bec-b341-0c69d48e2909",
+  "revision": "release-2fb1be4d-f56a-4610-8316-9ab4b1bc256f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -9376,6 +9376,30 @@
       "description": "3D Charms",
       "image": "catalogue-images/f2d3febf1f395755c317672ea34ba6316e768926.webp",
       "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-78df0161-bd25-43c8-8135-e6bec14fdbcb",
+      "name": "Sea Shells",
+      "sku": "3.15",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/ce95343121ac5708b214ceb7f04f3cf38473a181.jpg",
+      "frontImage": "catalogue-images/1e7a7be7019f0fb240590b98d9fc6f95bae125a9.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
