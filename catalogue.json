@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-125ad1d5-99c1-4efa-a515-e49f4b590494",
+  "revision": "release-dea4e812-3bc0-4b38-9599-d6b8d9bba9d9",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8660,6 +8660,30 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/a5e8e3d21dd4757f12533567080897ac128a557e.png",
       "frontImage": "catalogue-images/1066945ad6e08100fa7c7684d5fa2892cc6e971a.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-e98f76ae-ca94-4436-abda-2e169482161c",
+      "name": "Geloof Neem Jou Verder",
+      "sku": "125 Geloof Neem Jou Verder",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christelik"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/8ffb6d86f35c301d8f8ae92481077f9bf18e4f7b.png",
+      "frontImage": "catalogue-images/d862ecc1ab5c9b0ecb9baffcab73c1aae58d7ecf.png",
       "backImage": "",
       "active": true,
       "demo": false,
