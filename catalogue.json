@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d2454ab5-9570-4d81-a7a8-9c03657d68aa",
+  "revision": "release-10ca5db1-9a08-4139-ae49-d7fcd1e8af43",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4945,7 +4945,7 @@
     {
       "id": "p-df9cd7c9-ee92-4030-8912-343fac9c996b",
       "name": "Nail Sticker",
-      "sku": "",
+      "sku": "2",
       "price": 15,
       "department": "nailproduct",
       "collectionId": "nail-products",
