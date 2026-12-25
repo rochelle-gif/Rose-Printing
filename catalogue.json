@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-54fffe93-0782-4e03-ba8c-6e6dd244a83a",
+  "revision": "release-5a313a7e-234e-4b23-bbad-32409470f099",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8517,6 +8517,54 @@
       "image": "catalogue-images/4cf7243820471d7ef1285f3474da85e10dd85421.png",
       "frontImage": "catalogue-images/dbdc7d0ba1b6c51c8e30a480576b66bb1b521bec.png",
       "backImage": "catalogue-images/61213358d0671d821f1006f8c249b3dd1d8a88fb.png",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-3323dfea-0e41-4ea8-86c5-ee69a6f1166a",
+      "name": "God Of Pain",
+      "sku": "6.1 God Of Pain Libbey & Tote Bag",
+      "price": 270,
+      "department": "printing",
+      "collectionId": "gift-packs",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Including Glass Can Cup, Bamboo Lid, Glass Straw and Canvas Tote Bag",
+      "image": "catalogue-images/c62a2e3d30c4602bbf04f7e51eccd412c20ad742.png",
+      "frontImage": "catalogue-images/2828eb7b5abaab6fa37a1c53949b8f79501ce13e.png",
+      "backImage": "catalogue-images/5e521eafed9af18a75769ecc0ed5918731f5dd59.png",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-f652d70f-d427-4ece-9f65-ee786988194b",
+      "name": "God Of Malice",
+      "sku": "6.2 God Of Malice Libbey & Tote Bag",
+      "price": 270,
+      "department": "printing",
+      "collectionId": "gift-packs",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Including Glass Can Cup, Bamboo Lid, Glass Straw and Canvas Tote Bag",
+      "image": "catalogue-images/06fc5dfb713f0c5123a8d7ad18492901af6740aa.png",
+      "frontImage": "catalogue-images/5485bcd209dfdb5c8d5f6d3fe2895138cde59f83.png",
+      "backImage": "catalogue-images/913a9adedfa9bde762d1a5c6b32da462fdeb1838.png",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
