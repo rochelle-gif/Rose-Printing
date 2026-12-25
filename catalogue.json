@@ -41,7 +41,7 @@
       "name": "Bookmarks",
       "department": "printing",
       "image": "demo:2",
-      "active": false,
+      "active": true,
       "subcategories": [
         {
           "id": "acrylic-bookmarks",
@@ -53,7 +53,7 @@
           "id": "magnetic-bookmarks",
           "name": "Magnetic Bookmarks",
           "image": "demo:sub-magnetic",
-          "active": true
+          "active": false
         }
       ]
     },
@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0588efc6-e1e4-4157-be8f-eb658ede3793",
+  "revision": "release-eef3200f-5666-4254-bb1e-0389a438d3ea",
   "categories": [
     "Christian",
     "Afrikaans",
