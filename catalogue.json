@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a1eb2400-fdd8-4bef-a969-42aca1b96de0",
+  "revision": "release-d5fe46ee-1264-4ed5-bb50-d8f1ffe3b23b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -9614,6 +9614,30 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/b52947c2de9355c774b38e4355a031b15aa72277.jpg",
       "frontImage": "catalogue-images/3c4592997df92a624aed951985bf95143de6fc9d.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-9603f005-75e4-4c7b-ba8c-b8ee91e671f9",
+      "name": "Jy Is ...",
+      "sku": "3.25 Jy Is ...",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/aa3b92d326d73b53e6c02d99abc32548ff25bc42.jpg",
+      "frontImage": "catalogue-images/f5a6a8f2ab5c3b9bd70ef0d3c97c263abda9b91e.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
