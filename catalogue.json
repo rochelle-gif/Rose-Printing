@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-8f050fe3-2cab-4465-aa94-5a5ced4f1833",
+  "revision": "release-eaac27db-194e-44be-9d06-a5a7015ae82f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -7094,7 +7094,7 @@
     },
     {
       "id": "p-98cd72ee-b6a5-4454-961a-329bc93e9d22",
-      "name": "Pastel Caviar Beads",
+      "name": "Caviar Beads",
       "sku": "Pastel Caviar Beads",
       "price": 40,
       "department": "nailproduct",
@@ -7105,7 +7105,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "Charm",
+      "description": "Pastel",
       "image": "catalogue-images/2ed0fcc8eb0a00d926eed888c32c7ae03694f455.png",
       "frontImage": "",
       "backImage": "",
