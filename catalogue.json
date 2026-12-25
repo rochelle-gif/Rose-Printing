@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f5edebe6-a2e5-47bc-af43-1b60fd2ddacc",
+  "revision": "release-dc075909-500b-4788-a57f-807c3d246487",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -5391,6 +5391,7 @@
       "collectionId": "nail-products",
       "subcategoryId": "nail-stickers",
       "printType": "",
+      "stickerColour": "Black",
       "stock": 1,
       "launchingSoon": false,
       "promotion": false,
