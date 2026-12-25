@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b6fcada5-cb78-4327-9dff-5155a6f22890",
+  "revision": "release-418047e9-a2fc-4d6c-a271-4f95fa34ea85",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8270,6 +8270,30 @@
       ],
       "description": "Acrylic Bookmark 3cm x 11.8cm",
       "image": "catalogue-images/4a6c2fc5a2a8def07504c693bfd63dd4916178ad.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-8e13837f-7cbc-445d-9e2e-73f82d35cd72",
+      "name": "1",
+      "sku": "9.4",
+      "price": 30,
+      "department": "printing",
+      "collectionId": "bookmarks",
+      "subcategoryId": "acrylic-bookmarks",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Acrylic Bookmark 3cm x 11.8cm",
+      "image": "catalogue-images/fbbe4f083506304b19da154d368d68f605cb0fd7.png",
       "frontImage": "",
       "backImage": "",
       "active": true,
