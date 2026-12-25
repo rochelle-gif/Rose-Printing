@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0e8ec5c0-3d82-48e4-9494-15574ed4e145",
+  "revision": "release-11694122-abf2-4987-8bb5-98d66a284fa8",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -7025,6 +7025,28 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-e907a158-8338-4520-95a5-25d214c894bb",
+      "name": "Citicle Pusher",
+      "sku": "Citicle Pusher",
+      "price": 25,
+      "department": "nailproduct",
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-tools",
+      "printType": "",
+      "stock": 17,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Tool",
+      "image": "catalogue-images/0087e2484b41ecff28f8ee649b2a60b9b45237b7.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
