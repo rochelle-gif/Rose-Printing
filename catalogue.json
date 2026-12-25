@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1afe49e3-3cea-4731-8b4f-fb987bcbb972",
+  "revision": "release-626c5095-2c7d-41ee-b7f2-5a912297a2c7",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8612,6 +8612,30 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/efc568101c3622ca85de2766c163937fba22d307.png",
       "frontImage": "catalogue-images/b5555eff11d60bfe90e614ddff82db9f3efda350.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-7044672f-14a3-42d3-8fd9-39583c763a42",
+      "name": "Hoop Blom Weer",
+      "sku": "123 Hoop Blom Weer",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/cb9133daa7a66e6d68b45262d01e97d8e09501bf.png",
+      "frontImage": "catalogue-images/847ee465dd2231aa1eee61d238342c24553cbb72.png",
       "backImage": "",
       "active": true,
       "demo": false,
