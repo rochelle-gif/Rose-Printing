@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4577273b-3cb4-498b-ab24-2cb6d2457c3f",
+  "revision": "release-0967d4fc-2697-4f0d-8487-1d7c9efe6fef",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -10729,6 +10729,54 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/b7238441628468c01e3bdce5d6e06ad4ab02403c.jpg",
       "frontImage": "catalogue-images/5c74ee7c657d6306ba90a3bfc103673654a5d011.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-9fb661e8-fedd-42e1-bc31-b9f5ef70a2d1",
+      "name": "Bells & Bows",
+      "sku": "3.36 Bells & Bows",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/718437404711922f48beeb1ece59680fb9e75f28.jpg",
+      "frontImage": "catalogue-images/b6e8ed9c92be74eb7c5aec9080f52534e1c00233.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-c5edfb11-c976-4598-aaec-f3853d8ad666",
+      "name": "Bell & Presents",
+      "sku": "3.37 Bell & Presents",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/39e91ffa3a6b121e7887179877527ee5b3d36c9e.jpg",
+      "frontImage": "catalogue-images/42c457598d27131435e83c92775c40399866f2dc.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
