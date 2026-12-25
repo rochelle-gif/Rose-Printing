@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4814a5b5-9852-4215-9207-c215f9944166",
+  "revision": "release-1afe49e3-3cea-4731-8b4f-fb987bcbb972",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8588,6 +8588,30 @@
       "description": "3D Print",
       "image": "catalogue-images/bacfe08d76124957c497b210932ab1cbe682e420.png",
       "frontImage": "catalogue-images/adf3eb4f762e57a2a5ab833acf45cef8e18d00c3.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-008f87d6-5159-4d06-b95f-8e7b1d299e95",
+      "name": "Proe En Sien, Die Here Is Goed",
+      "sku": "122 Proe En Sien, Die Here Is Goed",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christelik"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/efc568101c3622ca85de2766c163937fba22d307.png",
+      "frontImage": "catalogue-images/b5555eff11d60bfe90e614ddff82db9f3efda350.png",
       "backImage": "",
       "active": true,
       "demo": false,
