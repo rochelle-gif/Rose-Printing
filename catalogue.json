@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a962e0a8-5540-4b47-addf-cbc7d56b09a5",
+  "revision": "release-c50b8b53-3169-435f-b5ed-26a4adc25320",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8421,6 +8421,30 @@
       "image": "catalogue-images/93bd57e5877fb43c50f81a603d528ff06ec56de0.png",
       "frontImage": "catalogue-images/d93176f79d49776e6cbb79afdd2868cd4632a773.png",
       "backImage": "catalogue-images/f16457651f69c8a9a07f3692f175e4bd8acdb1a3.png",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-c32da38d-f48a-4b19-bc1f-02b1e548eef7",
+      "name": "Lilo & Stitch",
+      "sku": "6.7 Lilo & Stitch Libbey & Tote Bag",
+      "price": 270,
+      "department": "printing",
+      "collectionId": "gift-packs",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Kids"
+      ],
+      "description": "Including Glass Can Cup, Bamboo Lid, Glass Straw & Canvas Tote Bag",
+      "image": "catalogue-images/98a4ee95b0b79f95a15ae8b1d2f4e7ca8cfb0365.png",
+      "frontImage": "catalogue-images/1545065285944cc3c76e291cf0d88c10ec900ec2.png",
+      "backImage": "catalogue-images/91bbd98ff02aaaa94111d6688b591da5313d85dd.png",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
