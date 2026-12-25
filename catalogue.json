@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d48c794e-e373-456f-9a00-672bc58b29a6",
+  "revision": "release-b6fcada5-cb78-4327-9dff-5155a6f22890",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8246,6 +8246,30 @@
       ],
       "description": "Acrylic Bookmark 3cm x 11.8cm",
       "image": "catalogue-images/7912762f524f525b4a2595ea7a192ea93c45f758.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-a75a40f4-bdbf-4408-bc30-07bac48d245e",
+      "name": "Shallow River",
+      "sku": "9.3 Shallow River",
+      "price": 30,
+      "department": "printing",
+      "collectionId": "bookmarks",
+      "subcategoryId": "acrylic-bookmarks",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Acrylic Bookmark 3cm x 11.8cm",
+      "image": "catalogue-images/4a6c2fc5a2a8def07504c693bfd63dd4916178ad.png",
       "frontImage": "",
       "backImage": "",
       "active": true,
