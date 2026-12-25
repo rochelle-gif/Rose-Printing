@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-bab0b3ff-d822-4280-96ee-da7261517120",
+  "revision": "release-b36bc1c8-c50c-41a1-bb14-841633af59db",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -9494,6 +9494,30 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/35d74ad5df39b444526a2f6032206133fd62d317.jpg",
       "frontImage": "catalogue-images/686d1172ac4bf848dd846e281a169c826f62d137.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-61a20a0d-e76f-490e-b2d8-3181995cc7bc",
+      "name": "Bird & Flower",
+      "sku": "3.20 Bird & Flower",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/d79153664620f83353114d72b310db83033b84a0.jpg",
+      "frontImage": "catalogue-images/371afb5b7ca80810621b5b754fe2acd7dff6b020.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
