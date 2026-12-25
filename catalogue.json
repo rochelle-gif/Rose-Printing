@@ -182,7 +182,7 @@
     },
     {
       "id": "gift-packs",
-      "name": "Gift Set",
+      "name": "Gift Sets",
       "department": "printing",
       "image": "demo:gift-packs",
       "active": true,
@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-2adee91b-004f-40e0-8cdc-f935beaed03c",
+  "revision": "release-15fccb00-cc25-4f10-a4c8-7005e7626737",
   "categories": [
     "Christian",
     "Afrikaans",
