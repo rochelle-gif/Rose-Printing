@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d1b3341a-1b81-44b2-8c1e-ea540f40504d",
+  "revision": "release-d054fdc0-fe1f-449d-a5e8-d3e823a8ecd0",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -810,7 +810,6 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christian",
         "Gifts"
       ],
       "description": "Canvas Tote Bag",
@@ -835,7 +834,6 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christian",
         "Gifts"
       ],
       "description": "Canvas Tote Bag",
@@ -860,8 +858,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christian",
-        "Afrikaans"
+        "Christelik"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/b1374ae68feb483e7ae86e8c785c48ac2fbbcb8a.png",
@@ -885,8 +882,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Book merch",
-        "Gifts"
+        "Book merch"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/543b532d2e38da06aca62c9bc47daccf5f5e0885.png",
@@ -1153,9 +1149,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Gifts",
-        "Women",
-        "Girl"
+        "Gifts"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/99b024565894b05ce5f88ecc0beffd524b396bff.png",
@@ -1179,8 +1173,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Book merch",
-        "Gifts"
+        "Book merch"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/67c206980397880ba87f87a546e06fc1ffa22a8f.png",
@@ -1255,8 +1248,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Book merch",
-        "Gifts"
+        "Book merch"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/7e42d8d582d7004f9f4bb11d2855e5245de1017f.png",
@@ -1307,9 +1299,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Gifts",
-        "Men",
-        "Boy"
+        "Men"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/4c803215e38c6a480555d0e6b3261dd0c556dcee.png",
@@ -1333,8 +1323,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Gifts",
-        "Women"
+        "Book merch"
       ],
       "description": "Canvas Tote Bag",
       "image": "catalogue-images/92b4fe0ca046ac493918661d8b7ea662554474bb.png",
