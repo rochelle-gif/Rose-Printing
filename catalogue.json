@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0967d4fc-2697-4f0d-8487-1d7c9efe6fef",
+  "revision": "release-6cd65ece-5f86-4aec-aeaa-c67381868c6a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -10777,6 +10777,30 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/39e91ffa3a6b121e7887179877527ee5b3d36c9e.jpg",
       "frontImage": "catalogue-images/42c457598d27131435e83c92775c40399866f2dc.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-9dad50cd-c7a8-4172-beca-92a1d2f71cbe",
+      "name": "Candy Cane & Presents",
+      "sku": "3.38 Candy Cane & Presents",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/37468350252ab0d26d09c33179e07bd307c1c98b.jpg",
+      "frontImage": "catalogue-images/e510ce803c6cfb897dae4141ec221ec3a932b3e2.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
