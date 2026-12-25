@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d8c4c290-ceae-44f6-856c-5a6ed71e456f",
+  "revision": "release-a4aa6dcc-9e70-46ee-a017-4c520d14213a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8565,6 +8565,30 @@
       "image": "catalogue-images/06fc5dfb713f0c5123a8d7ad18492901af6740aa.png",
       "frontImage": "catalogue-images/5485bcd209dfdb5c8d5f6d3fe2895138cde59f83.png",
       "backImage": "catalogue-images/913a9adedfa9bde762d1a5c6b32da462fdeb1838.png",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-435c9dff-7d85-4c96-ba74-e68cc2c7ab9e",
+      "name": "Into Farkness Masks Book Nook",
+      "sku": "5.1 Into Farkness Masks Book Nook",
+      "price": 380,
+      "department": "printing",
+      "collectionId": "3d-prints",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "3D Print",
+      "image": "catalogue-images/bacfe08d76124957c497b210932ab1cbe682e420.png",
+      "frontImage": "catalogue-images/adf3eb4f762e57a2a5ab833acf45cef8e18d00c3.png",
+      "backImage": "",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
