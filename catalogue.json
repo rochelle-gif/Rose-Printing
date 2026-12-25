@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-30a4e2ed-0d0c-4f57-9d30-5ba66beb756b",
+  "revision": "release-3191fd1f-c08b-4c47-a545-b7a7752f1132",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8708,6 +8708,30 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/6bf2a6dfaac0a96288309a7c850347f7bd612737.png",
       "frontImage": "catalogue-images/4da93bd2d7971ba89584bba10bdb4f7117e971dc.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-ca42792b-fa75-4931-b5ea-4d96174aa6d4",
+      "name": "My Hart Sing Van Genade",
+      "sku": "127 My Hart Sing Van Genade",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christelik"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/58d83d897498ce4686ab691bcca94c000b8144cf.png",
+      "frontImage": "catalogue-images/614a2b14a20ee775494c31357abbf8885b617863.png",
       "backImage": "",
       "active": true,
       "demo": false,
