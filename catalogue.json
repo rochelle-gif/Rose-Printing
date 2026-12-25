@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-711b8512-5ff2-4851-8c68-b5b22415b3fc",
+  "revision": "release-ee434a12-e2e5-4de5-a3ac-a81dc712f96a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -6761,7 +6761,7 @@
     },
     {
       "id": "p-09b893f7-c100-43b9-b1ed-b3cb53760387",
-      "name": "3 Pairs Disposable Hand Gloves Black",
+      "name": "3 Pairs Disposable Hand Gloves",
       "sku": "",
       "price": 20,
       "department": "nailproduct",
@@ -6772,7 +6772,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "3 Pairs Disposable Hand Gloves Black",
+      "description": "Black",
       "image": "catalogue-images/e9253a4b12e1888cf6b82042d5720a32d031ecde.png",
       "frontImage": "",
       "backImage": "",
@@ -6783,7 +6783,7 @@
     },
     {
       "id": "p-48319a19-1d13-4388-b4f8-69fbda5a5435",
-      "name": "3 Pairs Disposable Hand Gloves Black",
+      "name": "3 Pairs Disposable Hand Gloves",
       "sku": "Disposable Hand Gloves",
       "price": 20,
       "department": "nailproduct",
@@ -6794,7 +6794,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "3 Pairs Disposable Hand Gloves Pink",
+      "description": "Pink",
       "image": "catalogue-images/70993702fc59105823b0654ad7fa5b7ff26ef8fb.png",
       "frontImage": "",
       "backImage": "",
