@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d9ec78ed-b245-44d2-968f-e8e940b422fd",
+  "revision": "release-ee27ce1f-3371-451f-bc01-9a72038c3f78",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -5312,14 +5312,15 @@
     },
     {
       "id": "p-d0bf3eac-c792-426b-9f9b-b710e4f7a692",
-      "name": "Nail Sticker",
+      "name": "3D Nail Sticker",
       "sku": "18",
       "price": 15,
       "department": "nailproduct",
       "collectionId": "nail-products",
       "subcategoryId": "nail-stickers",
       "printType": "",
-      "stock": null,
+      "stickerColour": "White",
+      "stock": 1,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
