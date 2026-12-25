@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e6d7634d-5588-4418-9380-794833906651",
+  "revision": "release-a1aa355a-3d20-4d0f-b035-92dc67135f35",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -10651,7 +10651,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Christmas"
+      ],
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/e6d09036db26e767f4fbbd80c7c82e1a88d01d35.jpg",
       "frontImage": "catalogue-images/ee0a51f456a4fac0932208255f6aa0c682ab4505.jpg",
@@ -10673,7 +10675,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Christmas"
+      ],
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/526303c2966ba0f0e6bf99820ae61f7045bb4102.jpg",
       "frontImage": "catalogue-images/526303c2966ba0f0e6bf99820ae61f7045bb4102.jpg",
@@ -10695,7 +10699,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Christmas"
+      ],
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/e563530b638aeaff4d2a8bdd0a9fbe44813bc80b.jpg",
       "frontImage": "catalogue-images/2cdd2451ad527dbbfe90aa9643a5ce1ecf365e29.jpg",
