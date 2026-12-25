@@ -186,26 +186,7 @@
       "department": "printing",
       "image": "demo:gift-packs",
       "active": true,
-      "subcategories": [
-        {
-          "id": "women",
-          "name": "Women",
-          "image": "demo:sub-giftwomen",
-          "active": true
-        },
-        {
-          "id": "men",
-          "name": "Men",
-          "image": "demo:sub-giftmen",
-          "active": true
-        },
-        {
-          "id": "kids",
-          "name": "Kids",
-          "image": "demo:sub-giftkids",
-          "active": true
-        }
-      ]
+      "subcategories": []
     },
     {
       "id": "kitchenware",
@@ -434,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6def3a58-11f7-452a-a08b-cedf29ad2524",
+  "revision": "release-e731e3f4-317c-4512-8e2c-d8e012e7f203",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8513,25 +8494,11 @@
       "auto": "500ml Frosted Glass Bottle"
     },
     {
-      "id": "d-gift-packs--women",
-      "title": "Gift Pack for Women",
-      "text": "Gift Pack for Women",
-      "link": "gift-packs/women",
-      "auto": "Gift Pack for Women"
-    },
-    {
-      "id": "d-gift-packs--men",
-      "title": "Gift Pack for Men",
-      "text": "Gift Pack for Men",
-      "link": "gift-packs/men",
-      "auto": "Gift Pack for Men"
-    },
-    {
-      "id": "d-gift-packs--kids",
-      "title": "Gift Pack for Kids",
-      "text": "Gift Pack for Kids",
-      "link": "gift-packs/kids",
-      "auto": "Gift Pack for Kids"
+      "id": "d-gift-packs",
+      "title": "Gift Pack",
+      "text": "Gift Pack",
+      "link": "gift-packs",
+      "auto": "Gift Pack"
     },
     {
       "id": "d-kitchenware",
