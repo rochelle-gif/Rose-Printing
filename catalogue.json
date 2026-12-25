@@ -45,7 +45,7 @@
       "subcategories": [
         {
           "id": "acrylic-bookmarks",
-          "name": "Acrylic Bookmarks",
+          "name": "Acrylic Bookmarks with Tassel",
           "image": "demo:2",
           "active": true
         },
@@ -322,6 +322,12 @@
           "active": true
         },
         {
+          "id": "nail-patting-gel",
+          "name": "Patting Gel & Accessories",
+          "image": "demo:sub-nail-patting-gel",
+          "active": true
+        },
+        {
           "id": "nail-tips",
           "name": "Tips",
           "image": "demo:sub-nail-tips",
@@ -395,7 +401,7 @@
         },
         {
           "id": "nail-foils-sponges",
-          "name": "Foils & Sponges",
+          "name": "Foils",
           "image": "demo:sub-nail-foils-sponges",
           "active": true
         },
@@ -415,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6adc776a-08b3-4f3e-8331-42483e32be17",
+  "revision": "release-6e9b6a79-8952-4b2c-850d-2fddae6bd4cf",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -433,6 +439,15 @@
     "Teacher",
     "Christelik"
   ],
+  "printTypes": [
+    "UV Printed Wrap",
+    "UV Printed Sticker",
+    "UV Printed",
+    "DTF Printed",
+    "UV & DTF Printed",
+    "Sublimation Printed"
+  ],
+  "updates": 1,
   "pausedFilters": [],
   "products": [
     {
@@ -2396,7 +2411,7 @@
         {
           "id": "v-42f25e5e-6312-4b42-8f43-9b5196860597",
           "name": "Grandpa Fishing",
-          "sku": "4.24",
+          "sku": "5.24",
           "color": "",
           "price": 40,
           "image": "catalogue-images/223101a9d85f960a2981db61bc334f5c5adb0230.png",
@@ -8194,7 +8209,7 @@
       "department": "printing",
       "collectionId": "bookmarks",
       "subcategoryId": "acrylic-bookmarks",
-      "printType": "UV Printed",
+      "printType": "UV Printed Sticker",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8218,7 +8233,7 @@
       "department": "printing",
       "collectionId": "bookmarks",
       "subcategoryId": "acrylic-bookmarks",
-      "printType": "UV Printed",
+      "printType": "UV Printed Sticker",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8242,7 +8257,7 @@
       "department": "printing",
       "collectionId": "bookmarks",
       "subcategoryId": "acrylic-bookmarks",
-      "printType": "UV Printed",
+      "printType": "UV Printed Sticker",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8266,7 +8281,7 @@
       "department": "printing",
       "collectionId": "bookmarks",
       "subcategoryId": "acrylic-bookmarks",
-      "printType": "UV Printed",
+      "printType": "UV Printed Sticker",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8290,7 +8305,7 @@
       "department": "printing",
       "collectionId": "bookmarks",
       "subcategoryId": "acrylic-bookmarks",
-      "printType": "UV Printed",
+      "printType": "UV Printed Sticker",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8314,7 +8329,7 @@
       "department": "printing",
       "collectionId": "bookmarks",
       "subcategoryId": "acrylic-bookmarks",
-      "printType": "UV Printed",
+      "printType": "UV Printed Sticker",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8338,7 +8353,7 @@
       "department": "printing",
       "collectionId": "bookmarks",
       "subcategoryId": "acrylic-bookmarks",
-      "printType": "UV Printed",
+      "printType": "UV Printed Sticker",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8362,7 +8377,7 @@
       "department": "printing",
       "collectionId": "gift-packs",
       "subcategoryId": "",
-      "printType": "",
+      "printType": "UV & DTF Printed",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8386,7 +8401,7 @@
       "department": "printing",
       "collectionId": "gift-packs",
       "subcategoryId": "",
-      "printType": "",
+      "printType": "UV & DTF Printed",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8410,7 +8425,7 @@
       "department": "printing",
       "collectionId": "gift-packs",
       "subcategoryId": "",
-      "printType": "",
+      "printType": "UV & DTF Printed",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8434,7 +8449,7 @@
       "department": "printing",
       "collectionId": "gift-packs",
       "subcategoryId": "",
-      "printType": "",
+      "printType": "UV & DTF Printed",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8458,7 +8473,7 @@
       "department": "printing",
       "collectionId": "gift-packs",
       "subcategoryId": "",
-      "printType": "",
+      "printType": "UV & DTF Printed",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8482,7 +8497,7 @@
       "department": "printing",
       "collectionId": "gift-packs",
       "subcategoryId": "",
-      "printType": "",
+      "printType": "UV & DTF Printed",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8506,7 +8521,7 @@
       "department": "printing",
       "collectionId": "gift-packs",
       "subcategoryId": "",
-      "printType": "",
+      "printType": "UV & DTF Printed",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8530,7 +8545,7 @@
       "department": "printing",
       "collectionId": "gift-packs",
       "subcategoryId": "",
-      "printType": "",
+      "printType": "UV & DTF Printed",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8554,7 +8569,7 @@
       "department": "printing",
       "collectionId": "gift-packs",
       "subcategoryId": "",
-      "printType": "",
+      "printType": "UV & DTF Printed",
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
@@ -8822,10 +8837,10 @@
     },
     {
       "id": "d-bookmarks--acrylic-bookmarks",
-      "title": "Acrylic Bookmark",
+      "title": "Acrylic Bookmarks with Tassel",
       "text": "3cm x 12cm",
       "link": "bookmarks/acrylic-bookmarks",
-      "auto": "Acrylic Bookmark"
+      "auto": "Acrylic Bookmarks with Tassel"
     },
     {
       "id": "d-bookmarks--magnetic-bookmarks",
@@ -9045,6 +9060,13 @@
       "auto": "UV Gel"
     },
     {
+      "id": "d-nail-products--nail-patting-gel",
+      "title": "Patting Gel & Accessories",
+      "text": "Patting Gel & Accessories",
+      "link": "nail-products/nail-patting-gel",
+      "auto": "Patting Gel & Accessories"
+    },
+    {
       "id": "d-nail-products--nail-tips",
       "title": "Tip",
       "text": "Tip",
@@ -9131,10 +9153,10 @@
     },
     {
       "id": "d-nail-products--nail-foils-sponges",
-      "title": "Foil & Sponge",
-      "text": "Foil & Sponge",
+      "title": "Foil",
+      "text": "Foil",
       "link": "nail-products/nail-foils-sponges",
-      "auto": "Foil & Sponge"
+      "auto": "Foil"
     },
     {
       "id": "d-nail-products--nail-hygiene-disposables",
