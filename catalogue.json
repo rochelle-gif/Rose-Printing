@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-25188115-ce88-4fed-98ef-c09e612caba3",
+  "revision": "release-73f0bf11-6614-496c-a8b2-33a891f70e30",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -7873,6 +7873,73 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-8190c41c-2442-4ebf-98eb-63d15264fecc",
+      "name": "Buffer",
+      "sku": "",
+      "price": 10,
+      "department": "nailproduct",
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-files-buffers",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "File & Buffer",
+      "image": "catalogue-images/0c8c1d271fc839cc54fcb602ade9e8f69e39c47f.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-d95d793e-e59b-4211-b63a-3bf454e8b600",
+          "name": "Buffer Yellow",
+          "sku": "Buffer Yellow",
+          "color": "#e6c103",
+          "price": 10,
+          "image": "catalogue-images/78d94f2ab5afac167feaed0aa9923d02cc8c36d5.png",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-43836a08-1e5c-4c72-98df-6177df8140bd",
+          "name": "Buffer Pink",
+          "sku": "Buffer Pink",
+          "color": "#fa9bd6",
+          "price": 10,
+          "image": "catalogue-images/e834bebd1673a8c7bf945c2b5b71f6efad9691b6.png",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-a78dc73f-6d37-4848-bc72-dd828128a171",
+          "name": "Buffer Purple",
+          "sku": "Buffer Purple",
+          "color": "#b899f3",
+          "price": 10,
+          "image": "catalogue-images/06fdd325bcb79c8637676390fbd8f142b9fe2ca3.png",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-80be8947-2b4b-4cef-ae7e-60eed18610f7",
+          "name": "Buffer Orange",
+          "sku": "Buffer Orange",
+          "color": "#f78f69",
+          "price": 10,
+          "image": "catalogue-images/de5968fb34b6f8edf718084e140d63029330854a.png",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
