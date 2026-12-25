@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-c3063482-f385-43a5-b428-bebd387a274a",
+  "revision": "release-efc0bd8e-0124-44ae-ae5c-116b455c4062",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8232,7 +8232,7 @@
     {
       "id": "p-69256eff-34c3-4b39-a540-3fe63af22d2b",
       "name": "ACOTAR",
-      "sku": "9.2 Velaris",
+      "sku": "9.2 ACOTAR",
       "price": 30,
       "department": "printing",
       "collectionId": "bookmarks",
@@ -8279,8 +8279,8 @@
     },
     {
       "id": "p-8e13837f-7cbc-445d-9e2e-73f82d35cd72",
-      "name": "1",
-      "sku": "9.4",
+      "name": "Little Stranger",
+      "sku": "9.4 Little Stranger",
       "price": 30,
       "department": "printing",
       "collectionId": "bookmarks",
@@ -8318,6 +8318,54 @@
       ],
       "description": "Acrylic Bookmark",
       "image": "catalogue-images/b5c9726fa18b27da6cc1a9d41a07070bbbb628be.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-11e38619-a20c-42ec-9215-e864e93e2736",
+      "name": "Haunting Adeline",
+      "sku": "9.6 Haunting Adeline",
+      "price": 30,
+      "department": "printing",
+      "collectionId": "bookmarks",
+      "subcategoryId": "acrylic-bookmarks",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Acrylic Bookmark 3cm x 11.8cm",
+      "image": "catalogue-images/f4f21726966d5bb36f7038515559595986810612.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-c7a127e1-66c1-4ac3-bebd-3b1ddfaa87f4",
+      "name": "Masked Men",
+      "sku": "9.7 Masked Men",
+      "price": 30,
+      "department": "printing",
+      "collectionId": "bookmarks",
+      "subcategoryId": "acrylic-bookmarks",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Acrylic Bookmark 3cm x 11.8cm",
+      "image": "catalogue-images/4f4b8d04bcac16f83d9f3907bd65db47c1f0803d.png",
       "frontImage": "",
       "backImage": "",
       "active": true,
