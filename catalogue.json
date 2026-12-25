@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ee907e47-a937-46f1-b79c-ecf8acf776c5",
+  "revision": "release-06746d8c-b0b2-4ac2-9cd2-cd5fba582df5",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8756,6 +8756,30 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/4c2eb799ae742c134901a9e44724802550e95619.png",
       "frontImage": "catalogue-images/872a16404c99e62e08c6f9683cd6516f9007c535.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-1476b3df-2a77-4b02-adcc-e341d8ab8651",
+      "name": "Geloof Bo Bekommernis",
+      "sku": "129 Geloof Bo Bekommernis",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christelik"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/0737cf179fd1d226f9565b77f7c0e339e2b6ad83.png",
+      "frontImage": "catalogue-images/d121585c58e1358abbe841b772d1663b4e37b160.png",
       "backImage": "",
       "active": true,
       "demo": false,
