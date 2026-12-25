@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b36bc1c8-c50c-41a1-bb14-841633af59db",
+  "revision": "release-249ba5be-7562-4cf6-a60b-c4619324cdf0",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -9518,6 +9518,54 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/d79153664620f83353114d72b310db83033b84a0.jpg",
       "frontImage": "catalogue-images/371afb5b7ca80810621b5b754fe2acd7dff6b020.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-9747de45-3459-4a00-893e-09eb92aa45af",
+      "name": "You Deserve Something Lovely",
+      "sku": "3.21 You Deserve Something Lovely",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "English"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/3547a937021b1566f8e29b717ff44e735c799326.jpg",
+      "frontImage": "catalogue-images/d8ff478b38392587fd6043ddba416659c5ebbd13.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-a4e2e32a-c7c0-45a6-9164-61a5f574b869",
+      "name": "Chosen Especially For You",
+      "sku": "3.22 Chosen Especially For You",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "English"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/fb5f1fa71c0a681278a49d5062015cf5164305c2.jpg",
+      "frontImage": "catalogue-images/4e42ac452bc9b657cb17d3a045f35d3d7c21adce.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
