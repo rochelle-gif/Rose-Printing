@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e3f75e65-f932-45ca-8158-172353e94ef1",
+  "revision": "release-0e8ec5c0-3d82-48e4-9494-15574ed4e145",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -6953,6 +6953,73 @@
           "color": "#e5b3e1",
           "price": 20,
           "image": "catalogue-images/f47ebbb80a5310de4e2dfd1585f1d89be1c6c688.png",
+          "images": [],
+          "stock": 3,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-24f01016-60e8-4fee-84ca-ba294c43bb2e",
+      "name": "Tweezer",
+      "sku": "",
+      "price": 30,
+      "department": "nailproduct",
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-tools",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Tool",
+      "image": "catalogue-images/5b7a2fbc940bc66af7875b7337d814c99b7e2092.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-391a1927-55bd-4be0-a2e8-b5b516bdffe8",
+          "name": "Tweezer 1",
+          "sku": "Tweezer 1",
+          "color": "",
+          "price": 30,
+          "image": "catalogue-images/8c93e02a807f988ce81051cedce8bc90d6686e14.png",
+          "images": [],
+          "stock": 3,
+          "active": true
+        },
+        {
+          "id": "v-2fe5ab35-45e2-42c6-8e1a-1f823031889c",
+          "name": "Tweezer 2",
+          "sku": "Tweezer 2",
+          "color": "",
+          "price": 30,
+          "image": "catalogue-images/a77c01a1c86791ef6c9d32501e9312aee3998273.png",
+          "images": [],
+          "stock": 3,
+          "active": true
+        },
+        {
+          "id": "v-98848499-9dcf-44cc-b33d-3ac5e7c159f6",
+          "name": "Tweezer 3",
+          "sku": "Tweezer 3",
+          "color": "",
+          "price": 30,
+          "image": "catalogue-images/fae69c6e430048ba93234875282c8f1863d8cd4a.png",
+          "images": [],
+          "stock": 3,
+          "active": true
+        },
+        {
+          "id": "v-578c7120-ecb1-46c8-b541-18864f369300",
+          "name": "Tweezer 4",
+          "sku": "Tweezer 4",
+          "color": "",
+          "price": 30,
+          "image": "catalogue-images/e37c95c0298f5a0778d3ffff9c3c70cc04158679.png",
           "images": [],
           "stock": 3,
           "active": true
