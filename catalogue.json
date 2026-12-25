@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d5fe46ee-1264-4ed5-bb50-d8f1ffe3b23b",
+  "revision": "release-922d8a19-48de-450d-8eb2-40287ced3fed",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -9638,6 +9638,54 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/aa3b92d326d73b53e6c02d99abc32548ff25bc42.jpg",
       "frontImage": "catalogue-images/f5a6a8f2ab5c3b9bd70ef0d3c97c263abda9b91e.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-d984fc21-e059-4842-9823-7449785dde66",
+      "name": "Mushroom",
+      "sku": "3.26 Mushroom",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/d27bec52374c428fe3bcdce65b821d4090645241.jpg",
+      "frontImage": "catalogue-images/60243b1fcdac332cdc8380745daac9aaa27e7ba2.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-20670227-cc67-48d2-84e2-224c4ca8b6bd",
+      "name": "Hope Love Faith",
+      "sku": "3.28 Hope Love Faith",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/d4adc4846970ba76bb0672dcdd3645fb6828601d.jpg",
+      "frontImage": "catalogue-images/2b67a077264ca57479debf9fb088d5186f1215da.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
