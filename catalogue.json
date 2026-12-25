@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4ed4e51e-b614-468a-8346-f7784b8758b6",
+  "revision": "release-5ae1a2ad-6df6-4e66-8317-95d24483c50d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -10849,6 +10849,54 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/43b6c8b2dfdeeab0b537ee78a067e503e53829d1.jpg",
       "frontImage": "catalogue-images/1f1848579c6b8f10894691a46891d972d6220885.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-6010bf57-90cc-4f74-9830-0cd56d0fe3e6",
+      "name": "Presents",
+      "sku": "4.41 Presents",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/8420fb7ba8043a408fb3293d5d9652d24fbfef26.jpg",
+      "frontImage": "catalogue-images/850f565a1c7c2d7694534b142b77ceedf6dd4232.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-01ad762a-f725-462b-aee3-7ee96f08b85a",
+      "name": "Christmas Father & Tree",
+      "sku": "3.42 Christmas Father & Tree",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/f106a2229f38b96707ee134737d9f7cce0f5927f.jpg",
+      "frontImage": "catalogue-images/0927a540b5c7b9b8f3e422538510d31d0ce7a961.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
