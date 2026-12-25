@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-38042d24-e7fc-4a20-9433-d020e3869dbf",
+  "revision": "release-194d2242-fe8f-46d0-8b10-aa7f1e422f00",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -7257,6 +7257,50 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-45a5a928-b7ff-4790-89fa-b3e09cbb6be0",
+      "name": "Brush Set White",
+      "sku": "Brush Set 3 Piece",
+      "price": 30,
+      "department": "nailproduct",
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-brushes",
+      "printType": "",
+      "stock": 2,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "3 Piece",
+      "image": "catalogue-images/faefc70960caa6ded72978b9eb86ccbfb6dfd915.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-125ef77d-ba51-431c-b478-744d0c1af857",
+      "name": "Brush Set Pink",
+      "sku": "Brush Set Pink 3 Piece",
+      "price": 30,
+      "department": "nailproduct",
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-brushes",
+      "printType": "",
+      "stock": 2,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "3 Piece",
+      "image": "catalogue-images/333083ff793a79aa112c653b9fe40d34aa6790a5.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
