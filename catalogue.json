@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-922d8a19-48de-450d-8eb2-40287ced3fed",
+  "revision": "release-6a9cbb04-ccc4-4257-8e6e-b0964c1c4311",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -9686,6 +9686,30 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/d4adc4846970ba76bb0672dcdd3645fb6828601d.jpg",
       "frontImage": "catalogue-images/2b67a077264ca57479debf9fb088d5186f1215da.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-a1ec1366-56cb-473b-9528-a2d68805bfc6",
+      "name": "Protea & Cross",
+      "sku": "3.29 Protea & Cross",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/cef430cd67d6af566802de00d18ddb264c1b154d.jpg",
+      "frontImage": "catalogue-images/c0c62b5dfc9bf30fba7df933b424c1e24938a1db.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
