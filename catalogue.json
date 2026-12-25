@@ -41,7 +41,7 @@
       "name": "Bookmarks",
       "department": "printing",
       "image": "demo:2",
-      "active": true,
+      "active": false,
       "subcategories": [
         {
           "id": "acrylic-bookmarks",
@@ -62,7 +62,7 @@
       "name": "Book Accessories",
       "department": "printing",
       "image": "demo:book-accessories",
-      "active": true,
+      "active": false,
       "subcategories": [
         {
           "id": "booksleeves",
@@ -95,19 +95,19 @@
           "id": "skinny-15oz",
           "name": "15oz Stainless Steel Skinny Tumblers",
           "image": "demo:sub-skinny15",
-          "active": true
+          "active": false
         },
         {
           "id": "wine-12oz",
           "name": "12oz Stainless Steel Wine Tumblers",
           "image": "demo:sub-wine12",
-          "active": true
+          "active": false
         },
         {
           "id": "baby-jack-30oz",
           "name": "30oz Stainless Steel Baby Jack Stanley Dube",
           "image": "demo:sub-stanley30",
-          "active": true
+          "active": false
         }
       ]
     },
@@ -116,7 +116,7 @@
       "name": "Mugs",
       "department": "printing",
       "image": "demo:mug",
-      "active": true,
+      "active": false,
       "subcategories": [
         {
           "id": "frosted-glass-mugs",
@@ -143,7 +143,7 @@
       "name": "Apparel",
       "department": "printing",
       "image": "demo:apparel",
-      "active": true,
+      "active": false,
       "subcategories": [
         {
           "id": "t-shirts",
@@ -164,7 +164,7 @@
       "name": "Water Bottles",
       "department": "printing",
       "image": "demo:water-bottles",
-      "active": true,
+      "active": false,
       "subcategories": [
         {
           "id": "aluminium-750ml",
@@ -185,7 +185,7 @@
       "name": "Gift Packs",
       "department": "printing",
       "image": "demo:gift-packs",
-      "active": true,
+      "active": false,
       "subcategories": [
         {
           "id": "women",
@@ -212,7 +212,7 @@
       "name": "Kitchenware",
       "department": "printing",
       "image": "demo:kitchenware",
-      "active": true,
+      "active": false,
       "subcategories": []
     },
     {
@@ -220,7 +220,7 @@
       "name": "Baby",
       "department": "printing",
       "image": "demo:baby",
-      "active": true,
+      "active": false,
       "subcategories": [
         {
           "id": "polyester-dummy-clips",
@@ -259,7 +259,7 @@
       "name": "Key Chains",
       "department": "printing",
       "image": "demo:key-chains",
-      "active": true,
+      "active": false,
       "subcategories": []
     },
     {
@@ -267,7 +267,7 @@
       "name": "Stationery",
       "department": "printing",
       "image": "demo:stationery",
-      "active": true,
+      "active": false,
       "subcategories": [
         {
           "id": "mousepads",
@@ -300,7 +300,7 @@
       "name": "Button Pins",
       "department": "printing",
       "image": "demo:button-pins",
-      "active": true,
+      "active": false,
       "subcategories": []
     },
     {
@@ -308,7 +308,7 @@
       "name": "3D Prints",
       "department": "printing",
       "image": "demo:3d-prints",
-      "active": true,
+      "active": false,
       "subcategories": []
     },
     {
@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9c50bffd-5333-429b-9bec-6479cae4dc43",
+  "revision": "release-6af5ed3d-be8d-47c5-89fa-ad5a44ca530e",
   "categories": [
     "Christian",
     "Afrikaans",
