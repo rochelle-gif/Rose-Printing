@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-eaac27db-194e-44be-9d06-a5a7015ae82f",
+  "revision": "release-c098ad68-48e6-4eb2-a849-51292cccdce3",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -7437,7 +7437,7 @@
     {
       "id": "p-4bb83119-5b94-4b51-a76e-01838fcc5147",
       "name": "One Piece Nail Stand",
-      "sku": "One Piece Nail Stand Foil",
+      "sku": "One Piece Nail Stand Holographic",
       "price": 50,
       "department": "nailproduct",
       "collectionId": "nail-products",
@@ -7447,7 +7447,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "Foil",
+      "description": "Holographic",
       "image": "catalogue-images/1771826a797161abfbd7beb20015c743ec3dc1b3.png",
       "frontImage": "",
       "backImage": "",
