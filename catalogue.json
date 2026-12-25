@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-20529757-fb6d-4f11-a5a3-5167a3097f4f",
+  "revision": "release-a5c64d13-e653-4230-ba61-e893df31f26e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8445,6 +8445,30 @@
       "image": "catalogue-images/98a4ee95b0b79f95a15ae8b1d2f4e7ca8cfb0365.png",
       "frontImage": "catalogue-images/1545065285944cc3c76e291cf0d88c10ec900ec2.png",
       "backImage": "catalogue-images/91bbd98ff02aaaa94111d6688b591da5313d85dd.png",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-74e65e8a-3653-42ac-852c-c4762055b476",
+      "name": "Haunting Adeline",
+      "sku": "6.5 Haunting Adeline Libbey & Tote",
+      "price": 270,
+      "department": "printing",
+      "collectionId": "gift-packs",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Including Glass Can Cup, Bamboo Lid, Glass Straw & Canvas Tote Bag",
+      "image": "catalogue-images/f4f8618a0452ec56b651a32bea62e2f15dde9fdc.png",
+      "frontImage": "catalogue-images/d824f097d33fdfbdea49cd7f1cf22d44880fbf33.png",
+      "backImage": "catalogue-images/3afb3207c8549f76f5a104d44321d8069e87b215.png",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
