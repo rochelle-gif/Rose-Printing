@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-3191fd1f-c08b-4c47-a545-b7a7752f1132",
+  "revision": "release-dfe0311b-9a33-48fd-8f2f-99a1869d0368",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8732,6 +8732,30 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/58d83d897498ce4686ab691bcca94c000b8144cf.png",
       "frontImage": "catalogue-images/614a2b14a20ee775494c31357abbf8885b617863.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-a9ca8c45-f842-46dd-a8ae-c9e4b023e67d",
+      "name": "Onder Sy Vlerke Is Ek Veilig",
+      "sku": "128 Onder Sy Vlerke Is Ek Veilig",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christelik"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/4c2eb799ae742c134901a9e44724802550e95619.png",
+      "frontImage": "catalogue-images/872a16404c99e62e08c6f9683cd6516f9007c535.png",
       "backImage": "",
       "active": true,
       "demo": false,
