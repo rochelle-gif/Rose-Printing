@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-5a030331-d794-4e13-95b0-86fc4757088f",
+  "revision": "release-d48c794e-e373-456f-9a00-672bc58b29a6",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8217,9 +8217,35 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Christmas"
+      ],
       "description": "Acrylic Bookmark 3cm x 11,8cm",
       "image": "catalogue-images/fd6666710f4f973ba3233a0e7660c24a1bd55074.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-69256eff-34c3-4b39-a540-3fe63af22d2b",
+      "name": "Valaris",
+      "sku": "9.2 Velaris",
+      "price": 30,
+      "department": "printing",
+      "collectionId": "bookmarks",
+      "subcategoryId": "acrylic-bookmarks",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Acrylic Bookmark 3cm x 11.8cm",
+      "image": "catalogue-images/7912762f524f525b4a2595ea7a192ea93c45f758.png",
       "frontImage": "",
       "backImage": "",
       "active": true,
