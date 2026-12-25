@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-50ac1500-5ad3-4854-b021-b21a9c596977",
+  "revision": "release-570281ad-376a-472b-87ae-e36f2d66b734",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8405,7 +8405,7 @@
     {
       "id": "p-901122a1-9c71-45c5-ad6d-62187605a45d",
       "name": "Lilo & Stitch",
-      "sku": "6.6 Lilo & Stitch Pink",
+      "sku": "6.7 Lilo & Stitch Pink",
       "price": 270,
       "department": "printing",
       "collectionId": "gift-packs",
