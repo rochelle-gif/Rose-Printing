@@ -182,7 +182,7 @@
     },
     {
       "id": "gift-packs",
-      "name": "Gift Packs",
+      "name": "Gift Set",
       "department": "printing",
       "image": "demo:gift-packs",
       "active": true,
@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e731e3f4-317c-4512-8e2c-d8e012e7f203",
+  "revision": "release-47706ea0-43de-4a6e-bd52-d7ce0eb4f059",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8495,10 +8495,10 @@
     },
     {
       "id": "d-gift-packs",
-      "title": "Gift Pack",
-      "text": "Gift Pack",
+      "title": "Gift Set",
+      "text": "Gift Set",
       "link": "gift-packs",
-      "auto": "Gift Pack"
+      "auto": "Gift Set"
     },
     {
       "id": "d-kitchenware",
