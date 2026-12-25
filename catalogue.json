@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a1aa355a-3d20-4d0f-b035-92dc67135f35",
+  "revision": "release-4577273b-3cb4-498b-ab24-2cb6d2457c3f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -10705,6 +10705,30 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/e563530b638aeaff4d2a8bdd0a9fbe44813bc80b.jpg",
       "frontImage": "catalogue-images/2cdd2451ad527dbbfe90aa9643a5ce1ecf365e29.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-83bbf7b9-db1a-4b28-b787-a568eb09a6d1",
+      "name": "Christmas Father",
+      "sku": "3.35 Christmas Father",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/b7238441628468c01e3bdce5d6e06ad4ab02403c.jpg",
+      "frontImage": "catalogue-images/5c74ee7c657d6306ba90a3bfc103673654a5d011.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
