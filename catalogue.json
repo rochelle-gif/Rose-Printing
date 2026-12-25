@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a4299b14-5f1f-437b-ac06-d85cc5954a31",
+  "revision": "release-7759024e-ad33-4e61-be3d-6f2719c9c811",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -6762,7 +6762,7 @@
     {
       "id": "p-09b893f7-c100-43b9-b1ed-b3cb53760387",
       "name": "3 Pairs Disposable Hand Gloves",
-      "sku": "",
+      "sku": "Disposable Hand Gloves",
       "price": 20,
       "department": "nailproduct",
       "collectionId": "nail-products",
