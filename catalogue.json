@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d5b3e68f-4e88-4e5f-8a8f-5b06d199c7c5",
+  "revision": "release-9a901073-ae32-4095-b686-11c24601317f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -6805,7 +6805,7 @@
     },
     {
       "id": "p-1293a554-a396-4f5c-8298-5a9e5c479a85",
-      "name": "20 Pieces Lint Free Wipes",
+      "name": "Lint Free Wipes",
       "sku": "",
       "price": 5,
       "department": "nailproduct",
@@ -6816,7 +6816,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "Hygiene & Disposable",
+      "description": "20 Pieces",
       "image": "catalogue-images/ca87457732da02990e17a612b65b028e98aa6281.png",
       "frontImage": "",
       "backImage": "",
