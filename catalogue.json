@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-dcb7fd25-8aec-4572-ac3b-64e8095a60fc",
+  "revision": "release-67279816-8c94-4d22-a4b8-45db8e5b5d34",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -6869,6 +6869,28 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-2f22fe96-e954-4c10-a1ae-4caac41ffebc",
+      "name": "10 Piece Alcohol Pads",
+      "sku": "",
+      "price": 10,
+      "department": "nailproduct",
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-hygiene-disposables",
+      "printType": "",
+      "stock": 17,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "10 Piece Alcohol Pads",
+      "image": "catalogue-images/1dc41204a3d2e4196fffaa6f58f7e9312b8f78eb.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
