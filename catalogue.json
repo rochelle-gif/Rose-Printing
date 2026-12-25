@@ -185,7 +185,7 @@
       "name": "Gift Packs",
       "department": "printing",
       "image": "demo:gift-packs",
-      "active": false,
+      "active": true,
       "subcategories": [
         {
           "id": "women",
@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-cce60c49-7177-4ba3-8fc1-b5ce48020c97",
+  "revision": "release-6def3a58-11f7-452a-a08b-cedf29ad2524",
   "categories": [
     "Christian",
     "Afrikaans",
