@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a29c591d-d0f0-49f0-88ce-49d9839c81c7",
+  "revision": "release-bab0b3ff-d822-4280-96ee-da7261517120",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -9470,6 +9470,30 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/9e55bc9589e2f4aee8e36835f49383b928267c8f.jpg",
       "frontImage": "catalogue-images/a056cbcf663650f736ddae069b96fc7fa5405764.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-676f0209-96d3-4687-9185-4606c47a2d3a",
+      "name": "The Grinch",
+      "sku": "3.19 The Grinch",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/35d74ad5df39b444526a2f6032206133fd62d317.jpg",
+      "frontImage": "catalogue-images/686d1172ac4bf848dd846e281a169c826f62d137.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
