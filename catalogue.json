@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-86228fd6-12b0-4d55-9ae3-f3da18ffce76",
+  "revision": "release-d8cc76f1-f32c-445a-a85a-a62912fb3b3a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8684,6 +8684,30 @@
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/8ffb6d86f35c301d8f8ae92481077f9bf18e4f7b.png",
       "frontImage": "catalogue-images/d862ecc1ab5c9b0ecb9baffcab73c1aae58d7ecf.png",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-3d306f52-8406-400a-9734-e44a668a5e67",
+      "name": "Red Hearts",
+      "sku": "126 Red Hearts",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "",
+      "printType": "UV Printed Wrap",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Valentines"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/6bf2a6dfaac0a96288309a7c850347f7bd612737.png",
+      "frontImage": "catalogue-images/4da93bd2d7971ba89584bba10bdb4f7117e971dc.png",
       "backImage": "",
       "active": true,
       "demo": false,
