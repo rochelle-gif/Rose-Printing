@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-7422355e-a978-494f-bc21-0dcc7d7afc3e",
+  "revision": "release-dcb7fd25-8aec-4572-ac3b-64e8095a60fc",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -6802,6 +6802,73 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-1293a554-a396-4f5c-8298-5a9e5c479a85",
+      "name": "20 Pieces Lint Free Wipes",
+      "sku": "",
+      "price": 5,
+      "department": "nailproduct",
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-hygiene-disposables",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Hygiene & Disposable",
+      "image": "catalogue-images/ca87457732da02990e17a612b65b028e98aa6281.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-26c39cfe-19d8-42bf-a19f-0ac688899ed7",
+          "name": "White",
+          "sku": "White",
+          "color": "#f7f7fb",
+          "price": 5,
+          "image": "catalogue-images/82a28ebdabd79a31649db266f7b14d0c664788c6.png",
+          "images": [],
+          "stock": 4,
+          "active": true
+        },
+        {
+          "id": "v-7b81cdfa-528f-4d18-ba14-3a1603b0ccec",
+          "name": "Light Pink",
+          "sku": "L/Pink",
+          "color": "#f6d3dd",
+          "price": 20,
+          "image": "catalogue-images/f70ceaba1ec3d712a78ee05e073f541bf49e49c9.png",
+          "images": [],
+          "stock": 6,
+          "active": true
+        },
+        {
+          "id": "v-ed03e5ab-f11e-4af6-9c48-00f29b35c179",
+          "name": "Dark Pink",
+          "sku": "D/Pink",
+          "color": "#cd537c",
+          "price": 5,
+          "image": "catalogue-images/e7c26cb3ceab5702c0c44c57dbf0fd7e394d70ef.png",
+          "images": [],
+          "stock": 8,
+          "active": true
+        },
+        {
+          "id": "v-c48873f2-19f0-451b-bd16-542e6a0857d2",
+          "name": "Black",
+          "sku": "Black",
+          "color": "#0f0e13",
+          "price": 5,
+          "image": "catalogue-images/7940d89cc2075567d48ea152c9e113a1db181b9e.png",
+          "images": [],
+          "stock": 10,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
