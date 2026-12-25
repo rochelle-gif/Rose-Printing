@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e01133d0-1801-400b-ac91-8e242163ace5",
+  "revision": "release-a1eb2400-fdd8-4bef-a969-42aca1b96de0",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -9590,6 +9590,30 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/e44239b7b0a0c3407a17fece6ccd01c74fca26d4.jpg",
       "frontImage": "catalogue-images/217ad57864f51d73514791764a0f7dea0cdb9619.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-5c077d6a-b075-41ab-b00c-f211e27851e8",
+      "name": "'n Bietjie Bederf Net Vir Jou",
+      "sku": "3.24 'n Bietjie Bederf Net Vir Jou",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/b52947c2de9355c774b38e4355a031b15aa72277.jpg",
+      "frontImage": "catalogue-images/3c4592997df92a624aed951985bf95143de6fc9d.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
