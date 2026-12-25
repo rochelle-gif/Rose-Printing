@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f5cd360e-db03-40c6-b946-dc7d1992a3e9",
+  "revision": "release-4ed4e51e-b614-468a-8346-f7784b8758b6",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -10825,6 +10825,30 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/b1c597253180abcba6fa724b23890ff10e8bd7ef.jpg",
       "frontImage": "catalogue-images/b1c597253180abcba6fa724b23890ff10e8bd7ef.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-56b1881b-1731-41bf-a491-1337acc99d4e",
+      "name": "Bell & Presents",
+      "sku": "3.40 Bell & Presents",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/43b6c8b2dfdeeab0b537ee78a067e503e53829d1.jpg",
+      "frontImage": "catalogue-images/1f1848579c6b8f10894691a46891d972d6220885.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
