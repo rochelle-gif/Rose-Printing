@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-47706ea0-43de-4a6e-bd52-d7ce0eb4f059",
+  "revision": "release-2adee91b-004f-40e0-8cdc-f935beaed03c",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8349,6 +8349,30 @@
       "image": "catalogue-images/4f4b8d04bcac16f83d9f3907bd65db47c1f0803d.png",
       "frontImage": "",
       "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-5a21fe6f-5168-4acb-a7bb-c8acb8d487ac",
+      "name": "ACOTAR",
+      "sku": "6.9 ACOTAR LIbbey & Tote Bag",
+      "price": 270,
+      "department": "printing",
+      "collectionId": "gift-packs",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Including -  Glass Can Cup, Bamboo Lid, Glass Straw, Canvas Tote Bag",
+      "image": "catalogue-images/c18ff3fd84c1f01e1715cf27cb8ad32060e65411.png",
+      "frontImage": "catalogue-images/a177413a57b2f528a63889e7961df13e4bb08219.png",
+      "backImage": "catalogue-images/c29f3e0196f84e49a2161b9347b35853deda333a.png",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
