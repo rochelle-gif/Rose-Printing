@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-249ba5be-7562-4cf6-a60b-c4619324cdf0",
+  "revision": "release-e01133d0-1801-400b-ac91-8e242163ace5",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -9566,6 +9566,30 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/fb5f1fa71c0a681278a49d5062015cf5164305c2.jpg",
       "frontImage": "catalogue-images/4e42ac452bc9b657cb17d3a045f35d3d7c21adce.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-8f436736-43fe-4390-92eb-508a086c9858",
+      "name": "Just Because You're Special",
+      "sku": "3.23 Just Because You're Special",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "English"
+      ],
+      "description": "21xm x 18.5cm",
+      "image": "catalogue-images/e44239b7b0a0c3407a17fece6ccd01c74fca26d4.jpg",
+      "frontImage": "catalogue-images/217ad57864f51d73514791764a0f7dea0cdb9619.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
