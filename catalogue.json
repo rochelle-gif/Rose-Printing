@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d89d3560-f279-42bd-91d5-f24cb027938e",
+  "revision": "release-54fffe93-0782-4e03-ba8c-6e6dd244a83a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8493,6 +8493,30 @@
       "image": "catalogue-images/5f85a433563f9a4c9875ed894a6fb98f7895f744.png",
       "frontImage": "catalogue-images/751dc5971e3566bb1c9158befd2ec3faaee746d2.png",
       "backImage": "catalogue-images/eae759228e0e3b865f2f03a4b23496b9c22a72b9.png",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-33afcbaf-7618-4cad-8666-5fde50064405",
+      "name": "The Grinch",
+      "sku": "6.3 Grinch Lights Libbey & Tote Bag",
+      "price": 270,
+      "department": "printing",
+      "collectionId": "gift-packs",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Kids"
+      ],
+      "description": "Including Glass Can Cup, Bamboo Lid, Glass Straw & Canvas Tote Bag",
+      "image": "catalogue-images/4cf7243820471d7ef1285f3474da85e10dd85421.png",
+      "frontImage": "catalogue-images/dbdc7d0ba1b6c51c8e30a480576b66bb1b521bec.png",
+      "backImage": "catalogue-images/61213358d0671d821f1006f8c249b3dd1d8a88fb.png",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
