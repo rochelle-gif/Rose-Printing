@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e6d2aef0-309d-4c34-ae1c-fcf4177c52ad",
+  "revision": "release-ee907e47-a937-46f1-b79c-ecf8acf776c5",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8201,7 +8201,7 @@
       "categories": [
         "Christmas"
       ],
-      "description": "3cm x 11,8cm",
+      "description": "3cm x 12cm",
       "image": "catalogue-images/fd6666710f4f973ba3233a0e7660c24a1bd55074.png",
       "frontImage": "",
       "backImage": "",
@@ -8225,7 +8225,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "3cm x 11.8cm",
+      "description": "3cm x 12cm",
       "image": "catalogue-images/7912762f524f525b4a2595ea7a192ea93c45f758.png",
       "frontImage": "",
       "backImage": "",
@@ -8249,7 +8249,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "3cm x 11.8cm",
+      "description": "3cm x 12cm",
       "image": "catalogue-images/4a6c2fc5a2a8def07504c693bfd63dd4916178ad.png",
       "frontImage": "",
       "backImage": "",
@@ -8273,7 +8273,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "3cm x 11.8cm",
+      "description": "3cm x 12cm",
       "image": "catalogue-images/fbbe4f083506304b19da154d368d68f605cb0fd7.png",
       "frontImage": "",
       "backImage": "",
@@ -8297,7 +8297,7 @@
       "categories": [
         "Christmas"
       ],
-      "description": "3cm x 11.8cm",
+      "description": "3cm x 12cm",
       "image": "catalogue-images/b5c9726fa18b27da6cc1a9d41a07070bbbb628be.png",
       "frontImage": "",
       "backImage": "",
@@ -8321,7 +8321,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "3cm x 11.8cm",
+      "description": "3cm x 12cm",
       "image": "catalogue-images/f4f21726966d5bb36f7038515559595986810612.png",
       "frontImage": "",
       "backImage": "",
@@ -8345,7 +8345,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "3cm x 11.8cm",
+      "description": "3cm x 12cm",
       "image": "catalogue-images/4f4b8d04bcac16f83d9f3907bd65db47c1f0803d.png",
       "frontImage": "",
       "backImage": "",
@@ -8799,7 +8799,7 @@
     {
       "id": "d-bookmarks--acrylic-bookmarks",
       "title": "Acrylic Bookmark",
-      "text": "3cm x 11.8cm",
+      "text": "3cm x 12cm",
       "link": "bookmarks/acrylic-bookmarks",
       "auto": "Acrylic Bookmark"
     },
