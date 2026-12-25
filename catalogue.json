@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-67279816-8c94-4d22-a4b8-45db8e5b5d34",
+  "revision": "release-711b8512-5ff2-4851-8c68-b5b22415b3fc",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -6784,7 +6784,7 @@
     {
       "id": "p-48319a19-1d13-4388-b4f8-69fbda5a5435",
       "name": "3 Pairs Disposable Hand Gloves Black",
-      "sku": "",
+      "sku": "Disposable Hand Gloves",
       "price": 20,
       "department": "nailproduct",
       "collectionId": "nail-products",
@@ -6873,7 +6873,7 @@
     {
       "id": "p-2f22fe96-e954-4c10-a1ae-4caac41ffebc",
       "name": "10 Piece Alcohol Pads",
-      "sku": "",
+      "sku": "Alcohol Pads",
       "price": 10,
       "department": "nailproduct",
       "collectionId": "nail-products",
