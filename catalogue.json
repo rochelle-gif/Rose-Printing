@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-8b70c4b3-b70a-4525-a4f6-f14db818f9d4",
+  "revision": "release-e3f75e65-f932-45ca-8158-172353e94ef1",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -6913,6 +6913,51 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-05849c2f-e867-42f4-b0c5-387c2e080ba9",
+      "name": "Cleaning Brush",
+      "sku": "Cleaning Brush",
+      "price": 10,
+      "department": "nailproduct",
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-hygiene-disposables",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Hygiene & Disposable",
+      "image": "catalogue-images/6031d13ef9f75736d821775afdb486cf9d8d462a.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-cfce3dfe-8879-4c52-9021-31a07b4953f0",
+          "name": "Cleaning Brush Blue",
+          "sku": "Cleaning Brush Blue",
+          "color": "#a0c8e8",
+          "price": 10,
+          "image": "catalogue-images/0d6f5d5f9875a91542f94abfafc450b78d8ffaa5.png",
+          "images": [],
+          "stock": 4,
+          "active": true
+        },
+        {
+          "id": "v-420ad5ff-14e4-4ef9-9d07-5e3f30f2df1c",
+          "name": "Cleaning Brush Purple",
+          "sku": "Cleaning Brush Purple",
+          "color": "#e5b3e1",
+          "price": 20,
+          "image": "catalogue-images/f47ebbb80a5310de4e2dfd1585f1d89be1c6c688.png",
+          "images": [],
+          "stock": 3,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
