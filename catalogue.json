@@ -415,7 +415,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-570281ad-376a-472b-87ae-e36f2d66b734",
+  "revision": "release-a962e0a8-5540-4b47-addf-cbc7d56b09a5",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8381,7 +8381,7 @@
     {
       "id": "p-45dfc8be-7f7d-482b-bbec-9d8dd74172f5",
       "name": "Fourth Wing",
-      "sku": "6.4 Fourth Wing",
+      "sku": "6.4 Fourth Wing Libbey & Tote",
       "price": 270,
       "department": "printing",
       "collectionId": "gift-packs",
@@ -8405,7 +8405,7 @@
     {
       "id": "p-901122a1-9c71-45c5-ad6d-62187605a45d",
       "name": "Lilo & Stitch",
-      "sku": "6.7 Lilo & Stitch Pink",
+      "sku": "6.7 Lilo & Stitch Libbey & Tote",
       "price": 270,
       "department": "printing",
       "collectionId": "gift-packs",
