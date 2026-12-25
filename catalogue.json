@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1780521d-a42d-46e1-82f2-12c95f94b39a",
+  "revision": "release-9c50bffd-5333-429b-9bec-6479cae4dc43",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -6872,7 +6872,7 @@
     },
     {
       "id": "p-2f22fe96-e954-4c10-a1ae-4caac41ffebc",
-      "name": "10 Piece Alcohol Pads",
+      "name": "Alcohol Pads",
       "sku": "Alcohol Pads",
       "price": 10,
       "department": "nailproduct",
@@ -6883,7 +6883,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "",
+      "description": "10 Pieces",
       "image": "catalogue-images/1dc41204a3d2e4196fffaa6f58f7e9312b8f78eb.png",
       "frontImage": "",
       "backImage": "",
