@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-7cde68d7-8080-46a1-8e97-049d886fef76",
+  "revision": "release-38042d24-e7fc-4a20-9433-d020e3869dbf",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -7179,6 +7179,84 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-7ad4cb23-97dd-4a5c-b001-84d01eb75c66",
+      "name": "Brush Set",
+      "sku": "Brush Set",
+      "price": 40,
+      "department": "nailproduct",
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-brushes",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "5 Piece",
+      "image": "catalogue-images/0f07e53124e7ef6e02b782f7e3c44d93caea5aba.png",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-d3532f4d-c4ac-4f97-bf97-4cf6679193f4",
+          "name": "Brush Set Baby Blue",
+          "sku": "Brush Set Baby Blue",
+          "color": "#b9eefc",
+          "price": 40,
+          "image": "catalogue-images/e70b1c0301fb9a72c894ec4d7115386709ddee43.png",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-6f16f37a-8c94-4ee0-a5b4-f59180e7c13c",
+          "name": "Brush Set Pink",
+          "sku": "Brush Set Pink",
+          "color": "#fec9c4",
+          "price": 40,
+          "image": "catalogue-images/0e81363124e2f77833a06785849075fb5a8ad8d0.png",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-b7c76c25-5b58-424a-9f67-2baf50ab2d53",
+          "name": "Brush Set Purple",
+          "sku": "Brush Set Purple",
+          "color": "#945cb1",
+          "price": 40,
+          "image": "catalogue-images/4221f66e56df8ad063725e80765fff1876cd8360.png",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-622c0e25-1ae4-4d26-b3ba-13771595bded",
+          "name": "Brush Set Black",
+          "sku": "Brush Set Black",
+          "color": "#3e3e3e",
+          "price": 40,
+          "image": "catalogue-images/17d135bd8f85960bda2ffdab06ce2d5457c37dc7.png",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-1a93cd8a-2b6b-4b6a-8c1d-f43e17aaf7b5",
+          "name": "Brush Set White",
+          "sku": "Brush Set White",
+          "color": "#e9e9e9",
+          "price": 40,
+          "image": "catalogue-images/c0ab45f2b7d6474c6832734ba7e7396949f766bf.png",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
