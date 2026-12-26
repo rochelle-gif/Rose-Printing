@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a5da66a0-cbd7-49a2-85d9-769e220c32cb",
+  "revision": "release-b5ea653e-3c6c-4434-8fc8-5feb416252d6",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11352,6 +11352,30 @@
       "description": "Drawstring Bag",
       "image": "catalogue-images/da5ede77cb7863db747bd063eeed34c13cac75a9.jpg",
       "frontImage": "catalogue-images/da5ede77cb7863db747bd063eeed34c13cac75a9.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-ad68186f-a78c-4aff-8697-70d991010063",
+      "name": "Be Brave Be Kind Be You",
+      "sku": "5.56",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "English"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/072cf4e06723591c05f13b3213dcdab8fb2ae94a.jpg",
+      "frontImage": "catalogue-images/072cf4e06723591c05f13b3213dcdab8fb2ae94a.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
