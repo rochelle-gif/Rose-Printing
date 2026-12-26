@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-72f34838-0e2e-4a7e-8925-ed15489d08b5",
+  "revision": "release-b2a49c90-a4d5-479d-8b07-1fd3a36721ac",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11438,6 +11438,44 @@
           "image": "catalogue-images/7d00f81cb878452074c1a78ca68e4e9964c553c8.jpg",
           "images": [
             "catalogue-images/2d4cf77cc973505796e5309a7ed53bdb3da1f551.jpg"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-ce344035-3399-41e7-ba53-37f2c8ee9bdd",
+      "name": "Strong",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/80b6eb5e8b049942209ef7eb1fadba21a8c39b97.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-b3238835-c1a2-40e5-915e-0d42868a25cb",
+          "name": "She Is Strong",
+          "sku": "5.63",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/80b6eb5e8b049942209ef7eb1fadba21a8c39b97.jpg",
+          "images": [
+            "catalogue-images/c48eeb1b74861e7493d1091ac31ea23d32fa0a2f.jpg"
           ],
           "stock": null,
           "active": true
