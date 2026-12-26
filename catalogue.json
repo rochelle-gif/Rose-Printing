@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-500045fd-e3e2-402c-9f73-dcce9c542c5f",
+  "revision": "release-ea5adec0-651c-4a69-9c9c-f46edb7255ef",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -3155,7 +3155,8 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christmas"
+        "Christmas",
+        "Kersfees"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/557acc9da403c75a653297880934c21c7108b2c0.png",
@@ -4105,7 +4106,8 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christmas"
+        "Christmas",
+        "Kersfees"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/2ad2b3e3d81a99a09e91e6d73fd114cc40b1ab36.png",
@@ -4201,7 +4203,8 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christmas"
+        "Christmas",
+        "Kersfees"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
       "image": "catalogue-images/d4a9ec6405bdbc4df45b79db2122c201ee74fa21.png",
