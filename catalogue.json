@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ba7c7aff-25aa-4276-acf9-4031d5c07c6e",
+  "revision": "release-e3b6a109-e9c7-4b34-8ad7-329641ccb1ca",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11997,7 +11997,7 @@
       "categories": [
         "Afrikaans"
       ],
-      "description": "Drawstring Bag",
+      "description": "10cm x 15cm",
       "image": "catalogue-images/ecb4643eac34b326c6883c9ba2722f5a1b6a1832.jpg",
       "frontImage": "",
       "backImage": "",
@@ -12321,7 +12321,7 @@
     {
       "id": "d-tote-bags--drawstring-bags",
       "title": "Drawstring Bag",
-      "text": "Drawstring Bag",
+      "text": "10cm x 15cm",
       "link": "tote-bags/drawstring-bags",
       "auto": "Drawstring Bag",
       "price": 40
