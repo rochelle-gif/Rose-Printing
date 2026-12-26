@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f31fcba8-95df-4fa5-9826-d21c7f86110d",
+  "revision": "release-1bf34fc1-0d15-4b75-8b14-675751b254df",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2588,7 +2588,7 @@
         {
           "id": "v-898c8f3f-8c2a-406d-ae3b-3069b39a357e",
           "name": "Dad Hike",
-          "sku": "5.43",
+          "sku": "5.34",
           "color": "",
           "price": 40,
           "image": "catalogue-images/3374d79348536780149605351c3d48bbff8e1f8e.png",
