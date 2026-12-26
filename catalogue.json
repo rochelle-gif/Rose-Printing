@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-5bb04ad7-fae2-403a-90b4-8786451a1c52",
+  "revision": "release-ad36ac36-da7d-4886-a26e-06f9480aa042",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11514,6 +11514,44 @@
           "image": "catalogue-images/3aa637d96c3b97aef01dbda936e42cc8abca4f15.jpg",
           "images": [
             "catalogue-images/7a45e619245fc6004c9c55c16dc01ec73d42f893.jpg"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-e66c1953-0353-40c1-9386-1c6ae25504a3",
+      "name": "Love",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "English"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/e29911f78b770885abdb25c15db09dea4539abe9.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-11bc9110-43ae-4bcf-8089-f867ead1367a",
+          "name": "Love Came Down",
+          "sku": "5.65",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/e29911f78b770885abdb25c15db09dea4539abe9.jpg",
+          "images": [
+            "catalogue-images/638a48149af49408be4831825a0d916650e1cf03.jpg"
           ],
           "stock": null,
           "active": true
