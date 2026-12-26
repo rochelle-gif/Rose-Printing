@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b5ea653e-3c6c-4434-8fc8-5feb416252d6",
+  "revision": "release-233d2a08-bf04-4d6d-9f2f-e9d67a5022af",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11376,6 +11376,30 @@
       "description": "Drawstring Bag",
       "image": "catalogue-images/072cf4e06723591c05f13b3213dcdab8fb2ae94a.jpg",
       "frontImage": "catalogue-images/072cf4e06723591c05f13b3213dcdab8fb2ae94a.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-d38779b6-0eac-49fc-b6a2-ed2d1ab930d6",
+      "name": "Today Is Full Of Magic",
+      "sku": "5.57",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "English"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/341b315f9fa11500b484220a63f0b22f6fa4ec65.jpg",
+      "frontImage": "catalogue-images/0688c9c8e11340766057d9aeea48cc3f3e0eb514.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
