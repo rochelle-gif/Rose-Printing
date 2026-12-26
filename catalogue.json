@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-c141f8a0-0812-4dfc-95e8-00dd28bbaabd",
+  "revision": "release-f31fcba8-95df-4fa5-9826-d21c7f86110d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2435,7 +2435,7 @@
     },
     {
       "id": "p-fbdf6b6f-6813-4ac5-a136-3bf8ea405743",
-      "name": "Oupa Christmas",
+      "name": "Oupa",
       "sku": "",
       "price": 40,
       "department": "printing",
@@ -2446,7 +2446,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christmas"
+        "Afrikaans"
       ],
       "description": "Drawstring Bag",
       "image": "",
