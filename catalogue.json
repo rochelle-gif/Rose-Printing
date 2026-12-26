@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-bd894a3b-b0a4-4407-a1af-ef42e60e70d8",
+  "revision": "release-0f3799b5-97df-43c2-acca-638b64cc655e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2178,7 +2178,7 @@
     },
     {
       "id": "p-bb6a01e4-84c1-4399-9ced-850d41ea7681",
-      "name": "Ouma Christmas",
+      "name": "Ouma",
       "sku": "",
       "price": 40,
       "department": "printing",
@@ -2189,7 +2189,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christmas"
+        "Afrikaans"
       ],
       "description": "Drawstring Bag",
       "image": "",
