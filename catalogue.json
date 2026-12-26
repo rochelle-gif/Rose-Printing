@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0f3799b5-97df-43c2-acca-638b64cc655e",
+  "revision": "release-2b4b18a9-3ca0-4284-9587-fcf228ba175e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2307,7 +2307,7 @@
     },
     {
       "id": "p-56632906-5f3f-4374-bf4b-7b4d82ad00fe",
-      "name": "Grandma Christmas",
+      "name": "Grandma",
       "sku": "",
       "price": 40,
       "department": "printing",
@@ -2318,7 +2318,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christmas"
+        "English"
       ],
       "description": "Drawstring Bag",
       "image": "",
