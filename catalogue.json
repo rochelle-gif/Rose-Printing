@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0f558325-c61c-48ad-a852-274fa85d9669",
+  "revision": "release-046db0a3-fae5-4ef1-a6ab-9b50a17daefc",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2783,8 +2783,8 @@
     },
     {
       "id": "p-f871b342-1042-4c95-b2cf-ab8c32f20764",
-      "name": "Pappa Avonture",
-      "sku": "5.35",
+      "name": "Pa",
+      "sku": "",
       "price": 40,
       "department": "printing",
       "collectionId": "tote-bags",
@@ -2798,12 +2798,91 @@
       ],
       "description": "Drawstring Bag",
       "image": "catalogue-images/7d195efa68b3ec4ed57700f64d283ca7c2a6fbc8.png",
-      "frontImage": "catalogue-images/2da4fc266b76f0c58a87258ad2cd4749ec34ba1f.png",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
-      "variants": []
+      "variants": [
+        {
+          "id": "v-1469cb0b-ac50-441e-9c5d-035da3f2fdc7",
+          "name": "Pappa Avontuur",
+          "sku": "5.35",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/89b9b84da1eaf4828101f0d0400b80156821a0c7.jpg",
+          "images": [
+            "catalogue-images/9c0d2eae6f5c18a7bc69daf1b6f3823747642265.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-c3d84522-dffa-4a44-80d5-87c097d5d332",
+          "name": "Beste Pa Ooit",
+          "sku": "5.36",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/046c1df25a3a106786a7596533ff902b5ebbaa73.jpg",
+          "images": [
+            "catalogue-images/e471a332947fb8116fadb7ae5f04000adf8e3c04.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-eb69bcb2-c413-4541-8e1c-77ea9b2e904e",
+          "name": "Geliefd Geseënd Gegoester",
+          "sku": "5.37",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/0149c9a831003e214d4beaf228084842026b2759.jpg",
+          "images": [
+            "catalogue-images/a6754997dc57a0f0decb449986fccfd69e22ddcf.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-36b00948-b562-45a7-9313-a8a07c063cdd",
+          "name": "Koning Van Die Braai",
+          "sku": "5.38",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/42d03c101aa7f535f0e16a57592db90106561edc.jpg",
+          "images": [
+            "catalogue-images/11c10c874b7b4d62645474d6554447e9a94568e8.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-1b1f098d-f98b-42c0-8d8a-9e830ed4561b",
+          "name": "Pa Se Gelukkige Plek",
+          "sku": "5.39",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/d02ca0fec828bf0ec0a5b48cb804a69a2512a59a.jpg",
+          "images": [
+            "catalogue-images/b7ef82af7b2a581950aecb3f1308d89875d46de9.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-823672be-bf5e-4ccd-a6f9-949a0d630953",
+          "name": "Pa Jy Is Tre-Rifik",
+          "sku": "5.40",
+          "color": "",
+          "price": null,
+          "image": "catalogue-images/ea78a653963e60e3f809305744a76f6f15e5ce21.jpg",
+          "images": [
+            "catalogue-images/67ec68c4b61110be6427bbdc2e55a1270e6bf1e9.jpg"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
     },
     {
       "id": "p-854ca299-5e61-4f4c-ae62-f2170395659b",
