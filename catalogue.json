@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-74253864-93fb-407a-b160-528f54d17d6b",
+  "revision": "release-5be0c86f-d2df-484d-83e8-1592e7cfe251",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8781,7 +8781,8 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Kids"
+        "Christmas",
+        "Kersfees"
       ],
       "description": "Including Glass Can Cup, Bamboo Lid, Glass Straw & Canvas Tote Bag",
       "image": "catalogue-images/4cf7243820471d7ef1285f3474da85e10dd85421.png",
