@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-2b4b18a9-3ca0-4284-9587-fcf228ba175e",
+  "revision": "release-c141f8a0-0812-4dfc-95e8-00dd28bbaabd",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2371,7 +2371,7 @@
     },
     {
       "id": "p-d5de4903-066f-47f6-9892-3a5f429a89d7",
-      "name": "Grandpa Christmas",
+      "name": "Grandpa",
       "sku": "",
       "price": 40,
       "department": "printing",
@@ -2382,7 +2382,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christmas"
+        "English"
       ],
       "description": "Drawstring Bag",
       "image": "",
