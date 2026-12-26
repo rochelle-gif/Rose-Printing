@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0b8c8289-ed5c-4a9a-a263-410650c0d27d",
+  "revision": "release-9d2be77f-8f95-4851-a84d-f8a4fa5ccc6e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11430,14 +11430,25 @@
         },
         {
           "id": "v-39676998-6584-44b3-93f1-3c8ebde37b1e",
-          "name": "Sister",
+          "name": "Sisterliefde",
           "sku": "5.48",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/e3ec1779bac025e8cd58e85f6163ed624873a0a9.jpg",
+          "image": "catalogue-images/62399fea0f52abed464ef4c2a6256c788c1ec34d.jpg",
           "images": [
-            "catalogue-images/1bab19cbedeb1a9369675edc911b07be4ec318ca.jpg"
+            "catalogue-images/4cf6a083277b04fa023db3895acc23f3fd42d3b7.jpg"
           ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-6a7ea7a6-818f-4c02-99c5-27ac7915fe90",
+          "name": "Dear Sister",
+          "sku": "5.93",
+          "color": "",
+          "price": 40,
+          "image": "",
+          "images": [],
           "stock": null,
           "active": true
         }
