@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fc2a7f61-ec02-4215-af29-9c80d57c50f7",
+  "revision": "release-c27de097-e043-4abc-aa59-fa0ac818558c",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11950,6 +11950,32 @@
           "image": "catalogue-images/ff614ad0b4c1cf73999ceb5ee505dfcb93895dd3.jpg",
           "images": [
             "catalogue-images/070b044e4eed648b50d5cc0deebf7b851deb012a.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-aa13376a-85be-43ec-bde9-befefb9377b9",
+          "name": "Mom Our Favorite",
+          "sku": "5.100",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/9ce07ec4b9b5d5414fb30f412f77f4a4b21df348.jpg",
+          "images": [
+            "catalogue-images/0d06f17ff496f23726a7c32ddb0ab6e0ec257fd3.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-6ceccfb0-b320-4e10-b2cc-496be9ebe2cd",
+          "name": "Mom You Make Life Beautiful",
+          "sku": "5.101",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/9657eecdae82f1f9d29a8e131a2c10e28ab696e1.jpg",
+          "images": [
+            "catalogue-images/e095b6bfbe45a523b462e4bdf9df6595ce669340.jpg"
           ],
           "stock": null,
           "active": true
