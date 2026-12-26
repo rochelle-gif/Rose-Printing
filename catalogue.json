@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-aeb03989-532e-4efa-9b83-965c27600f96",
+  "revision": "release-eb04c4a6-fef5-4440-bb08-1578e29aeb2a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11581,6 +11581,70 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-18117c75-4721-42f2-b8de-f900ed262187",
+      "name": "Mom",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "English"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/521af0ffeb14acafff7a724604263173fedc4c0f.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-2846f1c8-1479-44f7-8e39-814ded1ebe09",
+          "name": "Mom Stitches Love",
+          "sku": "5.67",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/521af0ffeb14acafff7a724604263173fedc4c0f.jpg",
+          "images": [
+            "catalogue-images/2182b8ab1b88654be3673e6ca67a6e1fef7c9f0e.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-bd8525a4-c062-42e0-8478-50b647a365c6",
+          "name": "Mom's Kitchen",
+          "sku": "5.68",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/7b987ec50231d2477290fb753b95ea19c17761b1.jpg",
+          "images": [
+            "catalogue-images/731fff0d2736dfd35c5ae2bc8a82eca64d85bbb9.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-a5c883d7-a37f-409d-84c7-584ddbdc2b5f",
+          "name": "Mom",
+          "sku": "5.69",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/8099b29e6d40f33656d2c74bc809145481a467da.jpg",
+          "images": [
+            "catalogue-images/bca3bd12fddc998eee17bc5e00e39c60af30b880.jpg"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
