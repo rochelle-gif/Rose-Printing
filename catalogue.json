@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-119a661f-eac4-4c62-a49d-9b8ee5142431",
+  "revision": "release-a63b5f13-db55-4820-a899-5a71002d028b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11328,6 +11328,30 @@
       "description": "Drawstring Bag",
       "image": "catalogue-images/00f97104c1739905dcc7adac3acb63758f8d4b0e.jpg",
       "frontImage": "catalogue-images/2ceb52d5dfbf5a9f8adfcb5dd93cabe26252b97e.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-f35d482d-0156-498b-a0fd-81265fa24585",
+      "name": "Grow Happy Grow Strong",
+      "sku": "5.55",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "English"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/da5ede77cb7863db747bd063eeed34c13cac75a9.jpg",
+      "frontImage": "catalogue-images/da5ede77cb7863db747bd063eeed34c13cac75a9.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
