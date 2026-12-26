@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ad36ac36-da7d-4886-a26e-06f9480aa042",
+  "revision": "release-aeb03989-532e-4efa-9b83-965c27600f96",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11557,6 +11557,30 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-8062ef5b-d077-42c6-ba4c-4603f6d6c318",
+      "name": "You Are Never Walking Alone",
+      "sku": "5.66",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/4786127438ad1967c97626eca5c2a0fdaf18561f.jpg",
+      "frontImage": "catalogue-images/366f074c20eee4233cb94d0e134157833bd0956c.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
