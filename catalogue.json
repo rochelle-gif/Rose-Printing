@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-8323bfba-2839-4b78-a795-74d5857f7c6e",
+  "revision": "release-9ace2f55-8f65-4870-8671-20fb809ac031",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -12183,6 +12183,109 @@
           "image": "catalogue-images/0fabeb5e7a8a8be331c7132422cdf38a50724a83.jpg",
           "images": [
             "catalogue-images/59ee7ff68aa9fa7168d5fd2ff078c0f372425d30.jpg"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-a6814a31-980b-4714-b8cd-bda2f9352dfd",
+      "name": "Vriendin",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/e44efc0a764d14abcd5463e8a264c15c93d39e63.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-b38978e6-3d26-4903-8159-0e9eb6cfaa1d",
+          "name": "Vriendin",
+          "sku": "5.116",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/57ce0aecc49ec2b28ee32e7a9c85071c53683c80.jpg",
+          "images": [
+            "catalogue-images/48818cda2198a505abf9d25cd2514fcbb36452fb.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-8938947e-e806-4930-bd8d-569a5970fb93",
+          "name": "Vriendin 2",
+          "sku": "5.117",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/e44efc0a764d14abcd5463e8a264c15c93d39e63.jpg",
+          "images": [
+            "catalogue-images/0dafe6ed4802c55da7b1242bdeac605a478dadbc.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-7c7d1d78-5267-43b5-9e56-39340ef1c10a",
+          "name": "Vriendin 3",
+          "sku": "5.113",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/ff2d82c564ecdeab0cbcf3786ae0f41619e66922.jpg",
+          "images": [
+            "catalogue-images/ca7935d5b2d56c8e4e83b5595c1e3bf1e96ccd15.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-31a6d533-540f-4fb3-8b2f-84f7ee1b3a0e",
+          "name": "Vriendin 4",
+          "sku": "5.114",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/88eacd87bbc0d922c28da7302ce006eaa949f09d.jpg",
+          "images": [
+            "catalogue-images/a435b59716126117daa866dd6d233ef0ec50a3a9.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-cbf1c651-6ce4-4c55-9c75-9e1be212ee1a",
+          "name": "Vriendin 5",
+          "sku": "5.115",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/469124d877d3b8c2f24a1a86ef765b848ce1dee1.jpg",
+          "images": [
+            "catalogue-images/9589439929ab287cdaf3bf28e92e0f362a1b5a7b.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-a29efa0b-8d86-4ae5-84d5-0521e4ad1dbc",
+          "name": "Vriendin 6",
+          "sku": "5.118",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/971faee60eeb888262cc755881ff90919a6a6d31.jpg",
+          "images": [
+            "catalogue-images/21813fad124a34c866b7afd04e965dfbf604721e.jpg"
           ],
           "stock": null,
           "active": true
