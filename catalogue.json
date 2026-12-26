@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d5fcbb13-93df-470c-b20d-27406ae08a4a",
+  "revision": "release-b0804bed-8442-4cea-bca4-163daf58b7b0",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11203,6 +11203,83 @@
           "image": "catalogue-images/e3ec1779bac025e8cd58e85f6163ed624873a0a9.jpg",
           "images": [
             "catalogue-images/1bab19cbedeb1a9369675edc911b07be4ec318ca.jpg"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-99b35528-0a7c-4b24-ac3c-f3ec86e65ad8",
+      "name": "Suster",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/54dd62e0968cdf399526961bb8f14983ae6f09fd.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-0cddca2a-2e96-4978-9372-add79840ac25",
+          "name": "Suster",
+          "sku": "5.49",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/54dd62e0968cdf399526961bb8f14983ae6f09fd.jpg",
+          "images": [
+            "catalogue-images/1c36b3a61045f662ab7d86bc76922f26b3bffd0e.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-6bc7e189-e529-4747-9bed-79be42056265",
+          "name": "Vir My Suster",
+          "sku": "5.50",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/2aff26c67ba13df63006585ee0bb8be8c4192d56.jpg",
+          "images": [
+            "catalogue-images/a8ce928146df58e79ea488e2f286ea46157bf3dd.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-7d8c0453-1fa7-49f3-8a0b-0a46c4d9a7e5",
+          "name": "Aan My Suster",
+          "sku": "5.51",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/2b3c819fe0ac6f932cbd07d4b773ebef05e44fd2.jpg",
+          "images": [
+            "catalogue-images/8c50b9175bc66eef181a417b820a24d2a215508d.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-1b0f06c3-0169-4f29-af39-c344f01ed28f",
+          "name": "Liewe Suster",
+          "sku": "5.52",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/cec3b9c09531becfb635add9c2ef46c9f6700d32.jpg",
+          "images": [
+            "catalogue-images/b4dd983f3801342d3da29de39d8f45221b0635ce.jpg"
           ],
           "stock": null,
           "active": true
