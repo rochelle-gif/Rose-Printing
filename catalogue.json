@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b2a49c90-a4d5-479d-8b07-1fd3a36721ac",
+  "revision": "release-5bb04ad7-fae2-403a-90b4-8786451a1c52",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11476,6 +11476,44 @@
           "image": "catalogue-images/80b6eb5e8b049942209ef7eb1fadba21a8c39b97.jpg",
           "images": [
             "catalogue-images/c48eeb1b74861e7493d1091ac31ea23d32fa0a2f.jpg"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-3aec34ff-a698-4f8a-8c01-e1687d2e5e45",
+      "name": "Grace",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/3aa637d96c3b97aef01dbda936e42cc8abca4f15.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-effe1343-03dd-4320-b0a6-13343f3237e6",
+          "name": "Grace Carried Her Through",
+          "sku": "5.64",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/3aa637d96c3b97aef01dbda936e42cc8abca4f15.jpg",
+          "images": [
+            "catalogue-images/7a45e619245fc6004c9c55c16dc01ec73d42f893.jpg"
           ],
           "stock": null,
           "active": true
