@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-54f43e2a-fc56-4720-ade6-a3df81848ba7",
+  "revision": "release-b4638371-92d7-4e98-99c5-1bf5b41c4cfd",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -9721,30 +9721,6 @@
       "description": "21xm x 18.5cm",
       "image": "catalogue-images/59d1aafaf6c32c68f68af399beba811842d6413b.jpg",
       "frontImage": "catalogue-images/bb4e41829bcf33af217a781d9f7f83d2b5f11320.jpg",
-      "backImage": "",
-      "active": true,
-      "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
-      "id": "p-88cc1c5a-ff63-4a8b-b636-85e5ed953d2e",
-      "name": "Brown Flowers",
-      "sku": "3.31 Brown Flowers",
-      "price": 150,
-      "department": "printing",
-      "collectionId": "glass-can-cups",
-      "subcategoryId": "",
-      "printType": "UV Printed Wrap",
-      "stock": null,
-      "launchingSoon": false,
-      "promotion": false,
-      "categories": [
-        "Christmas"
-      ],
-      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/9d1804e6957ef139a4f871055202977a09511a61.jpg",
-      "frontImage": "catalogue-images/47b8dd2b07c1a67c3c1259558d9fab2b4f1b407b.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
