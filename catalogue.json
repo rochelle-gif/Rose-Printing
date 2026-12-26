@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-70a24a51-939a-488b-afe8-c5a89a292728",
+  "revision": "release-eeff9fb8-3b60-4cde-a996-eaf5915c9119",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -12099,12 +12099,25 @@
         {
           "id": "v-6cfaee1a-8c67-4a67-94c9-1b4b04343585",
           "name": "Aan My Ma",
-          "sku": "5.104",
+          "sku": "5.105",
           "color": "",
           "price": 40,
           "image": "catalogue-images/d0fdd11f3b7f5246fecc5ac7b69d438369112006.jpg",
           "images": [
             "catalogue-images/f95d2ae092208b26a406f4fa9673ff50714556a6.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-e297aed5-2bd2-49e9-b9f8-da8a51b7e6c4",
+          "name": "Liewe Ma",
+          "sku": "5.106",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/12c329ce149c2673cacf034864b2df91bed0f17b.jpg",
+          "images": [
+            "catalogue-images/e321340a841c4f4451510fa08790c4445eca71b1.jpg"
           ],
           "stock": null,
           "active": true
