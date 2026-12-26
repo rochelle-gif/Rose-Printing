@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b1cdf562-b326-4d77-8b73-8674f4b14906",
+  "revision": "release-7b616ef4-f281-4963-92b5-586b1fac4820",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -10513,7 +10513,7 @@
       "id": "p-b6f29c5b-599b-439e-8254-88ce7940a606",
       "name": "Caviar Beads",
       "sku": "47",
-      "price": 30,
+      "price": 40,
       "department": "nailproduct",
       "collectionId": "nail-products",
       "subcategoryId": "nail-charms",
@@ -10536,7 +10536,7 @@
       "id": "p-69a8a6fc-96ea-4ae6-bdb0-353fcfaa179f",
       "name": "Caviar Beads",
       "sku": "48",
-      "price": 30,
+      "price": 40,
       "department": "nailproduct",
       "collectionId": "nail-products",
       "subcategoryId": "nail-charms",
