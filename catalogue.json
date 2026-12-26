@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-eb04c4a6-fef5-4440-bb08-1578e29aeb2a",
+  "revision": "release-c17786f5-64c0-4321-9b9c-fe6145bab666",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11640,6 +11640,96 @@
           "image": "catalogue-images/8099b29e6d40f33656d2c74bc809145481a467da.jpg",
           "images": [
             "catalogue-images/bca3bd12fddc998eee17bc5e00e39c60af30b880.jpg"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-254eafd5-a914-4a67-8185-72deb410628a",
+      "name": "Ma",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/ecb4643eac34b326c6883c9ba2722f5a1b6a1832.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-4a99ea45-0c74-48ac-bfa8-f838fd9fb316",
+          "name": "Ma Stik Liefde In Elke Dag",
+          "sku": "5.70",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/ecb4643eac34b326c6883c9ba2722f5a1b6a1832.jpg",
+          "images": [
+            "catalogue-images/b7fd6d9f3c40e956d8e89cbb1859630f19babe91.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-132328d5-6a68-46ac-ac72-f155250bbbc0",
+          "name": "Ma Jy Is My Sonstraal",
+          "sku": "5.71",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/797ed0ec1b44f36f816fc11146d9bd8ee334858d.jpg",
+          "images": [
+            "catalogue-images/0b2a89fbea3c32166edd9cf078da460ffff22b57.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-ed97ddf3-d2ac-49df-aee9-983cdb1905bf",
+          "name": "Ma",
+          "sku": "5.72",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/a94cd80b8b401a541e77b39624dd4c3a3ec38fae.jpg",
+          "images": [
+            "catalogue-images/ea6868ad50d49f250c3fb623cbe3dc1c7fdf7834.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-dbfd980b-b565-4ed9-ae70-9e4a659ba76f",
+          "name": "Ma Laat Liefde Groei",
+          "sku": "5.73",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/6b625db0359f0ff169bd5a1579efec2fe27fd3ea.jpg",
+          "images": [
+            "catalogue-images/df04368f2e7c313bea5c92a7cbd553201d07123d.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-9a83554a-c9ac-44bc-9323-8313c8a7f1e8",
+          "name": "Mamma Brandstof",
+          "sku": "5.74",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/a6f94404c8db8c65bc9c495bce4cb23f6ae4ba10.jpg",
+          "images": [
+            "catalogue-images/4eddfcce4dcd73a05120b1b3213923b2df66751c.jpg"
           ],
           "stock": null,
           "active": true
