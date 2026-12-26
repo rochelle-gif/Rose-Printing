@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d9d765a4-bcf6-439a-b22f-8efd3615332a",
+  "revision": "release-aace5530-3d2e-4c5f-aa79-8aadf604ec32",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -809,7 +809,7 @@
       "categories": [
         "Gifts"
       ],
-      "description": "Canvas Tote Bag",
+      "description": "31cm x 36cm",
       "image": "catalogue-images/9ff77e2c20d37745422a0a7d537bbb86a72187df.png",
       "frontImage": "catalogue-images/9f74ed828bd037c4e00153832d19342c8c93d29b.png",
       "backImage": "",
@@ -833,7 +833,7 @@
       "categories": [
         "Gifts"
       ],
-      "description": "Canvas Tote Bag",
+      "description": "31cm x 36cm",
       "image": "catalogue-images/8d1f6422e61eb8c2ce1cc1f467b1fed21691edce.png",
       "frontImage": "catalogue-images/96567a2402129c87346c9b5ec59bfc15c77196d1.png",
       "backImage": "",
@@ -857,7 +857,7 @@
       "categories": [
         "Christelik"
       ],
-      "description": "Canvas Tote Bag",
+      "description": "31cm x 36cm",
       "image": "catalogue-images/b1374ae68feb483e7ae86e8c785c48ac2fbbcb8a.png",
       "frontImage": "catalogue-images/7a1d46ca06b1943ad992df017fa3e88b2dd0beeb.png",
       "backImage": "",
@@ -881,7 +881,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "Canvas Tote Bag",
+      "description": "31cm x 36cm",
       "image": "catalogue-images/543b532d2e38da06aca62c9bc47daccf5f5e0885.png",
       "frontImage": "catalogue-images/3d8e681f87178f742099bb12aace78e987ca798e.png",
       "backImage": "",
@@ -905,7 +905,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "31cm x 36",
+      "description": "31cm x 36cm",
       "image": "catalogue-images/b4bbb5d5f610ac642b033c31dc1aa68a26681b55.png",
       "frontImage": "",
       "backImage": "",
@@ -1190,7 +1190,7 @@
       "categories": [
         "Gaming"
       ],
-      "description": "Canvas Tote Bag",
+      "description": "31cm x 36cm",
       "image": "catalogue-images/6be2383617eedf256b0d987df15ab698acc0348f.png",
       "frontImage": "catalogue-images/a32f4de5980daae1c7f0b60877cb9cf28b439549.png",
       "backImage": "",
@@ -1241,7 +1241,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "Canvas Tote Bag",
+      "description": "31cm x 36cm",
       "image": "catalogue-images/7e42d8d582d7004f9f4bb11d2855e5245de1017f.png",
       "frontImage": "",
       "backImage": "",
@@ -1292,7 +1292,7 @@
       "categories": [
         "Men"
       ],
-      "description": "Canvas Tote Bag",
+      "description": "31cm x 36cm",
       "image": "catalogue-images/4c803215e38c6a480555d0e6b3261dd0c556dcee.png",
       "frontImage": "catalogue-images/2f0090a1f117c96cd20428e834aea75f2b813ff2.png",
       "backImage": "",
@@ -1316,7 +1316,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "Canvas Tote Bag",
+      "description": "31cm x 36cm",
       "image": "catalogue-images/92b4fe0ca046ac493918661d8b7ea662554474bb.png",
       "frontImage": "catalogue-images/e4895edfcd931c7339fadb599f0d451e4bdc133d.png",
       "backImage": "",
@@ -1340,7 +1340,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "31cm x 36",
+      "description": "31cm x 36cm",
       "image": "catalogue-images/73fdbdc217d2585b83b4077b893f1c2d70caefb2.png",
       "frontImage": "catalogue-images/ef7006e9891e072148741b13f7efb3d8d08493b5.png",
       "backImage": "",
@@ -1364,7 +1364,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "31cm x 36",
+      "description": "31cm x 36cm",
       "image": "catalogue-images/036413c4f016f0649d33670cb314f3135011ca23.png",
       "frontImage": "catalogue-images/3afb3207c8549f76f5a104d44321d8069e87b215.png",
       "backImage": "",
@@ -1436,7 +1436,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "31cm x 36",
+      "description": "31cm x 36cm",
       "image": "catalogue-images/11b6b0f0f1403234cd477dd89ba2dbc9a3fe3208.png",
       "frontImage": "catalogue-images/c29f3e0196f84e49a2161b9347b35853deda333a.png",
       "backImage": "",
@@ -12314,7 +12314,7 @@
       "categories": [
         "Christelik"
       ],
-      "description": "31cm x 36",
+      "description": "31cm x 36cm",
       "image": "catalogue-images/baa6b68465a5a44baca9f82adbe5c1545f836b46.jpg",
       "frontImage": "catalogue-images/926fba8e3ea276a7efd4f607e6ae58bccbfa8627.jpg",
       "backImage": "",
@@ -12336,7 +12336,7 @@
     {
       "id": "d-canvas-tote-bag",
       "title": "Canvas Tote Bag",
-      "text": "31cm x 36",
+      "text": "31cm x 36cm",
       "link": "tote-bags/tote-bags",
       "auto": "Tote Bag",
       "price": 120
