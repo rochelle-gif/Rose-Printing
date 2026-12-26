@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-5dd680c9-183a-4b54-ae1f-b89c956a370f",
+  "revision": "release-1c41793c-df4d-4d66-a7dd-d1221ca45719",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11054,6 +11054,83 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-86e83ade-6204-42e5-b8c6-b0af93f9c390",
+      "name": "Dogter",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/6c4d8b6881dcc08363d419b61f82f09bb8581ce5.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-3b7c0733-4fee-4a78-892d-c1be5c0913c6",
+          "name": "Aan My Dogter",
+          "sku": "5.41",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/6c4d8b6881dcc08363d419b61f82f09bb8581ce5.jpg",
+          "images": [
+            "catalogue-images/264702b68863c0cb09ff63d54bccd0f32dd869c6.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-5d2c3a24-8005-40ba-8730-8386600cc92c",
+          "name": "Dogterliefde",
+          "sku": "5.42",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/57da759e6714bc7e9393bab5b99d1e878253a8de.jpg",
+          "images": [
+            "catalogue-images/f44420015201fac2db4d5c0e042098e38dd0ef47.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-7003bff2-71b4-4061-bc77-ebf4e9928987",
+          "name": "My Dogter",
+          "sku": "5.43",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/ab46ed3dcc692d7e166b63df0a23c9c40afd7d39.jpg",
+          "images": [
+            "catalogue-images/e3b35094ddf13b8e398ac3818eb2878438930deb.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-5e061061-bd02-40d2-874a-a04aa054ed50",
+          "name": "Pragtige Dogter",
+          "sku": "5.44",
+          "color": "",
+          "price": null,
+          "image": "catalogue-images/e1e49409afd18ce320ca4a54b96a7ffed7210efd.jpg",
+          "images": [
+            "catalogue-images/c54ce2e514a79e30577eaadb7b19f8f0f7de3f12.jpg"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
