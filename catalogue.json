@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1c41793c-df4d-4d66-a7dd-d1221ca45719",
+  "revision": "release-d5fcbb13-93df-470c-b20d-27406ae08a4a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11126,6 +11126,83 @@
           "image": "catalogue-images/e1e49409afd18ce320ca4a54b96a7ffed7210efd.jpg",
           "images": [
             "catalogue-images/c54ce2e514a79e30577eaadb7b19f8f0f7de3f12.jpg"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-b21f86bf-ac08-4c0f-988d-2f2e369b0b18",
+      "name": "Sister",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "English"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/8b41f1228f4c287091974a29169197957ee9af1f.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-0a0cb311-138d-497a-9ec9-b0f3efd55a10",
+          "name": "To My Sister",
+          "sku": "5.45",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/8b41f1228f4c287091974a29169197957ee9af1f.jpg",
+          "images": [
+            "catalogue-images/e9f941ccc13a0540adce0c47eb04c98328be4895.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-d29b79a7-e335-48b0-9cf2-206916cad122",
+          "name": "My Beautiful Sister",
+          "sku": "5.46",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/3292bba5aa7e27392b46d52125df969b428a7964.jpg",
+          "images": [
+            "catalogue-images/75b58a082e57a199ad15c077cd073f148a7c8210.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-b75549c1-2623-48f1-b91d-d210ae30fffa",
+          "name": "My Sister",
+          "sku": "5.47",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/1e2722a1b865f633c5bd7ed00deac4d2ab37d9f7.jpg",
+          "images": [
+            "catalogue-images/0dc6cb28c5b67a4dad90adf8da2ca9e79fe06a00.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-39676998-6584-44b3-93f1-3c8ebde37b1e",
+          "name": "Sister",
+          "sku": "5.48",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/e3ec1779bac025e8cd58e85f6163ed624873a0a9.jpg",
+          "images": [
+            "catalogue-images/1bab19cbedeb1a9369675edc911b07be4ec318ca.jpg"
           ],
           "stock": null,
           "active": true
