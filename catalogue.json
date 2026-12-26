@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-bfd212f0-b3f9-4231-bddd-82fb1a09f765",
+  "revision": "release-3ecd3d04-951c-4d2a-893a-c2c21ce47c9a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2750,6 +2750,45 @@
           "image": "catalogue-images/3374d79348536780149605351c3d48bbff8e1f8e.png",
           "images": [
             "catalogue-images/f326edd2d641da9108ef8cebc23c1cbe82ea5123.png"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-af6bc6e8-9d31-41f6-9663-2e5dd4e89c8e",
+          "name": "Dad A Son's First Hero",
+          "sku": "5.86",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/2da7444cffab90b69a23c76b34966ce83a41c831.jpg",
+          "images": [
+            "catalogue-images/9d08a6376f94e31b30c2035c2ff1e25ea8745548.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-26be546f-3fae-43e3-beb7-744993cac8f9",
+          "name": "My Coach My Hero My Dad",
+          "sku": "5.87",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/ef95722f044a917fe3e6413c2439b63d2eed811f.jpg",
+          "images": [
+            "catalogue-images/5480c990bb2a92e2597236b8723c045a5436e989.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-c37c5d3b-35a8-4e33-b004-1dde2192b7ce",
+          "name": "Dad Our Favorite Place To Learn",
+          "sku": "5.88",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/2da7444cffab90b69a23c76b34966ce83a41c831.jpg",
+          "images": [
+            "catalogue-images/7a24de99fec6242cd3968af823f3f68468bf8f54.jpg"
           ],
           "stock": null,
           "active": true
