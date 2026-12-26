@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-233d2a08-bf04-4d6d-9f2f-e9d67a5022af",
+  "revision": "release-72f34838-0e2e-4a7e-8925-ed15489d08b5",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11405,6 +11405,44 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-b63866d0-3ac6-4f59-b959-576ac3602dd3",
+      "name": "Faith",
+      "sku": "",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/7d00f81cb878452074c1a78ca68e4e9964c553c8.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-6779526e-8a3d-4c6f-999e-6666bc0b2842",
+          "name": "Faith Makes Her Fearless",
+          "sku": "5.62",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/7d00f81cb878452074c1a78ca68e4e9964c553c8.jpg",
+          "images": [
+            "catalogue-images/2d4cf77cc973505796e5309a7ed53bdb3da1f551.jpg"
+          ],
+          "stock": null,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
