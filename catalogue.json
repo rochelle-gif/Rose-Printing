@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b0804bed-8442-4cea-bca4-163daf58b7b0",
+  "revision": "release-119a661f-eac4-4c62-a49d-9b8ee5142431",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11285,6 +11285,54 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-9af30a23-bbfe-4eec-8d8a-01d28bc16795",
+      "name": "You Make The World Brighter",
+      "sku": "4.53",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "English"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/e659361e37a4b0636d66eb0d17210a478dae31ed.jpg",
+      "frontImage": "catalogue-images/469e5c9de8a51d47692dccb89a33a4b9ead81f63.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-3cba81d2-fc7a-409a-9300-a2766c097756",
+      "name": "Kind Hearts Make Big Magic",
+      "sku": "4.54",
+      "price": 40,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "drawstring-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "English"
+      ],
+      "description": "Drawstring Bag",
+      "image": "catalogue-images/00f97104c1739905dcc7adac3acb63758f8d4b0e.jpg",
+      "frontImage": "catalogue-images/2ceb52d5dfbf5a9f8adfcb5dd93cabe26252b97e.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
