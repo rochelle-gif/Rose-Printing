@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-988e052f-a79e-4a5b-95be-5d7a03f385d6",
+  "revision": "release-60e343bd-1518-4926-8b48-b54845e91421",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2448,7 +2448,6 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Gifts",
         "Christmas"
       ],
       "description": "Drawstring Bag",
@@ -2688,7 +2687,6 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Gifts",
         "Christmas"
       ],
       "description": "Drawstring Bag",
@@ -2809,8 +2807,6 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Afrikaans",
-        "Gifts",
         "Men"
       ],
       "description": "Drawstring Bag",
@@ -2859,9 +2855,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Afrikaans",
-        "Gifts",
-        "Men"
+        "Afrikaans"
       ],
       "description": "Drawstring Bag",
       "image": "catalogue-images/7d195efa68b3ec4ed57700f64d283ca7c2a6fbc8.png",
