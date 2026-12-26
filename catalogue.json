@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-5be0c86f-d2df-484d-83e8-1592e7cfe251",
+  "revision": "release-e9419d20-f1d9-4141-9178-a4221ac0eadd",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -12298,6 +12298,30 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-a554a76c-e3a2-441c-8e21-beec21c79c52",
+      "name": "Jesus Is Lief Vir Jou",
+      "sku": "2.27",
+      "price": 120,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christelik"
+      ],
+      "description": "31cm x 36",
+      "image": "catalogue-images/baa6b68465a5a44baca9f82adbe5c1545f836b46.jpg",
+      "frontImage": "catalogue-images/926fba8e3ea276a7efd4f607e6ae58bccbfa8627.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
@@ -12312,7 +12336,7 @@
     {
       "id": "d-canvas-tote-bag",
       "title": "Canvas Tote Bag",
-      "text": "Canvas Tote Bag",
+      "text": "31cm x 36",
       "link": "tote-bags/tote-bags",
       "auto": "Tote Bag",
       "price": 120
