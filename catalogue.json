@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9d2be77f-8f95-4851-a84d-f8a4fa5ccc6e",
+  "revision": "release-2cdd1f2a-3f7f-4d5b-8219-168cd603361d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11885,6 +11885,19 @@
           "image": "catalogue-images/8099b29e6d40f33656d2c74bc809145481a467da.jpg",
           "images": [
             "catalogue-images/bca3bd12fddc998eee17bc5e00e39c60af30b880.jpg"
+          ],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-141dc367-fb4d-41b0-bdf5-86a56aa97b14",
+          "name": "Mom Teaches With Love",
+          "sku": "5.95",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/e9d1b765bab685c0c6df9246ef7eb80cb3dd72af.jpg",
+          "images": [
+            "catalogue-images/08afdfe2edd3f5e896c2e460e293ce259d5a5eee.jpg"
           ],
           "stock": null,
           "active": true
