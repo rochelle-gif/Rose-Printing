@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-db75069f-28a4-4ac6-819c-ad85d8e6b103",
+  "revision": "release-0f558325-c61c-48ad-a852-274fa85d9669",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2366,6 +2366,19 @@
           ],
           "stock": null,
           "active": true
+        },
+        {
+          "id": "v-25dd28dc-6c9c-46fa-b364-600ea5d9546b",
+          "name": "You Make Life More Beautiful",
+          "sku": "5.19",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/a18847e08364f6509ca463f04d156ad95ca9f37d.jpg",
+          "images": [
+            "catalogue-images/54277349be1d7bbdfa0353bf8d05a15c652af044.jpg"
+          ],
+          "stock": null,
+          "active": true
         }
       ]
     },
@@ -2762,78 +2775,6 @@
       "description": "Drawstring Bag",
       "image": "catalogue-images/748c7e0a6e163f8bb3e9e2b404e8e9e68c83dde2.png",
       "frontImage": "catalogue-images/7e285fac16b1c53d9b0cfd85a23020837ed4b178.png",
-      "backImage": "",
-      "active": true,
-      "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
-      "id": "p-4bf55365-18a9-41a0-861a-ba5339a999b3",
-      "name": "Koning Van Die Braai",
-      "sku": "5.38",
-      "price": 40,
-      "department": "printing",
-      "collectionId": "tote-bags",
-      "subcategoryId": "drawstring-bags",
-      "printType": "DTF Printed",
-      "stock": null,
-      "launchingSoon": false,
-      "promotion": false,
-      "categories": [
-        "Afrikaans"
-      ],
-      "description": "Drawstring Bag",
-      "image": "catalogue-images/c32439c3cad3ba1908de60eec2f6bdee98c599fa.png",
-      "frontImage": "catalogue-images/fd05a80cf617b70253913dffd1ae8f15f1039094.png",
-      "backImage": "",
-      "active": true,
-      "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
-      "id": "p-797a3bbc-566a-4804-a7cd-000debaed2ec",
-      "name": "Pa, Geliefd, Geseënd, Gekoester",
-      "sku": "5.37",
-      "price": 40,
-      "department": "printing",
-      "collectionId": "tote-bags",
-      "subcategoryId": "drawstring-bags",
-      "printType": "DTF Printed",
-      "stock": null,
-      "launchingSoon": false,
-      "promotion": false,
-      "categories": [
-        "Men"
-      ],
-      "description": "Drawstring Bag",
-      "image": "catalogue-images/736cf3ab5c8f9103c90f8b523f0bab7ed3e63010.png",
-      "frontImage": "catalogue-images/afa30deb64f128603de938b78f4768980e0b553e.png",
-      "backImage": "",
-      "active": true,
-      "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
-      "id": "p-69dc2800-1bdb-4e3e-91c5-9754cb69505a",
-      "name": "Beste Pa Ooit",
-      "sku": "5.36",
-      "price": 40,
-      "department": "printing",
-      "collectionId": "tote-bags",
-      "subcategoryId": "drawstring-bags",
-      "printType": "DTF Printed",
-      "stock": null,
-      "launchingSoon": false,
-      "promotion": false,
-      "categories": [
-        "Afrikaans"
-      ],
-      "description": "Drawstring Bag",
-      "image": "catalogue-images/0601311d102cc305b78966ca6a5457fae3a61e4a.png",
-      "frontImage": "catalogue-images/dc79d28e5f2081f15442723b3a8c41793cb12427.png",
       "backImage": "",
       "active": true,
       "demo": false,
