@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d300b327-745f-4223-9b1c-5d4b105b46de",
+  "revision": "release-500045fd-e3e2-402c-9f73-dcce9c542c5f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8463,7 +8463,8 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christmas"
+        "Christmas",
+        "Kersfees"
       ],
       "description": "3cm x 12cm",
       "image": "catalogue-images/fd6666710f4f973ba3233a0e7660c24a1bd55074.png",
@@ -8559,7 +8560,8 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Christmas"
+        "Christmas",
+        "Kersfees"
       ],
       "description": "3cm x 12cm",
       "image": "catalogue-images/b5c9726fa18b27da6cc1a9d41a07070bbbb628be.png",
