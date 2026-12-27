@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a4c4e6ed-44db-42d5-a86e-a48ef55ccd2a",
+  "revision": "release-db581750-e001-4834-85f6-f311ea2b78f6",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1006,7 +1006,7 @@
       ],
       "description": "21cm x 18.5cm",
       "image": "catalogue-images/25d88fff10b6259f52c5decbc629596c5f751bdf.webp",
-      "frontImage": "catalogue-images/22e4820750a9508f492f98007cf91e1b4c342a6e.png",
+      "frontImage": "catalogue-images/2d9bd9d06b4eb6a829586d14844155f63f16f947.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1029,8 +1029,8 @@
         "Book merch"
       ],
       "description": "Jute Tote Bag",
-      "image": "catalogue-images/93b178d7498308377fbcd8e14325e7076336ebfc.png",
-      "frontImage": "catalogue-images/67f8b8c86f15564146f43f086f1a044cd03664df.png",
+      "image": "catalogue-images/6281362082a19abe1ea1ee6a46252c93a49928ef.webp",
+      "frontImage": "catalogue-images/4ff668287c6e227a6caee4770f68ae7d2377e947.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1053,7 +1053,7 @@
         "Christmas"
       ],
       "description": "31cm x 36",
-      "image": "catalogue-images/a4d8d3cd0e868db1eb9f6d500de2c7e38541fbe0.png",
+      "image": "catalogue-images/c5386b1c61a82582708a2372cc81a0c8488987e7.webp",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -1066,9 +1066,9 @@
           "sku": "2.8",
           "color": "",
           "price": 130,
-          "image": "catalogue-images/e0c81600f88560342a51ba91fbc93a693deae9e5.png",
+          "image": "catalogue-images/f96c5a994d9a7d15859e44c4fa21ad2f212b0826.webp",
           "images": [
-            "catalogue-images/cc1db33ac1149b09eed503a620464a1b620f2b85.png"
+            "catalogue-images/bedf171e27fccb156af717237990de47ef5921e3.webp"
           ],
           "stock": null,
           "active": true
@@ -1079,9 +1079,9 @@
           "sku": "2.7",
           "color": "",
           "price": 130,
-          "image": "catalogue-images/6f52e1808a0b334e526fa40ac4b9fa362b3b44b1.png",
+          "image": "catalogue-images/626487dc28608a9cc1899144e0dc0b5341b66b31.webp",
           "images": [
-            "catalogue-images/37776442f184bfd2790be5a0b431f05fca805a97.png"
+            "catalogue-images/d41fcedc4037d6043affb89e8f54518a6c9b6c38.webp"
           ],
           "stock": null,
           "active": true
@@ -1092,9 +1092,9 @@
           "sku": "2.9",
           "color": "",
           "price": 130,
-          "image": "catalogue-images/a4d8d3cd0e868db1eb9f6d500de2c7e38541fbe0.png",
+          "image": "catalogue-images/c5386b1c61a82582708a2372cc81a0c8488987e7.webp",
           "images": [
-            "catalogue-images/608e95fa1123d43644ea9e80f2657ba8a9ff27f3.png"
+            "catalogue-images/1e015a265779d1ef4fe3f9c049c23a31cd82cf64.webp"
           ],
           "stock": null,
           "active": true
@@ -1105,9 +1105,9 @@
           "sku": "2.21",
           "color": "",
           "price": null,
-          "image": "catalogue-images/d0522709f7cfa9ad47e1e3242aa20baf192a8cf9.png",
+          "image": "catalogue-images/dfe768f24c8898ec8aa8045ab117b78ed6b94039.webp",
           "images": [
-            "catalogue-images/17213e2dff8b03e20576f29151fe935a883e3290.png"
+            "catalogue-images/266fa2614a3f6aa7d82abe6c090cccff2f78c4e5.webp"
           ],
           "stock": null,
           "active": true
@@ -1118,9 +1118,9 @@
           "sku": "2.23",
           "color": "",
           "price": 120,
-          "image": "catalogue-images/36407a68369f38e712ade386bd2b705d7aabf19a.png",
+          "image": "catalogue-images/281f168df2cddae5f64233b6166ecdad7194f1bf.webp",
           "images": [
-            "catalogue-images/87f3366d635fe70df0376059289999b978c5ea81.png"
+            "catalogue-images/1c9d28a3e7a5d17b99b66dbeeae61c7f9ac84635.webp"
           ],
           "stock": null,
           "active": true
@@ -1143,8 +1143,8 @@
         "Gifts"
       ],
       "description": "31cm x 36cm",
-      "image": "catalogue-images/99b024565894b05ce5f88ecc0beffd524b396bff.png",
-      "frontImage": "catalogue-images/057443c1eabcf865f722318e284ff6fe8c3f9153.png",
+      "image": "catalogue-images/c913e007c36668201c856412c7a0c42d92a09867.webp",
+      "frontImage": "catalogue-images/1cfe3afea89e6bc8f8ce38104e03a309ec91a47b.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1167,8 +1167,8 @@
         "Book merch"
       ],
       "description": "31cm x 36cm",
-      "image": "catalogue-images/67c206980397880ba87f87a546e06fc1ffa22a8f.png",
-      "frontImage": "catalogue-images/955b12b3dd77f3a83f53f75dbebc76a9684bbf03.png",
+      "image": "catalogue-images/e6269a28fa1dc96fbbd64b58d30f901cf86a24d9.webp",
+      "frontImage": "catalogue-images/d22564453ae284bed16ab337ec776e77e4e044e1.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1191,8 +1191,8 @@
         "Gaming"
       ],
       "description": "31cm x 36cm",
-      "image": "catalogue-images/6be2383617eedf256b0d987df15ab698acc0348f.png",
-      "frontImage": "catalogue-images/a32f4de5980daae1c7f0b60877cb9cf28b439549.png",
+      "image": "catalogue-images/20f82861d60df5043d857dd5b78f95db2db9a7fa.webp",
+      "frontImage": "catalogue-images/36f9794a7dc3271e94781ddcbee67d3383589a3f.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1204,9 +1204,9 @@
           "sku": "2.2",
           "color": "",
           "price": 120,
-          "image": "catalogue-images/6be2383617eedf256b0d987df15ab698acc0348f.png",
+          "image": "catalogue-images/20f82861d60df5043d857dd5b78f95db2db9a7fa.webp",
           "images": [
-            "catalogue-images/a32f4de5980daae1c7f0b60877cb9cf28b439549.png"
+            "catalogue-images/36f9794a7dc3271e94781ddcbee67d3383589a3f.webp"
           ],
           "stock": null,
           "active": true
@@ -1217,9 +1217,9 @@
           "sku": "2.3",
           "color": "",
           "price": 120,
-          "image": "catalogue-images/26bf2e9f2ae01b92848ecbf5d2254ed30fd0c094.png",
+          "image": "catalogue-images/d814b9279923faefa258ee90bf982c76fd9e7b41.webp",
           "images": [
-            "catalogue-images/41957d5c8e311faf0f4a457ed3aea277ec50d1e7.png"
+            "catalogue-images/07cadf050c86f733461098feb9f37b306fb6d06e.webp"
           ],
           "stock": null,
           "active": true
@@ -1242,7 +1242,7 @@
         "Book merch"
       ],
       "description": "31cm x 36cm",
-      "image": "catalogue-images/7e42d8d582d7004f9f4bb11d2855e5245de1017f.png",
+      "image": "catalogue-images/9f2962d2ecf1a158adbb87f49fea6d8fe61abc47.webp",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -1255,9 +1255,9 @@
           "sku": "2.4",
           "color": "",
           "price": 120,
-          "image": "catalogue-images/7e42d8d582d7004f9f4bb11d2855e5245de1017f.png",
+          "image": "catalogue-images/9f2962d2ecf1a158adbb87f49fea6d8fe61abc47.webp",
           "images": [
-            "catalogue-images/306d3e3d8b1605a948524779532ecd93b3058e83.png"
+            "catalogue-images/61cd6ffe1809494b74271a56b3eb7395a0cdee43.webp"
           ],
           "stock": null,
           "active": true
@@ -1268,9 +1268,9 @@
           "sku": "2.6",
           "color": "",
           "price": 120,
-          "image": "catalogue-images/232e7c15f7fb4b205a1252718d446bb0c647a031.png",
+          "image": "catalogue-images/f92384db9700f336fcf9247c3b0d36c2edddb70c.webp",
           "images": [
-            "catalogue-images/d98c548609962772e95e5a9b4823a3e4c006b947.png"
+            "catalogue-images/364383d954850f91002e8f4965b7d24372bfdbb4.webp"
           ],
           "stock": null,
           "active": true
@@ -1293,8 +1293,8 @@
         "Men"
       ],
       "description": "31cm x 36cm",
-      "image": "catalogue-images/4c803215e38c6a480555d0e6b3261dd0c556dcee.png",
-      "frontImage": "catalogue-images/2f0090a1f117c96cd20428e834aea75f2b813ff2.png",
+      "image": "catalogue-images/eb3a6659b48b61fb31a1795af5af834c21f0371b.webp",
+      "frontImage": "catalogue-images/e0f15894bf58e436f63ed2e18dd0cc0172d9828a.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1317,8 +1317,8 @@
         "Book merch"
       ],
       "description": "31cm x 36cm",
-      "image": "catalogue-images/92b4fe0ca046ac493918661d8b7ea662554474bb.png",
-      "frontImage": "catalogue-images/e4895edfcd931c7339fadb599f0d451e4bdc133d.png",
+      "image": "catalogue-images/fae354cd63bc6bb879f14b392bf84062fbf870c1.webp",
+      "frontImage": "catalogue-images/3ec13c75d86895cec565fb90058d76d091343d16.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1341,8 +1341,8 @@
         "Book merch"
       ],
       "description": "31cm x 36cm",
-      "image": "catalogue-images/73fdbdc217d2585b83b4077b893f1c2d70caefb2.png",
-      "frontImage": "catalogue-images/ef7006e9891e072148741b13f7efb3d8d08493b5.png",
+      "image": "catalogue-images/11848cd28bf3bba4453eb141b4ed0e250540babe.webp",
+      "frontImage": "catalogue-images/91f2dc5aa9399e5fddf3e4c1ee6b0136789682f7.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1365,8 +1365,8 @@
         "Book merch"
       ],
       "description": "31cm x 36cm",
-      "image": "catalogue-images/036413c4f016f0649d33670cb314f3135011ca23.png",
-      "frontImage": "catalogue-images/3afb3207c8549f76f5a104d44321d8069e87b215.png",
+      "image": "catalogue-images/3315016185ba76f3c0b7e63e160af7129bb5713e.webp",
+      "frontImage": "catalogue-images/c6bc052da311d9b253ca4b22c485d2f27e55b779.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1389,8 +1389,8 @@
         "Christmas"
       ],
       "description": "31cm x 36cm",
-      "image": "catalogue-images/e2500b5fb3655fe61bc5a92ffc6294ee83d14d29.png",
-      "frontImage": "catalogue-images/ec4f1dd083cf0b7057debe0c8f29108c8403d656.png",
+      "image": "catalogue-images/babe18afd63c29fa91015e2dab9d5e1ec97f405f.webp",
+      "frontImage": "catalogue-images/d6b6b06c1417c942853158f8839cc80be2f172d2.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1413,8 +1413,8 @@
         "Book merch"
       ],
       "description": "31cm x 36",
-      "image": "catalogue-images/c6debd56d3db22542fba68f0134add9698bfa00b.png",
-      "frontImage": "catalogue-images/23e7655aa94aa187ba01a2a8f03a3373a0c2e3dd.png",
+      "image": "catalogue-images/be6be601d2cb622733bd66fe1728599d64c2bb89.webp",
+      "frontImage": "catalogue-images/c5739befa5631bef793b256633a0e0a50868ab20.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1437,8 +1437,8 @@
         "Book merch"
       ],
       "description": "31cm x 36cm",
-      "image": "catalogue-images/11b6b0f0f1403234cd477dd89ba2dbc9a3fe3208.png",
-      "frontImage": "catalogue-images/c29f3e0196f84e49a2161b9347b35853deda333a.png",
+      "image": "catalogue-images/e613a2f36534523935dd4e1bcb8287676d1de141.webp",
+      "frontImage": "catalogue-images/e050bc74bcf5689e6196eb3874c54b343ef7fb3e.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1461,8 +1461,8 @@
         "Gifts"
       ],
       "description": "21xm x 18.5cm",
-      "image": "catalogue-images/3dbcd7b0c9bc28f7e126df425895618d2a2df845.png",
-      "frontImage": "catalogue-images/ca4c2c2b02efaa6f75511dfcd7fae444bddb8b8a.png",
+      "image": "catalogue-images/488afabfd638559693096ef4b0e5751a203e89bd.webp",
+      "frontImage": "catalogue-images/640020d466a01d9f1935047e7b4c9bd9c2259064.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1485,8 +1485,8 @@
         "Gifts"
       ],
       "description": "21cm x 18.5cm",
-      "image": "catalogue-images/74756402a3faa385d947062d4fb61e5dd85ae346.png",
-      "frontImage": "catalogue-images/5244a92ff59a256c350338360c37601fef712916.png",
+      "image": "catalogue-images/ad4235b47f5fc2d782a6fbeecdb9daacbf91cfcd.webp",
+      "frontImage": "catalogue-images/42707eea9e8fb390e19e7924b4ec29107d3a2afe.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1509,8 +1509,8 @@
         "Gifts"
       ],
       "description": "21cm x 18.5cm",
-      "image": "catalogue-images/b0638782b9c2c5ec74a7c82effba4af363a46965.png",
-      "frontImage": "catalogue-images/1573022d6aab06422ea071083c4a04e8d5d3b5f6.png",
+      "image": "catalogue-images/c10fdc580e91b34ab414f766f04941c6d0fee8c9.webp",
+      "frontImage": "catalogue-images/cffe68047f18e72b34a76301c39ff90b637a2e16.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1533,8 +1533,8 @@
         "Gifts"
       ],
       "description": "21cm x 18.5cm",
-      "image": "catalogue-images/10d8ac074761e702a6a8647c98e8d8826c31f200.png",
-      "frontImage": "catalogue-images/acf0776eb33a322f37cdeb71dd1928fced1688c6.png",
+      "image": "catalogue-images/6297663b8794236c354d3746ef218cf2646977c1.webp",
+      "frontImage": "catalogue-images/b43ccc209331da77151e76d5bcdab5013f63762a.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1557,8 +1557,8 @@
         "Gifts"
       ],
       "description": "21cm x 18.5cm",
-      "image": "catalogue-images/731e38dd848d9ed610fb70bd179e136ed3866e71.png",
-      "frontImage": "catalogue-images/57c1873c0160a34d458427f39aa6492786474abf.png",
+      "image": "catalogue-images/78dccba5cbb2c985c263a31f84901b4a9ef224b8.webp",
+      "frontImage": "catalogue-images/5a5331fd9d846ac491239234304706ea8a814974.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1581,7 +1581,7 @@
         "Gifts"
       ],
       "description": "21cm x 18.5cm",
-      "image": "catalogue-images/bf62941c05d0332645d8429ed0994c9a80d58566.png",
+      "image": "catalogue-images/1364da465ff486abe5763350a8dcbb20b4e753d2.webp",
       "frontImage": "catalogue-images/d59b9a8505d4ca7b1516e0f4e227b68d3daae1ce.png",
       "backImage": "",
       "active": true,
@@ -8642,7 +8642,7 @@
       "description": "Including Glass Can Cup, Bamboo Lid, Glass Straw and Canvas Tote Bag",
       "image": "catalogue-images/c18ff3fd84c1f01e1715cf27cb8ad32060e65411.png",
       "frontImage": "catalogue-images/a177413a57b2f528a63889e7961df13e4bb08219.png",
-      "backImage": "catalogue-images/c29f3e0196f84e49a2161b9347b35853deda333a.png",
+      "backImage": "catalogue-images/e050bc74bcf5689e6196eb3874c54b343ef7fb3e.webp",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
@@ -8738,7 +8738,7 @@
       "description": "Including Glass Can Cup, Bamboo Lid, Glass Straw & Canvas Tote Bag",
       "image": "catalogue-images/f4f8618a0452ec56b651a32bea62e2f15dde9fdc.png",
       "frontImage": "catalogue-images/d824f097d33fdfbdea49cd7f1cf22d44880fbf33.png",
-      "backImage": "catalogue-images/3afb3207c8549f76f5a104d44321d8069e87b215.png",
+      "backImage": "catalogue-images/c6bc052da311d9b253ca4b22c485d2f27e55b779.webp",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
