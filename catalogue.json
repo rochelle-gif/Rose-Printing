@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-bfcea0ed-08b1-451e-8b9c-83d802497037",
+  "revision": "release-bb0d67b5-52fc-4922-aa56-2c0482831324",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2388,7 +2388,7 @@
           "price": 40,
           "image": "catalogue-images/449145aba108d7edb64e1518e00943367a72ca68.webp",
           "images": [
-            "catalogue-images/34b71d1e63f957230005102f5f05868b57a8dfe9.png"
+            "catalogue-images/65489d8fe4ed347255167ac5c29dae8c3ced77f7.webp"
           ],
           "stock": null,
           "active": true
@@ -2399,9 +2399,9 @@
           "sku": "5.21",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/617d7eb03344e1976140678ea71a12b21bfc6e64.png",
+          "image": "catalogue-images/4c3ea22ec6ec5af8a78b1a6aa2636dae043b18d0.webp",
           "images": [
-            "catalogue-images/1a86e17fe74143f62ac00cd67d4227bcfa770217.png"
+            "catalogue-images/ffed9cad1123eca685fc7f78fbc03704eb581a0c.webp"
           ],
           "stock": null,
           "active": true
@@ -2412,9 +2412,9 @@
           "sku": "5.22",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/558836ba9f1b55baadc3d4b7d4ee4646dca598a3.png",
+          "image": "catalogue-images/f77c54c522310d949a7425bd16f4bad70fff5d55.webp",
           "images": [
-            "catalogue-images/f251e07f6b6c78ee5b1bb3d48c313dd63bac8b71.png"
+            "catalogue-images/37d23ecb37ffd06c73e39e3e5e4668583080f936.webp"
           ],
           "stock": null,
           "active": true
@@ -2515,9 +2515,9 @@
           "sku": "5.23",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/ca71b1db74a1fa2495e3d1d105e66d3713371863.png",
+          "image": "catalogue-images/ef04a361899cfcc9e89f562b8cedcbd03c97d28f.webp",
           "images": [
-            "catalogue-images/c57505790a279a6cc0f9b54ca70f41215e9d8c32.png"
+            "catalogue-images/5471e7a49a3705132f5dc101d5e770b83b62c395.webp"
           ],
           "stock": null,
           "active": true
@@ -2528,9 +2528,9 @@
           "sku": "5.24",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/223101a9d85f960a2981db61bc334f5c5adb0230.png",
+          "image": "catalogue-images/ac16f16ee32933da10eec348903a605e021bae40.webp",
           "images": [
-            "catalogue-images/1e2ed59636a11fb11ab7d1768ce8b16a051b85cb.png"
+            "catalogue-images/91e2325c07e7687eb4b3c7b75bbfc538a8d98fbb.webp"
           ],
           "stock": null,
           "active": true
@@ -2541,9 +2541,9 @@
           "sku": "5.25",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/b069a6f130d5b6f0ca5e26c2f120ce2fc61d0388.png",
+          "image": "catalogue-images/523aa74f149ffac8b4e1e0e3c0d6889163550aba.webp",
           "images": [
-            "catalogue-images/a5b47b0607507ae5380e72bba043eade26f2c07e.png"
+            "catalogue-images/8f4ad049ff72f8d5cf792e163b44540b94d30741.webp"
           ],
           "stock": null,
           "active": true
@@ -2592,9 +2592,9 @@
           "sku": "5.26",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/3df7b7540dcc0a814f22f2965ec7eeeb3f78cf7f.png",
+          "image": "catalogue-images/12c7a1dc8578a6754b9a1cb34d7303fc2d1314c4.webp",
           "images": [
-            "catalogue-images/601043e9c1756168c15d3dc97c2d64f231c25755.png"
+            "catalogue-images/381c35f2d41e5bb7a5669b47d78669a4f96e79a0.webp"
           ],
           "stock": null,
           "active": true
@@ -2605,9 +2605,9 @@
           "sku": "5.27",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/be582878285f4eac12a7a0110e773f4b4c501d63.png",
+          "image": "catalogue-images/b5dbd07501d5eb70fd69facb63fa62af831b9a31.webp",
           "images": [
-            "catalogue-images/2ea937a5e2ae4a62485ef6f31b8a069ff0bbc03c.png"
+            "catalogue-images/a92e5def819bf22c173567e29fdea4d4bba1f0f0.webp"
           ],
           "stock": null,
           "active": true
@@ -2618,9 +2618,9 @@
           "sku": "5.28",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/7f112785d38b2f07c64d403d12644368aae397f6.png",
+          "image": "catalogue-images/218868685ff2099e96d92030f9a9c7fdbeff8a2d.webp",
           "images": [
-            "catalogue-images/526de7fc5617dfe5fbcf785d419fe214b2997853.png"
+            "catalogue-images/d3a49aedc728f5b8650ca3269d6ae89b2eb6f81d.webp"
           ],
           "stock": null,
           "active": true
@@ -2734,9 +2734,9 @@
           "sku": "5.29",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/504f78fe1de8eb65d48d05d771d4110bd38af8d7.png",
+          "image": "catalogue-images/549c117175c040a9b5e30c366dcecd2923b26f0b.webp",
           "images": [
-            "catalogue-images/27ffa1b74690c7569f2b3d496bcb5602b6a7d20b.png"
+            "catalogue-images/a79cf3479aa57c65094c07b75d0ec7ae35e4267e.webp"
           ],
           "stock": null,
           "active": true
@@ -2747,9 +2747,9 @@
           "sku": "5.30",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/04074a732434d0f2f591a9418fb675f6d79b9c90.png",
+          "image": "catalogue-images/92ebf5ddea990ece03641aa11a6c9f4b77f2a4ed.webp",
           "images": [
-            "catalogue-images/e205b8300e495fa035fec8c4e2000de2fb581e2d.png"
+            "catalogue-images/cabb46d6de7f7958752f35fbca79e39c505bc9ad.webp"
           ],
           "stock": null,
           "active": true
@@ -2760,9 +2760,9 @@
           "sku": "5.31",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/af1c980effa71c9c14ccd87962b04b57f32a1836.png",
+          "image": "catalogue-images/aeecc6d14375481cb7721ae94115d8ea581b4fd9.webp",
           "images": [
-            "catalogue-images/0f936c62952c6db4e5f2c3d8ea567a56f1a2d62d.png"
+            "catalogue-images/31b0e8a5549773c9eb1b363be710da5223768128.webp"
           ],
           "stock": null,
           "active": true
@@ -2773,9 +2773,9 @@
           "sku": "5.32",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/82f7de990a365539ab2df4614ec0f2bf61a23368.png",
+          "image": "catalogue-images/c967968ae1e8b70827ab1cf1f3d3c5c61fd8e2d4.webp",
           "images": [
-            "catalogue-images/a010fdc9af488c9c1fc8a291ad3af5d08dee0842.png"
+            "catalogue-images/67ea8862a2905f692bf92991376845a6979e450f.webp"
           ],
           "stock": null,
           "active": true
@@ -2786,9 +2786,9 @@
           "sku": "5.33",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/347eaa15a0e449fccd3dbf588c4237777fb62b8e.png",
+          "image": "catalogue-images/326c5dddefa30ff1b77b753510045985f069f453.webp",
           "images": [
-            "catalogue-images/95be7685271c9c6c4af1cba715853397ee2b5199.png"
+            "catalogue-images/8d591757a78b565dcfa0ac55c139727c161a9d74.webp"
           ],
           "stock": null,
           "active": true
@@ -2799,9 +2799,9 @@
           "sku": "5.34",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/3374d79348536780149605351c3d48bbff8e1f8e.png",
+          "image": "catalogue-images/337eb0d6e809949e820c1d657882cdd32c550f08.webp",
           "images": [
-            "catalogue-images/f326edd2d641da9108ef8cebc23c1cbe82ea5123.png"
+            "catalogue-images/2501b1fd7027027ce1d12373a862403faee524de.webp"
           ],
           "stock": null,
           "active": true
@@ -2865,9 +2865,9 @@
         "Christmas"
       ],
       "description": "Stainless Steel Skinny Tumbler with Lid and Straw 20oz 600ml",
-      "image": "catalogue-images/dbbc36f36a3a40914ec33c9aead2dcc823d403f9.png",
-      "frontImage": "catalogue-images/fa4303cb99bb59962994206f93e979658a232aa9.png",
-      "backImage": "catalogue-images/2fb85fc84dd14b321853b0255255532c0d552b2f.png",
+      "image": "catalogue-images/4f471136098390293e060fe15bd310a42b828a9c.webp",
+      "frontImage": "catalogue-images/b3a301d31f334775e4bfa928e963cefd21e47fd5.webp",
+      "backImage": "catalogue-images/0dd5b0203497e0b609e12e5228818488ac96b65f.webp",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
@@ -2887,9 +2887,9 @@
       "promotion": false,
       "categories": [],
       "description": "Stainless Steel Skinny Tumbler with Lid and Straw 20oz 600ml",
-      "image": "catalogue-images/434c130a868b445231be559fbba9b941311684ff.png",
-      "frontImage": "catalogue-images/190f0fff72d96f65747229d9ab2bbc9bd20f09a1.png",
-      "backImage": "catalogue-images/507e48de1a55e5b52b8d414c9a0c3937c16571cb.png",
+      "image": "catalogue-images/24dbdf2e9ff9b6777e9b478c2369a44008b406bc.webp",
+      "frontImage": "catalogue-images/4de414c9a5dba5e31434dbad83d238af954a617b.webp",
+      "backImage": "catalogue-images/ecee5813929d29468d12a993f66b3dd41097f1d3.webp",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
@@ -2911,8 +2911,8 @@
         "Christmas"
       ],
       "description": "10cm x 15cm",
-      "image": "catalogue-images/ae4d474744be7f0f9384599c4cf8270f869dfc0c.png",
-      "frontImage": "catalogue-images/3e64003baab46d4830bfe2b9577ecc03fb47ae21.png",
+      "image": "catalogue-images/218a6a99a906b68dd9b9077638eed4e92faec37a.webp",
+      "frontImage": "catalogue-images/bfff9314d4566dcbd909037786c32ec7d0e0d3fb.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -2935,8 +2935,8 @@
         "Christmas"
       ],
       "description": "10cm x 15cm",
-      "image": "catalogue-images/bdd910270d6d989576be597fe0e9e885c12d6ab2.png",
-      "frontImage": "catalogue-images/4b202ea26ae436e955eabafc88fd91f5e07513ae.png",
+      "image": "catalogue-images/4cfa9ed40595de4853aed1db60bdba46aed63129.webp",
+      "frontImage": "catalogue-images/99135ab45ad8d7a4af662c2a646a54618f9b8a02.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -2959,8 +2959,8 @@
         "Christmas"
       ],
       "description": "10cm x 15cm",
-      "image": "catalogue-images/b68c100fb4fb337164e64fff71aa6ed07a9d4086.png",
-      "frontImage": "catalogue-images/ee5f7432bf85cb623323c4e0ee39446d23d0038a.png",
+      "image": "catalogue-images/a44522dd6f6bf957628f51e51267d4482358c920.webp",
+      "frontImage": "catalogue-images/7309dc8c36f70c902c52e4cdb3f6a72d8bfc0c18.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -2983,8 +2983,8 @@
         "Kersfees"
       ],
       "description": "10cm x 15cm",
-      "image": "catalogue-images/a19cc9e6352d26dea6518c89fa6ab22942738912.png",
-      "frontImage": "catalogue-images/8c28cb1376290765d3659d6d7f1ba0439cfe66ed.png",
+      "image": "catalogue-images/51f641b8d5ec93e7c83b0c8a1db0d55d13a9dd8d.webp",
+      "frontImage": "catalogue-images/415f9eb2c57c08ead9a2b999081f5713fa8826a6.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -3007,8 +3007,8 @@
         "Kersfees"
       ],
       "description": "10cm x 15cm",
-      "image": "catalogue-images/748c7e0a6e163f8bb3e9e2b404e8e9e68c83dde2.png",
-      "frontImage": "catalogue-images/7e285fac16b1c53d9b0cfd85a23020837ed4b178.png",
+      "image": "catalogue-images/ae6149a924b3a5988a655f02312fdc81f16dee53.webp",
+      "frontImage": "catalogue-images/c4481b6a0ba4c334e0ccc8985a0478075874c0a6.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -3031,7 +3031,7 @@
         "Afrikaans"
       ],
       "description": "10cm x 15cm",
-      "image": "catalogue-images/7d195efa68b3ec4ed57700f64d283ca7c2a6fbc8.png",
+      "image": "catalogue-images/c557a935f105a019b6a8c834a9f2e7290f24d940.webp",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -3134,8 +3134,8 @@
         "Kids"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/07e482efa371e1359940f1b61d01e3ade14f160f.png",
-      "frontImage": "catalogue-images/090ce4dda1b6a3cc7beeb3578f2b6a1fdb586269.png",
+      "image": "catalogue-images/79087c95ff24a46ac1b8cba500ec6cf85ae6552a.webp",
+      "frontImage": "catalogue-images/6a0d42cd72b6f82a5e300fd462158352fea22c38.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -3159,8 +3159,8 @@
         "Kersfees"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/557acc9da403c75a653297880934c21c7108b2c0.png",
-      "frontImage": "catalogue-images/de2da17bd4346c3199d07aea17ec3516501b0dbb.png",
+      "image": "catalogue-images/75cda46448c6cc6eb1f550f5ab2a9b80c6510df9.webp",
+      "frontImage": "catalogue-images/a7da0bc3a1d79e1d8ffe4ea167a9911824f88e36.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -3172,9 +3172,9 @@
           "sku": "18",
           "color": "#f5382d",
           "price": 150,
-          "image": "catalogue-images/557acc9da403c75a653297880934c21c7108b2c0.png",
+          "image": "catalogue-images/75cda46448c6cc6eb1f550f5ab2a9b80c6510df9.webp",
           "images": [
-            "catalogue-images/de2da17bd4346c3199d07aea17ec3516501b0dbb.png"
+            "catalogue-images/a7da0bc3a1d79e1d8ffe4ea167a9911824f88e36.webp"
           ],
           "stock": null,
           "active": true
