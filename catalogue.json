@@ -7,7 +7,14 @@
       "department": "printing",
       "image": "demo:0",
       "active": true,
-      "subcategories": []
+      "subcategories": [
+        {
+          "id": "cup-accessories",
+          "name": "Accessories",
+          "image": "demo:sub-cup-accessories",
+          "active": true
+        }
+      ]
     },
     {
       "id": "tote-bags",
@@ -421,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-67bbbab0-43e0-4487-b4db-41e09add38ff",
+  "revision": "release-b05e9a99-7ae7-4efa-8e57-899eabac3de4",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -448,7 +455,7 @@
     "UV & DTF Printed",
     "Sublimation Printed"
   ],
-  "updates": 1,
+  "updates": 2,
   "pausedFilters": [],
   "products": [
     {
@@ -12334,6 +12341,13 @@
       "price": 150
     },
     {
+      "id": "d-glass-can-cups--cup-accessories",
+      "title": "Glass Can Cup Accessories",
+      "text": "Glass Can Cup Accessories",
+      "link": "glass-can-cups/cup-accessories",
+      "auto": "Glass Can Cup Accessories"
+    },
+    {
       "id": "d-canvas-tote-bag",
       "title": "Canvas Tote Bag",
       "text": "31cm x 36cm",
@@ -12715,36 +12729,40 @@
       "lead": "We’re a mother-and-daughter team doing what we love most: creating thoughtful gifts that celebrate what you love most.",
       "body": "Rose Printing and Nail It bring two of our favourite creative worlds together. From personalised printed gifts and bookish finds to hand-painted press-on nails and nail essentials, we love helping people find something that feels truly special.\n\nFor us, it’s the little things that matter — a gift made for someone you love, a design that expresses your personality, or a little treat just for you. We want every order to bring a big smile.\n\nBased in the East Rand, Gauteng, we serve customers across South Africa through nationwide courier delivery. Thank you for supporting our mother-and-daughter business."
     },
+    "contact": {
+      "phone": "",
+      "email": "printingbyrose@gmail.com"
+    },
     "faqs": [
       {
         "id": "faq-01",
         "topic": "Orders & payments",
         "question": "How do I place an order?",
-        "answer": "Browse either shop, add the products and variants you would like to your shopping bag, select locker or door delivery, and send your order via WhatsApp. We will confirm the details and next steps with you."
+        "answer": "Browse either shop, add the products and variants you would like to your shopping bag, select locker or door delivery, and place your order. We will send you the details and next steps."
       },
       {
         "id": "faq-02",
         "topic": "Orders & payments",
         "question": "Can I order from Rose Printing and Nail It together?",
-        "answer": "Yes. You can add products from both shops to the same bag. Mixed orders go to Rose; orders containing only Nail It products go to Rochelle."
+        "answer": "Yes. You can add products from both shops to the same bag and place one order."
       },
       {
         "id": "faq-03",
         "topic": "Orders & payments",
         "question": "Can I order through WhatsApp instead of the website?",
-        "answer": "Yes. Send the relevant shop a message with the products, colours, quantities or custom artwork you would like."
+        "answer": "Please place your order here on the website, so that you get an order number and an invoice. For custom designs or bulk orders, you are welcome to contact us first."
       },
       {
         "id": "faq-04",
         "topic": "Orders & payments",
         "question": "How do I pay for my order?",
-        "answer": "There is no online payment gateway. After confirming product availability, the order total and courier option on WhatsApp, we will provide payment instructions."
+        "answer": "You pay by EFT. Your invoice shows the total and our banking details. Reply to the invoice email with your proof of payment."
       },
       {
         "id": "faq-05",
         "topic": "Orders & payments",
         "question": "When is my order confirmed?",
-        "answer": "Your WhatsApp order is a request, not an automatic payment or reservation. We will confirm availability, the final cost, payment arrangements and the expected turnaround directly with you."
+        "answer": "We start on your order once we have received your payment. For custom designs, we first confirm the price with you."
       },
       {
         "id": "faq-06",
@@ -12774,7 +12792,7 @@
         "id": "faq-10",
         "topic": "Courier & delivery",
         "question": "What is the courier fee?",
-        "answer": "Locker delivery is R69–R119 and door delivery is R89–R186. Courier fees are subject to change and the final fee will be confirmed on WhatsApp. The website subtotal excludes courier charges."
+        "answer": "Locker delivery is R80 and door delivery is R100. The sub-total in your bag excludes the courier fee."
       },
       {
         "id": "faq-11",
@@ -12804,7 +12822,7 @@
         "id": "faq-15",
         "topic": "Printing & personalised gifts",
         "question": "Can I request a personalised or custom design?",
-        "answer": "Send Rose your design idea, preferred wording, product, photo or inspiration via WhatsApp. We will confirm what can be made and share the order details with you."
+        "answer": "Send us your design idea, preferred wording, product, photo or inspiration. We will confirm what can be made and share the order details with you."
       },
       {
         "id": "faq-16",
@@ -12828,7 +12846,7 @@
         "id": "faq-19",
         "topic": "Printing & personalised gifts",
         "question": "Do you offer custom bookish or Afrikaans designs?",
-        "answer": "Browse the available themes on the Rose Printing shop page or send your preferred design, wording or requirements to Rose so we can confirm the available options."
+        "answer": "Browse the available themes on the Rose Printing shop page or send your preferred design, wording or requirements to us so we can confirm the available options."
       },
       {
         "id": "faq-20",
@@ -12840,31 +12858,31 @@
         "id": "faq-21",
         "topic": "Nail It",
         "question": "How do I choose my nail size or shape?",
-        "answer": "Where a press-on set has size or shape options, choose the appropriate variant. If you are unsure, message Rochelle before ordering for guidance on measurements and fit."
+        "answer": "Where a press-on set has size or shape options, choose the appropriate variant. If you are unsure, message us before ordering for guidance on measurements and fit."
       },
       {
         "id": "faq-22",
         "topic": "Nail It",
         "question": "Can I order a custom hand-painted press-on nail set?",
-        "answer": "Contact Rochelle with your preferred colours, style, shape, size and inspiration. We will confirm the design possibilities, price and turnaround."
+        "answer": "Contact us with your preferred colours, style, shape, size and inspiration. We will confirm the design possibilities, price and turnaround."
       },
       {
         "id": "faq-23",
         "topic": "Nail It",
         "question": "How do I choose a gel polish shade?",
-        "answer": "Open the gel polish listing and select one or several shades. Tap a selected shade again to deselect it, then add all chosen shades to your bag together. Ask Rochelle if you need help confirming a colour."
+        "answer": "Open the gel polish listing and select one or several shades. Tap a selected shade again to deselect it, then add all chosen shades to your bag together. Ask us if you need help confirming a colour."
       },
       {
         "id": "faq-24",
         "topic": "Nail It",
         "question": "How do I apply, remove or care for my press-on nails?",
-        "answer": "Follow the instructions supplied with your specific set and application products. If you need guidance for your particular products, contact Rochelle."
+        "answer": "Follow the instructions supplied with your specific set and application products. If you need guidance for your particular products, contact us."
       },
       {
         "id": "faq-25",
         "topic": "Nail It",
         "question": "Which lamp, base coat or top coat should I use with a nail product?",
-        "answer": "Compatibility and instructions vary by product. Check the manufacturer’s instructions and ask Rochelle to confirm the specifications before buying or using the product."
+        "answer": "Compatibility and instructions vary by product. Check the manufacturer’s instructions and ask us to confirm the specifications before buying or using the product."
       },
       {
         "id": "faq-26",
@@ -12882,7 +12900,7 @@
         "id": "faq-28",
         "topic": "Support & returns",
         "question": "Who do I contact if I have a question about my order?",
-        "answer": "For Rose Printing or mixed orders, WhatsApp Rose on 073 261 1410. For Nail It-only orders, WhatsApp Rochelle on 071 009 5361."
+        "answer": "Reply to your order email, or email printingbyrose@gmail.com with your order number."
       }
     ]
   }
