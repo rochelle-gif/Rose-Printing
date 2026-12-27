@@ -1076,6 +1076,7 @@ body[data-page="printing"] #shopBrandPlate{display:none!important}
 @media(max-width:850px){.nav-shell .nav-links .nav-menu a[data-route-link]{font-size:14px}.nav-shell .nav-links .mobile-menu-toggle,.nav-shell .bag-btn{font-size:14px}.home-order{font-size:15px;padding:10px 12px}}
 @media(max-width:600px){.shop-request-row{padding:12px 14px}.shop-request-row .btn{width:100%}.custom-request-fields{padding:11px}.delivery-price{margin-left:0;width:100%;padding-left:22px}.home-order{font-size:14px}}
 /* Checkout */
+.co-closed{display:grid;gap:10px;padding-top:12px}
 .co-form,.co-done{display:grid;gap:12px}.co-form h3,.co-done h3{font-size:18px;margin-top:6px}.co-two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .co-form .admin-field{gap:5px;min-width:0}.co-form .admin-field input{width:100%;min-width:0;font-size:16px;min-height:44px}.co-group{display:grid;gap:12px}
 .co-totals{display:grid;gap:5px;font-size:14px}.co-totals div{display:flex;justify-content:space-between;gap:12px}.co-totals .co-total{font-weight:700;font-size:18px;border-top:1px solid var(--line);padding-top:7px}
@@ -1478,7 +1479,7 @@ body[data-page="printing"] .shop-hero-copy,body[data-page="nail-it"] .shop-hero-
       </section>
       <div id="collectionProducts" class="hide">
         <div class="collection-toolbar"><a class="back-link" id="backCollections" data-site-route="printing" href="/roseprinting">← All product collections</a><span id="currentCollection" class="collection-caption"></span></div>
-      <div id="demoBanner" class="demo-banner hide"><strong>Sample catalogue:</strong> example photos, shade colours, product names and prices. These are illustrative examples. Confirm your preferred design and price on WhatsApp.</div>
+      <div id="demoBanner" class="demo-banner hide"><strong>Sample catalogue:</strong> example photos, shade colours, product names and prices. These are illustrative examples. Confirm your preferred design and price with us.</div>
       <div id="extraCards" class="extra-cards"></div>
       <div id="stickerColours" class="sticker-colours hide" role="group" aria-label="Colours"></div>
         <div class="filters" id="productFilters">
@@ -1542,9 +1543,7 @@ body[data-page="printing"] .shop-hero-copy,body[data-page="nail-it"] .shop-hero-
     <p class="quiet">We will confirm the custom design and price with you.</p></div>
     <p class="quiet hide" id="coLoading">One moment…</p>
     <div id="coDelivery"><fieldset class="delivery-options"><legend>Courier option</legend><label class="radio-card"><input name="delivery" type="radio" form="coForm" required value="Locker"> Locker delivery <span class="delivery-price" id="feeLocker">R80</span></label><label class="radio-card"><input name="delivery" type="radio" form="coForm" required value="Door delivery"> Door delivery <span class="delivery-price" id="feeDoor">R100</span></label></fieldset></div>
-    <div id="waCheckout" class="wa-checkout"><p class="checkout-note">The sub-total excludes the courier fee.</p><p id="recipient" class="recipient"></p>
-    <a class="btn btn-teal full" id="checkoutButton" aria-disabled="true" target="_blank" rel="noopener noreferrer">Send order on WhatsApp ↗</a><button class="btn btn-outline full" id="copyOrder">Copy order message</button>
-    <details><summary class="quiet">Preview your order message</summary><pre class="message-preview" id="messagePreview"></pre></details></div>
+    <div id="coClosed" class="co-closed hide"><p id="coClosedText"></p><button type="button" class="btn btn-main full" id="coRetry">Try again</button><a class="btn btn-outline full" data-contact-mail href="mailto:printingbyrose@gmail.com">Email us</a></div>
     <button type="button" class="btn btn-main full hide" id="coStart">Checkout</button>
     <form id="coForm" class="co-form hide" autocomplete="on">
       <h3>Your details</h3>
@@ -1557,7 +1556,7 @@ body[data-page="printing"] .shop-hero-copy,body[data-page="nail-it"] .shop-hero-
       <div class="co-skip" aria-hidden="true"><label for="coWebsite">Leave this empty</label><input id="coWebsite" tabindex="-1" autocomplete="off"></div>
       <div id="coTotals" class="co-totals"></div><p id="coNote" class="checkout-note"></p>
       <p id="coError" class="form-error" role="alert"></p>
-      <button class="btn btn-main full" id="coPlace">Place order</button><button type="button" class="btn btn-outline full hide" id="coWhatsapp">Send my order as a message instead</button>
+      <button class="btn btn-main full" id="coPlace">Place order</button>
       <p class="quiet">We use your details only for this order.</p>
         </form>
         <p id="checkoutNote" class="danger-note"></p>
@@ -1601,7 +1600,7 @@ body[data-page="printing"] .shop-hero-copy,body[data-page="nail-it"] .shop-hero-
 <div class="dialog-head"><h2 id="editorTitle">Add product</h2><button class="close" data-close="productEditor" aria-label="Close product editor">×</button></div>
 <div class="dialog-body"><form id="productForm" class="admin-form">
   <div class="field-grid"><div class="admin-field"><label for="productName">Product name *</label><input id="productName" required maxlength="120" placeholder="e.g. UV gel polish"></div><div class="admin-field"><label for="productPrice">Base price (ZAR)</label><input id="productPrice" type="number" min="0" max="999999" step="0.01" required placeholder="150.00"></div></div>
-  <div class="admin-field"><label for="productSku">SKU (optional)</label><input id="productSku" maxlength="100" placeholder="e.g. RP-GLASS-001"><small class="quiet">Only included in the WhatsApp order message; not shown on product listings.</small></div>
+  <div class="admin-field"><label for="productSku">SKU (optional)</label><input id="productSku" maxlength="100" placeholder="e.g. RP-GLASS-001"><small class="quiet">Shown on invoices and in your stock report, not on product listings.</small></div>
   <div class="admin-field"><label for="productDepartment">Shop / order routing *</label><select id="productDepartment" required><option value="printing">Rose Printing — printed goods / other</option><option value="presson">Nail It — hand-painted press-on nails</option><option value="nailproduct">Nail It — nail products</option></select></div>
   <div class="admin-field"><label for="productCollection">Product category *</label><select id="productCollection" required></select><button type="button" class="text-btn admin-quick" id="quickNewCategory">+ Add product category with image</button></div>
   <div class="admin-field"><label for="productSubcategory">Product subcategory (optional)</label><small class="quiet">Leave blank to show the product under All Products.</small><select id="productSubcategory"></select><button type="button" class="text-btn admin-quick" id="quickNewSubcategory">+ Add product subcategory with image</button></div>
@@ -2368,7 +2367,7 @@ body[data-page="printing"] .shop-hero-copy,body[data-page="nail-it"] .shop-hero-
         "id": "faq-03",
         "topic": "Orders & payments",
         "question": "Can I order through WhatsApp instead of the website?",
-        "answer": "Yes. Send us a message with the products, colours, quantities or custom artwork you would like. Our details are on the Contact page."
+        "answer": "Please place your order here on the website, so that you get an order number and an invoice. For custom designs or bulk orders, you are welcome to contact us first."
       },
       {
         "id": "faq-04",
@@ -3011,7 +3010,7 @@ const DEFAULT_SITE_CONTENT={
       "id": "faq-03",
       "topic": "Orders & payments",
       "question": "Can I order through WhatsApp instead of the website?",
-      "answer": "Yes. Send us a message with the products, colours, quantities or custom artwork you would like. Our details are on the Contact page."
+      "answer": "Please place your order here on the website, so that you get an order number and an invoice. For custom designs or bulk orders, you are welcome to contact us first."
     },
     {
       "id": "faq-04",
@@ -3178,7 +3177,7 @@ function renderContact(){
  document.querySelectorAll('[data-contact-wa]').forEach(a=>{a.classList.toggle('hide',!c.phone);if(c.phone)a.href='https://wa.me/'+c.phone});
  document.querySelectorAll('[data-contact-number]').forEach(x=>{x.textContent=c.phone?phoneShown(c.phone):'Number coming soon'});
 }
-const OLD_ANSWERS=new Map([["Browse the available themes on the Rose Printing shop page or send your preferred design, wording or requirements to Rose so we can confirm the available options.", "Browse the available themes on the Rose Printing shop page or send your preferred design, wording or requirements to us so we can confirm the available options."], ["Browse either shop, add the products and variants you would like to your shopping bag, select locker or door delivery, and send your order via WhatsApp. We will confirm the details and next steps with you.", "Browse either shop, add the products and variants you would like to your shopping bag, select locker or door delivery, and place your order. We will send you the details and next steps."], ["Yes. You can add products from both shops to the same bag. Mixed orders go to Rose; orders containing only Nail It products go to Rochelle.", "Yes. You can add products from both shops to the same bag and place one order."], ["Yes. Send the relevant shop a message with the products, colours, quantities or custom artwork you would like.", "Yes. Send us a message with the products, colours, quantities or custom artwork you would like. Our details are on the Contact page."], ["There is no online payment gateway. After confirming product availability, the order total and courier option on WhatsApp, we will provide payment instructions.", "You pay by EFT. Your invoice shows the total and our banking details. Reply to the invoice email with your proof of payment."], ["Your WhatsApp order is a request, not an automatic payment or reservation. We will confirm availability, the final cost, payment arrangements and the expected turnaround directly with you.", "We start on your order once we have received your payment. For custom designs, we first confirm the price with you."], ["Send Rose your design idea, preferred wording, product, photo or inspiration via WhatsApp. We will confirm what can be made and share the order details with you.", "Send us your design idea, preferred wording, product, photo or inspiration. We will confirm what can be made and share the order details with you."], ["Where a press-on set has size or shape options, choose the appropriate variant. If you are unsure, message Rochelle before ordering for guidance on measurements and fit.", "Where a press-on set has size or shape options, choose the appropriate variant. If you are unsure, message us before ordering for guidance on measurements and fit."], ["Contact Rochelle with your preferred colours, style, shape, size and inspiration. We will confirm the design possibilities, price and turnaround.", "Contact us with your preferred colours, style, shape, size and inspiration. We will confirm the design possibilities, price and turnaround."], ["Open the gel polish listing and select one or several shades. Tap a selected shade again to deselect it, then add all chosen shades to your bag together. Ask Rochelle if you need help confirming a colour.", "Open the gel polish listing and select one or several shades. Tap a selected shade again to deselect it, then add all chosen shades to your bag together. Ask us if you need help confirming a colour."], ["Follow the instructions supplied with your specific set and application products. If you need guidance for your particular products, contact Rochelle.", "Follow the instructions supplied with your specific set and application products. If you need guidance for your particular products, contact us."], ["Compatibility and instructions vary by product. Check the manufacturer’s instructions and ask Rochelle to confirm the specifications before buying or using the product.", "Compatibility and instructions vary by product. Check the manufacturer’s instructions and ask us to confirm the specifications before buying or using the product."], ["For Rose Printing or mixed orders, WhatsApp Rose on 073 261 1410. For Nail It-only orders, WhatsApp Rochelle on 071 009 5361.", "Reply to your order email, or email printingbyrose@gmail.com with your order number."]]);
+const OLD_ANSWERS=new Map([["Yes. Send us a message with the products, colours, quantities or custom artwork you would like. Our details are on the Contact page.", "Please place your order here on the website, so that you get an order number and an invoice. For custom designs or bulk orders, you are welcome to contact us first."], ["Browse the available themes on the Rose Printing shop page or send your preferred design, wording or requirements to Rose so we can confirm the available options.", "Browse the available themes on the Rose Printing shop page or send your preferred design, wording or requirements to us so we can confirm the available options."], ["Browse either shop, add the products and variants you would like to your shopping bag, select locker or door delivery, and send your order via WhatsApp. We will confirm the details and next steps with you.", "Browse either shop, add the products and variants you would like to your shopping bag, select locker or door delivery, and place your order. We will send you the details and next steps."], ["Yes. You can add products from both shops to the same bag. Mixed orders go to Rose; orders containing only Nail It products go to Rochelle.", "Yes. You can add products from both shops to the same bag and place one order."], ["Yes. Send the relevant shop a message with the products, colours, quantities or custom artwork you would like.", "Please place your order here on the website, so that you get an order number and an invoice. For custom designs or bulk orders, you are welcome to contact us first."], ["There is no online payment gateway. After confirming product availability, the order total and courier option on WhatsApp, we will provide payment instructions.", "You pay by EFT. Your invoice shows the total and our banking details. Reply to the invoice email with your proof of payment."], ["Your WhatsApp order is a request, not an automatic payment or reservation. We will confirm availability, the final cost, payment arrangements and the expected turnaround directly with you.", "We start on your order once we have received your payment. For custom designs, we first confirm the price with you."], ["Send Rose your design idea, preferred wording, product, photo or inspiration via WhatsApp. We will confirm what can be made and share the order details with you.", "Send us your design idea, preferred wording, product, photo or inspiration. We will confirm what can be made and share the order details with you."], ["Where a press-on set has size or shape options, choose the appropriate variant. If you are unsure, message Rochelle before ordering for guidance on measurements and fit.", "Where a press-on set has size or shape options, choose the appropriate variant. If you are unsure, message us before ordering for guidance on measurements and fit."], ["Contact Rochelle with your preferred colours, style, shape, size and inspiration. We will confirm the design possibilities, price and turnaround.", "Contact us with your preferred colours, style, shape, size and inspiration. We will confirm the design possibilities, price and turnaround."], ["Open the gel polish listing and select one or several shades. Tap a selected shade again to deselect it, then add all chosen shades to your bag together. Ask Rochelle if you need help confirming a colour.", "Open the gel polish listing and select one or several shades. Tap a selected shade again to deselect it, then add all chosen shades to your bag together. Ask us if you need help confirming a colour."], ["Follow the instructions supplied with your specific set and application products. If you need guidance for your particular products, contact Rochelle.", "Follow the instructions supplied with your specific set and application products. If you need guidance for your particular products, contact us."], ["Compatibility and instructions vary by product. Check the manufacturer’s instructions and ask Rochelle to confirm the specifications before buying or using the product.", "Compatibility and instructions vary by product. Check the manufacturer’s instructions and ask us to confirm the specifications before buying or using the product."], ["For Rose Printing or mixed orders, WhatsApp Rose on 073 261 1410. For Nail It-only orders, WhatsApp Rochelle on 071 009 5361.", "Reply to your order email, or email printingbyrose@gmail.com with your order number."]]);
 const OLD_COURIER='Locker delivery is R69–R119 and door delivery is R89–R186. Courier fees are subject to change and the final fee will be confirmed on WhatsApp. The website subtotal excludes courier charges.',NEW_COURIER='Locker delivery is R80 and door delivery is R100. The sub-total in your bag excludes the courier fee.';
 function normalizeSiteContent(raw){
  const s=raw&&typeof raw==='object'?raw:DEFAULT_SITE_CONTENT;
@@ -3726,18 +3725,10 @@ function addSelectedVariants(id,ids){
 }
 function cartOrder(){
  const lines=cartLines(),custom=currentCustom(),onlyNails=!custom.active&&lines.length>0&&lines.every(({p})=>p.department!=='printing'),recipient=onlyNails?'Rochelle':'Rose',total=lines.reduce((sum,{p,v,qty})=>sum+cents(p,v)*qty,0);
- const list=lines.map(({p,v,qty})=>'• '+qty+' × '+p.name+((v?.sku||p.sku)?' (SKU: '+(v?.sku||p.sku)+')':'')+(v?' ('+p.variantLabel+': '+v.name+')':'')+' — '+format(cents(p,v)*qty));
- if(custom.active){const item=custom.item==='__other__'?custom.other.trim():custom.item;list.push('• Custom design request: '+(item||'[choose product type]')+' — Price to be confirmed'+(custom.description.trim()?'\n  Design details: '+custom.description.trim():''))}
- const courier=delivery==='Locker'?'Locker delivery (R80)':delivery==='Door delivery'?'Door delivery (R100)':'[select courier option]';
- const hasItems=lines.length>0||custom.active,ref=stats.api&&hasItems&&statsAllowed()?orderRef():'';
- const message='Hello,\n\nI would like to order the following products please:\n\n'+list.join('\n')+'\n\n*Sub-Total:* '+format(total)+(custom.active?' (excluding custom design quote)':'')+'\n\n*Courier Option:* '+courier+(ref?'\n\n*Order ref:* '+ref:'')+'\n\nThank you!';
- return {ref,lines,custom,recipient,total,message,demo:preview||lines.some(({p})=>p.demo),hasItems:lines.length>0||custom.active,short:lines.some(({p,v,qty})=>qty>stockLimit(p,v)),ready:(lines.length>0||custom.active)&&!lines.some(({p,v,qty})=>qty>stockLimit(p,v))&&!!delivery&&customValid(custom)};
+ return {lines,custom,recipient,total,demo:preview||lines.some(({p})=>p.demo),hasItems:lines.length>0||custom.active,short:lines.some(({p,v,qty})=>qty>stockLimit(p,v)),ready:(lines.length>0||custom.active)&&!lines.some(({p,v,qty})=>qty>stockLimit(p,v))&&!!delivery&&customValid(custom)};
 }
 function renderCheckoutState(){
- const o=cartOrder(),link0=$('checkoutButton');$('cartSummary').classList.toggle('hide',!o.hasItems);$('cartTotal').textContent=format(o.total);$('recipient').textContent='';link0.textContent=contactOf().phone?'Send order on WhatsApp ↗':'Send order by email ↗';$('messagePreview').textContent=o.message;
- const link=$('checkoutButton');link.setAttribute('aria-disabled',String(!o.ready||!catalogueOnline));if(o.ready&&catalogueOnline){link.href=contactLink(o.message,'Order from roseprinting.co.za'+(o.ref?' '+o.ref:''));link.target=contactOf().phone?'_blank':'_self'}else link.removeAttribute('href');
- $('copyOrder').disabled=!o.ready;
- $('checkoutNote').textContent=!catalogueOnline?'The current catalogue is unavailable. Refresh to order.':!o.hasItems?'':o.short?'Some items are out of stock or have fewer left. Please change them to continue.':!customValid(o.custom)?'Please select the custom product type and specify the item if Other is selected.':!delivery?'Choose a courier option to continue.':o.demo?'This is a sample or draft order. You can test the actual WhatsApp link; check the message before sending.':o.custom.active?'Custom design pricing will be confirmed separately.':'';
+ const o=cartOrder();$('cartSummary').classList.toggle('hide',!o.hasItems);$('cartTotal').textContent=format(o.total);
  renderCheckout(o);
 }
 function renderCart(){
@@ -3752,8 +3743,6 @@ $('customDescription').oninput=e=>{currentCustom().description=e.target.value;sa
 
 $('bagButton').onclick=()=>{askCheckout();renderCart();openDialog('cartDialog')};
 document.querySelectorAll('input[name=delivery]').forEach(i=>i.addEventListener('change',()=>{delivery=i.value;renderCart()}));
-$('checkoutButton').onclick=e=>{const o=cartOrder();if(!o.ready||!catalogueOnline){e.preventDefault();return}if(o.demo&&!confirm('This order includes sample products or comes from your private draft. Open the actual WhatsApp chat to test? You can review the message before sending.')){e.preventDefault();return}sendOrderStats(o)};
-$('copyOrder').onclick=async()=>{const o=cartOrder();if(!o.ready)return;try{await navigator.clipboard.writeText(o.message);toast('Order message copied');sendOrderStats(o)}catch{$('messagePreview').parentElement.open=true;const range=document.createRange();range.selectNodeContents($('messagePreview'));const s=getSelection();s.removeAllRanges();s.addRange(range);toast('Select and copy the order message')}};
 document.addEventListener('click',e=>{
  const d=e.target.closest('[data-detail]');if(d)openProduct(d.dataset.detail,d.dataset.preselect||'');
  const a=e.target.closest('[data-add]');if(a){const p=productById(a.dataset.add);if(p?.variants.length)addFromCard(p);else addProduct(a.dataset.add)}
@@ -4094,26 +4083,26 @@ if(matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: n
 }
 $('year').textContent=new Date().getFullYear();
 /* Shop statistics. Anonymous counts only: no names, numbers, cookies or visitor IDs are sent. */
-// Checkout. The Google Sheet says if it is switched on. If it is off or can't be reached, orders go by WhatsApp as before.
+// Checkout. The Google Sheet says if it is switched on. Orders only go through here.
 const checkout={mode:null,fees:{},asked:null,step:'bag',last:null,sent:null,busy:false};
 const checkoutOn=()=>!preview&&(checkout.mode==='on'||checkout.mode==='test'&&readStore('rose-no-track',false)===true);
 const courierFee=()=>{const f=delivery==='Locker'?checkout.fees.locker:delivery==='Door delivery'?checkout.fees.door:'';return typeof f==='number'?f:''};
 function askCheckout(){
  if(checkout.asked||!stats.api)return checkout.asked;
- const stop=new AbortController(),timer=setTimeout(()=>stop.abort(),8000);
- return checkout.asked=fetch(stats.api+'?action=checkout',{signal:stop.signal,referrerPolicy:'no-referrer'}).then(r=>r.json()).then(c=>{checkout.mode=['on','test'].includes(c.mode)?c.mode:'off';checkout.fees={locker:c.locker,door:c.door}}).catch(()=>{checkout.mode='off'}).finally(()=>{clearTimeout(timer);if($('cartDialog').open)renderCart()});
+ const stop=new AbortController(),timer=setTimeout(()=>stop.abort(),20000);
+ return checkout.asked=fetch(stats.api+'?action=checkout',{signal:stop.signal,referrerPolicy:'no-referrer'}).then(r=>r.json()).then(c=>{checkout.mode=['on','test'].includes(c.mode)?c.mode:'off';checkout.fees={locker:c.locker,door:c.door}}).catch(()=>{checkout.mode='error'}).finally(()=>{clearTimeout(timer);if($('cartDialog').open)renderCart()});
 }
 function renderCheckout(o){
- const on=checkoutOn(),waiting=!preview&&!!stats.api&&checkout.mode===null;
+ const on=checkoutOn(),waiting=!preview&&checkout.mode===null;
  if(checkout.step==='details'&&(!on||!o.hasItems)||checkout.step==='done'&&!checkout.last)checkout.step='bag';
- const step=on||checkout.step==='done'?checkout.step:'whatsapp',show=(id,yes)=>$(id).classList.toggle('hide',!yes);
+ const step=on||checkout.step==='done'?checkout.step:'closed',show=(id,yes)=>$(id).classList.toggle('hide',!yes);
  $('cartDialog').dataset.step=step;$('cartHeading').textContent=step==='details'?'Checkout':step==='done'?'Thank you!':'Your shopping bag';
  show('cartItems',step!=='details'&&step!=='done');show('coDone',step==='done');show('cartSummary',o.hasItems&&step!=='done');show('coLast',step==='bag'&&!o.hasItems&&!!checkout.last);
  if(step==='bag')show('customRequestFields',o.custom.active);else if(step==='details')show('customRequestFields',false);
- show('coLoading',waiting);show('coDelivery',!waiting&&step!=='bag');show('waCheckout',!waiting&&step==='whatsapp');show('coStart',!waiting&&step==='bag');show('coBack',step==='details');show('coForm',step==='details');
+ show('coLoading',waiting);show('coDelivery',step==='details');show('coClosed',!waiting&&step==='closed');show('coRetry',checkout.mode==='error');show('coStart',!waiting&&step==='bag');show('coBack',step==='details');show('coForm',step==='details');
  const fee=courierFee(),feeText=(f,t)=>typeof f==='number'?format(Math.round(f*100)):t;
  $('feeLocker').textContent=on?feeText(checkout.fees.locker,'R80'):'R80';$('feeDoor').textContent=on?feeText(checkout.fees.door,'R100'):'R100';
- if(step==='whatsapp')return;
+ if(step==='closed'){$('checkoutNote').textContent='';$('coClosedText').textContent=checkout.mode==='error'?'We can’t reach the checkout at the moment. Your bag is saved. Check your connection and try again.':'Online ordering is closed at the moment. Your bag is saved, so please check back soon. Questions? Email us.';return}
  const start=$('coStart');start.disabled=!catalogueOnline||o.short||!customValid(o.custom);
  $('checkoutNote').textContent=!catalogueOnline?'The current catalogue is unavailable. Refresh to order.':o.short?'Some items are out of stock or have fewer left. Please change them to continue.':!customValid(o.custom)?'Please select the custom product type and specify the item if Other is selected.':'';
  const final=fee!==''&&!o.custom.active;
@@ -4122,6 +4111,7 @@ function renderCheckout(o){
  const locker=delivery==='Locker';show('coLocker',locker);show('coDoor',delivery==='Door delivery');
  for(const i of $('coLocker').querySelectorAll('input'))i.required=locker;for(const i of $('coDoor').querySelectorAll('input'))i.required=delivery==='Door delivery';
 }
+$('coRetry').onclick=()=>{if(!stats.api){location.reload();return}checkout.asked=null;checkout.mode=null;askCheckout();renderCart()};
 function checkoutStep(step){checkout.step=step;renderCart();const b=$('cartDialog');b.scrollTop=0;b.querySelector('.dialog-body').scrollTop=0;$('coError').textContent=''}
 const phoneOk=v=>{const n=v.replace(/\D/g,'');return /^0\d{9}$/.test(n)||/^(00)?[1-9]\d{8,14}$/.test(n)};
 $('coPhone').oninput=e=>e.target.setCustomValidity(phoneOk(e.target.value)?'':'Please enter your full WhatsApp number, for example 082 123 4567.');
@@ -4139,11 +4129,9 @@ $('coForm').onsubmit=async e=>{
  let data;try{const r=await fetch(stats.api,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'checkout',order:{...order,key:checkout.sent.key}}),signal:stop.signal,referrerPolicy:'no-referrer'});data=await r.json()}catch{data={error:'offline'}}
  clearTimeout(timer);checkout.busy=false;btn.disabled=false;btn.textContent='Place order';
  if(data.ok){checkout.last=data;checkout.sent=null;const b=chosenBag();for(const k of Object.keys(b))delete b[k];if(currentCustom().active){Object.assign(currentCustom(),cleanCustom(null));saveCustom()}checkout.step='done';saveBag();showDone();checkoutStep('done');if(!$('cartDialog').open)openDialog('cartDialog');return}
- if(data.error==='checkout_off'){checkout.mode='off';renderCart();toast('Please send your order as a message');return}
- err.textContent={offline:'We could not confirm your order. Check your connection and press Place order again. It will not be ordered twice.',stock:data.name?'Sorry, '+data.name+(data.left?' has only '+data.left+' left.':' has just sold out.')+' Please go back to your bag and change it.':'',changed:'A product or price in your bag has just changed. Refresh this page and try again. Your bag is saved.',limit:'We have had many orders from you today. Please contact us.',bad_details:'Please check your name, WhatsApp number, email and address.'}[data.error]||'Something went wrong and your order was not placed. Try again, or send it as a message.';
- $('coWhatsapp').classList.toggle('hide',['stock','changed','bad_details'].includes(data.error));
-};
-$('coWhatsapp').onclick=()=>{checkout.mode='off';renderCart()};
+ if(data.error==='checkout_off'){checkout.mode='off';renderCart();toast('Ordering has just been switched off');return}
+ err.textContent={offline:'We could not confirm your order. Check your connection and press Place order again. It will not be ordered twice.',stock:data.name?'Sorry, '+data.name+(data.left?' has only '+data.left+' left.':' has just sold out.')+' Please go back to your bag and change it.':'',changed:'A product or price in your bag has just changed. Refresh this page and try again. Your bag is saved.',limit:'We have had many orders from you today. Please contact us.',bad_details:'Please check your name, WhatsApp number, email and address.'}[data.error]||'Something went wrong and your order was not placed. Please try again. If it keeps happening, email '+contactOf().email+'.';
+ };
 function showDone(){
  const d=checkout.last,r=n=>format(Math.round(n*100));
  const mail=d.emailed?(d.final?'We emailed your invoice to ':'We emailed a confirmation to ')+'<b>'+esc(d.email)+'</b>. Not there? Look in your spam folder.':'<b>We could not send the email.</b> Please '+(d.final?'save your invoice or ':'')+'take a screenshot of this page.';
@@ -4170,20 +4158,6 @@ function sendStats(body){
  fetch(stats.api,{method:'POST',body:text,keepalive:true,mode:'no-cors'}).catch(()=>{});
 }
 function flushStats(){if(!stats.api||!stats.queue.size)return;const items=[...stats.queue.values()];stats.queue.clear();sendStats({action:'track',items})}
-function orderRef(){
- let saved=readStore(ORDER_KEY,null);
- if(!saved||!/^RP-[A-Z0-9]{6}$/.test(saved.ref)||saved.sent&&Date.now()-saved.sent>6*3600000){
-  const letters='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
-  saved={ref:'RP-'+Array.from(crypto.getRandomValues(new Uint8Array(6)),x=>letters[x%32]).join('')};writeStore(ORDER_KEY,saved);
- }
- return saved.ref;
-}
-function sendOrderStats(o){
- if(!stats.api||!statsAllowed()||!o.ref)return;
- writeStore(ORDER_KEY,{ref:o.ref,sent:Date.now()});flushStats();
- const item=o.custom.active?(o.custom.item==='__other__'?o.custom.other.trim():o.custom.item):'';
- sendStats({action:'order',order:{ref:o.ref,to:o.recipient,courier:delivery,custom:item,items:o.lines.map(({p,v,qty})=>({id:p.id,n:p.name,v:v?.name||'',s:p.department==='printing'?'printing':'nail-it',q:qty,p:cents(p,v)/100}))}});
-}
 // A view counts once per visit, when at least half of the product card has been on screen for a second.
 const viewTimers=new Map();
 const viewObserver='IntersectionObserver' in window?new IntersectionObserver(entries=>{for(const e of entries){
@@ -4195,7 +4169,7 @@ new MutationObserver(watchProducts).observe(document.querySelector('.site'),{chi
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flushStats()});
 window.addEventListener('pagehide',flushStats);
 setInterval(flushStats,60000);
-if(location.protocol!=='file:')fetch(SITE_BASE+'/tracking.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(c=>{if(c&&STATS_URL.test(c.api)){stats.api=c.api;if($('cartDialog').open||Object.keys(chosenBag()).length)askCheckout();if($('cartDialog').open)renderCart()}}).catch(()=>{});
+if(location.protocol!=='file:')fetch(SITE_BASE+'/tracking.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(c=>{if(c&&STATS_URL.test(c.api)){stats.api=c.api;if($('cartDialog').open||Object.keys(chosenBag()).length)askCheckout();if($('cartDialog').open)renderCart()}else throw 0}).catch(()=>{checkout.mode='error';if($('cartDialog').open)renderCart()});
 syncStaticLinks();
 async function loadPublicCatalogue(){
  if(location.protocol!=='file:'){
