@@ -421,7 +421,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6bbddfda-c615-4dd9-b84e-c5e556b2998f",
+  "revision": "release-869e581d-a78d-4c80-87b8-020e3e54e650",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -4356,9 +4356,9 @@
           "sku": "73",
           "color": "",
           "price": 150,
-          "image": "catalogue-images/4737257ee7730a828b83d0a6591b14ccfb0a6ccf.png",
+          "image": "catalogue-images/fd7eba3a8fa7855da163f25f5cd186b59f1aa65b.webp",
           "images": [
-            "catalogue-images/80716c774cb65648c15e06c516df9fdaad624d95.png"
+            "catalogue-images/f6e7e0cf1a014159dcaba938dc681e878e22fbc7.webp"
           ],
           "stock": null,
           "active": true
@@ -4381,7 +4381,7 @@
         "Book merch"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/b130d4848934120fd3dcacfbd4473d9a06a4b8bf.png",
+      "image": "catalogue-images/c55500d2956ed6342dc7f34d5fe4f744ba1a9113.webp",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -4394,9 +4394,9 @@
           "sku": "74",
           "color": "",
           "price": 150,
-          "image": "catalogue-images/b130d4848934120fd3dcacfbd4473d9a06a4b8bf.png",
+          "image": "catalogue-images/c55500d2956ed6342dc7f34d5fe4f744ba1a9113.webp",
           "images": [
-            "catalogue-images/c78405a562b089910682cb996f89aa51c63a9669.png"
+            "catalogue-images/be780b895c71ef5d77136ed1f0e32759b5c5954c.webp"
           ],
           "stock": null,
           "active": true
@@ -4407,9 +4407,9 @@
           "sku": "75",
           "color": "",
           "price": 150,
-          "image": "catalogue-images/fddbe652c6dfb32ec168dbea45bcc74bb444860d.png",
+          "image": "catalogue-images/d77c0608a075d3c03d77b19c9ceed29fc4240600.webp",
           "images": [
-            "catalogue-images/2662db23a24b43f6f1c2582a7ea4cf67f7b750c5.png"
+            "catalogue-images/d0ab9875a5dcae65631c13d106c0dd2c43373638.webp"
           ],
           "stock": null,
           "active": true
@@ -4432,7 +4432,7 @@
         "Book merch"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/6237747e7eb6e559a87e11563d21ddad6cec6ed5.png",
+      "image": "catalogue-images/514ea159f96d116f176901626113da3ff550d367.webp",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -4445,9 +4445,9 @@
           "sku": "82",
           "color": "",
           "price": 150,
-          "image": "catalogue-images/6237747e7eb6e559a87e11563d21ddad6cec6ed5.png",
+          "image": "catalogue-images/514ea159f96d116f176901626113da3ff550d367.webp",
           "images": [
-            "catalogue-images/3681b20bdd60636ea65b52a44b5a6cb6dd9f5198.png"
+            "catalogue-images/5449d2a2a173e0973145408c7c8197e507a4f050.webp"
           ],
           "stock": null,
           "active": true
@@ -4458,9 +4458,9 @@
           "sku": "83",
           "color": "",
           "price": 150,
-          "image": "catalogue-images/0940d237b31ee9c48f32f66d4b5cb255a2832a53.png",
+          "image": "catalogue-images/20effea920da4ec055717939d24f1755d5ef0cff.webp",
           "images": [
-            "catalogue-images/f871e64c9de0652fa2e15984708906d0bbd1d28c.png"
+            "catalogue-images/5cc91c6157dac8fc4cd10fa78f740cc5ef23f2cb.webp"
           ],
           "stock": null,
           "active": true
@@ -4483,8 +4483,8 @@
         "Book merch"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/bd4d7bcf47b219d1bc51a82b0a9cc3ea81b9b1bd.png",
-      "frontImage": "catalogue-images/85e34bf14f27a89ed15924df755d68dc11a9161a.png",
+      "image": "catalogue-images/19156e6433f2a5ecf07639a6f42b181b30d22e63.webp",
+      "frontImage": "catalogue-images/da5cfae85d4316418428bf4ac07ed84a5c2e881c.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -4507,7 +4507,7 @@
         "Book merch"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/5f8f8d62fd7b86d2b6858a408c9bc254b16da0b9.png",
+      "image": "catalogue-images/5c362011598089faf895d81f6a66a8d8bc667627.webp",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -4520,9 +4520,9 @@
           "sku": "63",
           "color": "#be0e15",
           "price": 150,
-          "image": "catalogue-images/5f8f8d62fd7b86d2b6858a408c9bc254b16da0b9.png",
+          "image": "catalogue-images/5c362011598089faf895d81f6a66a8d8bc667627.webp",
           "images": [
-            "catalogue-images/03db68cc8c0b8c3e865461b25928d2c8122e8fac.png"
+            "catalogue-images/eb72b9bd1e9bbf92c36f0845658a544f0b94fa05.webp"
           ],
           "stock": null,
           "active": true
@@ -4533,9 +4533,9 @@
           "sku": "64",
           "color": "#ad32b5",
           "price": 150,
-          "image": "catalogue-images/e1e359347ade96b778190ae80755d87ba691a466.png",
+          "image": "catalogue-images/ca8e13ef2c61c28efeb655b9930545d065dcf967.webp",
           "images": [
-            "catalogue-images/103c5590642dcf9db691b2ba423b89ef105ea0ff.png"
+            "catalogue-images/568342168e22a8e0441d52c2cc00f3e3e6a9d268.webp"
           ],
           "stock": null,
           "active": true
@@ -4546,9 +4546,9 @@
           "sku": "85",
           "color": "#fe7413",
           "price": 150,
-          "image": "catalogue-images/8b6587cf384c1f88c95ccefaf137a03c0f4c4641.png",
+          "image": "catalogue-images/8b4a5d6a9ae0c762ea8e2cdfee38d8bc05c86b1a.webp",
           "images": [
-            "catalogue-images/7359e1a43c06c045ed0f8b04afd80fe6fdcef37a.png"
+            "catalogue-images/6e7e269093f774e4269355fb91f54a2d64a1b6d0.webp"
           ],
           "stock": null,
           "active": true
@@ -4559,9 +4559,9 @@
           "sku": "88",
           "color": "#0ca1da",
           "price": 150,
-          "image": "catalogue-images/22e1f2e2b0ebdc0031995f9a352f587eb0961036.png",
+          "image": "catalogue-images/331806d127191a9c25be579ef9c5b895fef816df.webp",
           "images": [
-            "catalogue-images/e4f7ed192055c54dd84ff5698021d42063b34621.png"
+            "catalogue-images/ddaf9475e866fb33a3c66f103e3a86bbf9c07784.webp"
           ],
           "stock": null,
           "active": true
@@ -4572,9 +4572,9 @@
           "sku": "87",
           "color": "#fcca0d",
           "price": 150,
-          "image": "catalogue-images/3d5a5b23702c3259266f800d8be163d731d06ef2.png",
+          "image": "catalogue-images/39efd8bde72759c1147af042c858da4b7a55cc2d.webp",
           "images": [
-            "catalogue-images/1110e392ca7ab973eefe723fddba43ecad6eedef.png"
+            "catalogue-images/d792f229fcb9fee9e0db09dd22e29f5df768a38a.webp"
           ],
           "stock": null,
           "active": true
@@ -4585,9 +4585,9 @@
           "sku": "86",
           "color": "#f6167a",
           "price": 150,
-          "image": "catalogue-images/4638e4ee933a1559d81d756299a40203e254157c.png",
+          "image": "catalogue-images/52feaf7c4f434cc194aa037e98e3a35005aa2a4c.webp",
           "images": [
-            "catalogue-images/f3cfc023d73cfef66aa5ae39c07344b644a93740.png"
+            "catalogue-images/b67e99f8874d55b49c287072a55e28eee5b2007c.webp"
           ],
           "stock": null,
           "active": true
@@ -4610,7 +4610,7 @@
         "Women"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/78b1149069cc7e5a1507fd2ec015bd7a1f334b86.png",
+      "image": "catalogue-images/b46e478a7e8be7a8623ad7f9b6fbdb4eaeaf60be.webp",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -4623,9 +4623,9 @@
           "sku": "90",
           "color": "",
           "price": 150,
-          "image": "catalogue-images/78b1149069cc7e5a1507fd2ec015bd7a1f334b86.png",
+          "image": "catalogue-images/b46e478a7e8be7a8623ad7f9b6fbdb4eaeaf60be.webp",
           "images": [
-            "catalogue-images/3c67e2372c7b80e78ab033b64fd08a5f11233849.png"
+            "catalogue-images/e4e79d4d7d79fb36c4d2375e546575cd1c153a1f.webp"
           ],
           "stock": null,
           "active": true
@@ -4636,9 +4636,9 @@
           "sku": "91",
           "color": "",
           "price": 150,
-          "image": "catalogue-images/3a53fb29e0f87821150e2171e978ac8f4dee9a66.png",
+          "image": "catalogue-images/407e6357f93e088f4107496dbeb48efa8d705358.webp",
           "images": [
-            "catalogue-images/ffa7890900255460ab7ed88428c68681e32420c1.png"
+            "catalogue-images/59df5558920dbfd7c62ebc419eb90f8a3e4b2a83.webp"
           ],
           "stock": null,
           "active": true
@@ -4649,9 +4649,9 @@
           "sku": "92",
           "color": "",
           "price": 150,
-          "image": "catalogue-images/0543f078ef7bdbd5bd9e0e83b300b9baa8f00333.png",
+          "image": "catalogue-images/f6cfb9053eac31c17a97d9065f2370a5d6804062.webp",
           "images": [
-            "catalogue-images/acfeb4502935d42ce1c16f93f4350ac3fc7383e0.png"
+            "catalogue-images/0be2926c9da0d0db7fc9aca2cd08edaa6eeb6ea7.webp"
           ],
           "stock": null,
           "active": true
@@ -4662,9 +4662,9 @@
           "sku": "93",
           "color": "",
           "price": 150,
-          "image": "catalogue-images/1992f92e735ec026385dffd4523c141ef1362af2.png",
+          "image": "catalogue-images/9d8780ac72121d0ffcec6c3d846732386743a20a.webp",
           "images": [
-            "catalogue-images/e558fe092c9f8d629bb3d7fcf493b6323348dd83.png"
+            "catalogue-images/8bcba4ef83641ed328390215a593d4144180e14c.webp"
           ],
           "stock": null,
           "active": true
@@ -4675,9 +4675,9 @@
           "sku": "94",
           "color": "",
           "price": 150,
-          "image": "catalogue-images/6663a5e6c24285baa9199756cd445940fe5fff7b.png",
+          "image": "catalogue-images/88947522a8b87cbd938f46195cb518f124c3dee1.webp",
           "images": [
-            "catalogue-images/c32d1be2288ff5a1f2b9186f1b850f095e26ef5c.png"
+            "catalogue-images/0ba5cb83ba0be09f7b7972162e22f8394f07a38e.webp"
           ],
           "stock": null,
           "active": true
@@ -4700,8 +4700,8 @@
         "Teacher"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/64b27a1287f5cdb452362ec94eb0bf34cfe63a4a.png",
-      "frontImage": "catalogue-images/c52be62c97a97c8a088d1dccdc155583940e8cbc.png",
+      "image": "catalogue-images/2d2de353b6594f10d18f61c592387044e15417ab.webp",
+      "frontImage": "catalogue-images/ebd2616fb6d78766ea5c5e67264eb4f8e038adf2.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -4724,8 +4724,8 @@
         "Women"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/f5767d59e7977a17bd14518d666f90a19232b1aa.png",
-      "frontImage": "catalogue-images/6bdd236c17666a1e931254ea50b812a8bcd7882f.png",
+      "image": "catalogue-images/3190d1994072ed255d0b2f6da141f0ed2057a28b.webp",
+      "frontImage": "catalogue-images/7fbb0793dc1bf185c0c89ee3740d58f883c696b7.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -4748,8 +4748,8 @@
         "Gifts"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/853cc443faafbf6f3380ecb2f9ec7c0eda6ff20e.png",
-      "frontImage": "catalogue-images/69d487931eb918d20752a00a2a1b8db65f5d3132.png",
+      "image": "catalogue-images/92f9eb857771c62ac20ee707685d9dff0373cbbf.webp",
+      "frontImage": "catalogue-images/404ddaf1601db35726f6386a830a1055a9d75836.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -4772,8 +4772,8 @@
         "Book merch"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/e844dd11882b761402cb349d981f4f1e18de0148.png",
-      "frontImage": "catalogue-images/84724f4605fac104500c63ebdeb85d6922f37a3e.png",
+      "image": "catalogue-images/be577f6318afa4ba27afffb6474dda14ee36c521.webp",
+      "frontImage": "catalogue-images/7f8d268cec6466d89707582e854e909dd673d765.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -4796,8 +4796,8 @@
         "Book merch"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/5f38acfe6b62d8fd00e7e69bad213deb16f23f95.png",
-      "frontImage": "catalogue-images/3aa9b1c8b0a785432726f14e1896b3bc9dd4487c.png",
+      "image": "catalogue-images/5b2836c49b60681cba71619a989df8926c51f13e.webp",
+      "frontImage": "catalogue-images/5a15b7d800ef5390a6c8c331253e18cc9ee9d75a.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -4820,8 +4820,8 @@
         "English"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/726952c7a582bfaed52d76654af3e47e26356b04.png",
-      "frontImage": "catalogue-images/198f97a631b3c2ab58c1dbf3b765db6e76f2b9e4.png",
+      "image": "catalogue-images/906d2526a8821a107625910aa9b7a5ed192d5b89.webp",
+      "frontImage": "catalogue-images/725a9a18a886bee45a9705611c58cbea334081a3.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -4845,8 +4845,8 @@
         "Kersfees"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/bff6dc5fd53d0a9dc3ca195245cc53449fbdca1a.png",
-      "frontImage": "catalogue-images/2c0d53a80a14238d411f7491f6945b1fdd0d00ac.png",
+      "image": "catalogue-images/357f7f97895ffdd88b42c1985035beaf8f35b5f0.webp",
+      "frontImage": "catalogue-images/dc032e69e49e6be04effdad75c80b37061d9c83b.webp",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -4869,8 +4869,8 @@
         "Christelik"
       ],
       "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
-      "image": "catalogue-images/75e5a2ff77a67e46f8435760dd55cffaae0e9dbc.png",
-      "frontImage": "catalogue-images/329ed30d6e78448eb953f3a5a6eadad44f774e51.png",
+      "image": "catalogue-images/8536701c1c740183d3786f5108b042d94ef65b50.webp",
+      "frontImage": "catalogue-images/b59f6c285b1eef8d1db5a82d5be6a14e904d8db0.webp",
       "backImage": "",
       "active": true,
       "demo": false,
