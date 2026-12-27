@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-91a66e1f-7c84-4ef4-af00-f2bf0aca683a",
+  "revision": "release-4f06292b-c218-4d43-8b78-0698270c74b7",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -12813,6 +12813,85 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-fbbe1221-2b25-4994-8197-648d4154e7f0",
+      "name": "Pearl Charms",
+      "sku": "",
+      "price": 20,
+      "department": "nailproduct",
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-charms",
+      "printType": "",
+      "stickerColour": "White",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "3D Charms",
+      "image": "catalogue-images/75fa91df67a1d5652c0e3a3c8b56a53d1c5f7fca.webp",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Size",
+      "variants": [
+        {
+          "id": "v-6576348e-aef3-4bf4-92e3-89239d5ebb45",
+          "name": "XXS",
+          "sku": "65",
+          "color": "",
+          "price": 20,
+          "image": "catalogue-images/7d22d490304b1429b5ecdc466c94d0defe3f3624.webp",
+          "images": [],
+          "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-9bf4a9ec-25cd-4c98-a3f8-3606f8bab14d",
+          "name": "XS",
+          "sku": "66",
+          "color": "",
+          "price": 20,
+          "image": "catalogue-images/384aad46fb5e8681d77addd9e39747a659bb07c9.webp",
+          "images": [],
+          "stock": 3,
+          "active": true
+        },
+        {
+          "id": "v-5548a949-97ae-4179-ab46-08e520e9ded3",
+          "name": "Small",
+          "sku": "67",
+          "color": "",
+          "price": 20,
+          "image": "catalogue-images/d45c5507cd4acf9d8d9abcb09450ca9dc304d9ac.webp",
+          "images": [],
+          "stock": 3,
+          "active": true
+        },
+        {
+          "id": "v-ae3e88c0-f8c6-4d8d-ad0a-e44700052e56",
+          "name": "Medium",
+          "sku": "68",
+          "color": "",
+          "price": 20,
+          "image": "catalogue-images/ec41cc14be2cf5fe8a17e235434672745962c16d.webp",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-be42d1a8-4c73-45ac-b2af-7985c95f19f6",
+          "name": "Large",
+          "sku": "69",
+          "color": "",
+          "price": 20,
+          "image": "catalogue-images/153251ea99ac57c51b929ea6a60d445bf2128a3b.webp",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
