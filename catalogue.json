@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b05e9a99-7ae7-4efa-8e57-899eabac3de4",
+  "revision": "release-fee62738-64b8-47a2-8f8a-94632c4c34e4",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -9026,6 +9026,7 @@
       "subcategoryId": "",
       "printType": "UV Printed Wrap",
       "stock": null,
+      "pin": 1,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
