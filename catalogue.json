@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-73bd45d2-4f4c-4cc9-a132-29b5c1e9c063",
+  "revision": "release-7456a1ab-6f25-4d10-ae10-e448e9c1a466",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13187,7 +13187,7 @@
           "id": "v-9ca43f38-b82c-4334-8683-490ff129d178",
           "name": "Clear",
           "sku": "c",
-          "color": "",
+          "color": "#ffffff",
           "price": 25,
           "image": "catalogue-images/1e3cc8790b5330079d68d9d09d54902bd4f501d3.jpg",
           "images": [],
@@ -13220,7 +13220,7 @@
           "id": "v-8e99fc53-76b4-4cfc-b5c1-08f9b8ddce6d",
           "name": "Black",
           "sku": "f",
-          "color": "",
+          "color": "#000000",
           "price": 25,
           "image": "catalogue-images/e33671a8b4fb3786d59953c0da9b502cc4ef84f2.jpg",
           "images": [],
