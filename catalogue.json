@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-8c4b9f83-2898-4c67-8383-44778cd591b6",
+  "revision": "release-b620696d-6f2a-41a3-afb5-8a024be3a403",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13442,7 +13442,7 @@
     },
     {
       "id": "p-63677eae-1319-44af-8ec1-ada6008ae29c",
-      "name": "Animal (Straw Not Included)",
+      "name": "Straw Cover (Straw Not Included)",
       "sku": "",
       "price": 25,
       "department": "printing",
@@ -13453,7 +13453,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "White Chicken",
+      "description": "Animal",
       "image": "catalogue-images/c30851f8d3c1577ee582d3f9cc4b84c3ff2c2baf.jpg",
       "frontImage": "",
       "backImage": "",
