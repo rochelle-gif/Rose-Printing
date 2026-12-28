@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-69e1e52b-06cd-44b4-9863-58a824cea0c0",
+  "revision": "release-b7b4a2e0-7428-4087-ad8d-384396f06c8a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13219,7 +13219,7 @@
         {
           "id": "v-8e99fc53-76b4-4cfc-b5c1-08f9b8ddce6d",
           "name": "Black",
-          "sku": "g.",
+          "sku": "g",
           "color": "#000000",
           "price": 25,
           "image": "catalogue-images/e33671a8b4fb3786d59953c0da9b502cc4ef84f2.jpg",
@@ -13232,7 +13232,7 @@
     {
       "id": "p-7ad4a4fc-b047-45a0-8834-89a17b40f1dc",
       "name": "Straight Clear Glass Straw",
-      "sku": "ghgh",
+      "sku": "h",
       "price": 25,
       "department": "printing",
       "collectionId": "glass-can-cups",
