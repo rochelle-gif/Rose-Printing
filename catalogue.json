@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b7b4a2e0-7428-4087-ad8d-384396f06c8a",
+  "revision": "release-fa885a83-232f-44cb-850d-4d96f36ad45c",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13276,7 +13276,7 @@
     {
       "id": "p-242907a0-04c1-415a-a71f-893150619f30",
       "name": "Bent Stainless Steel Straw",
-      "sku": "i",
+      "sku": "p",
       "price": 25,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -13341,7 +13341,7 @@
         {
           "id": "v-0c3017b6-6e49-45e3-b593-f5ca10e1aa8f",
           "name": "Lighrt Pink",
-          "sku": "aa",
+          "sku": "i,",
           "color": "#f1acba",
           "price": 25,
           "image": "catalogue-images/aad0c686bf585de8708881bc138c2742fcd71844.jpg",
@@ -13352,7 +13352,7 @@
         {
           "id": "v-04229e73-30b0-4257-9de0-b58e4f595e9c",
           "name": "Mint Green",
-          "sku": "bb",
+          "sku": "j",
           "color": "#a0cf9d",
           "price": 25,
           "image": "catalogue-images/71360cb678025e855d3b9cc8ed3e1e6cdcb76c4c.jpg",
@@ -13363,7 +13363,7 @@
         {
           "id": "v-1aea98ff-b36d-4684-92cf-cafe1628f972",
           "name": "Yellow",
-          "sku": "cc",
+          "sku": "k",
           "color": "#fbdc5c",
           "price": 25,
           "image": "catalogue-images/62cceb0e281be0c70e9f00bbbf42b0eb45497ab0.jpg",
@@ -13374,7 +13374,7 @@
         {
           "id": "v-c604e78f-be60-43ab-b87d-7c9d3d283341",
           "name": "Orange",
-          "sku": "dd",
+          "sku": "l",
           "color": "#ffb373",
           "price": 25,
           "image": "catalogue-images/8d4f615429e8e4facfbf2e63f5afd99993d85c15.jpg",
@@ -13385,7 +13385,7 @@
         {
           "id": "v-69025e62-0e5e-4c84-bd65-ade61eff74e6",
           "name": "Blue",
-          "sku": "ee",
+          "sku": "m",
           "color": "#63b8f0",
           "price": 25,
           "image": "catalogue-images/20ecd27f85e22cd1ecdb29d590bc705fca003a1b.jpg",
@@ -13396,7 +13396,7 @@
         {
           "id": "v-808831e8-02d9-4f45-9de8-6af1a37ff59a",
           "name": "Dark Pink",
-          "sku": "ff",
+          "sku": "n",
           "color": "#fb6264",
           "price": 25,
           "image": "catalogue-images/13248776267fde7552dcfd2ad4c6455f6aa6a0f7.jpg",
