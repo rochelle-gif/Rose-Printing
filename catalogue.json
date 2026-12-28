@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f68ea1c5-b17e-41a5-97a0-41619914b362",
+  "revision": "release-d2562782-5b47-4ce1-ad78-050abe129f1d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13139,6 +13139,95 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-b2698d4e-81cd-4871-8e31-4743c0e6f284",
+      "name": "Bent Glass Straw",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "5mm x 195mm",
+      "image": "catalogue-images/06faba1cf106a7deb7b09abb9495413a682a6f61.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-b2e82654-13f5-436e-bc03-1dffe5cbfdb5",
+          "name": "Pink",
+          "sku": "a",
+          "color": "#e3abb3",
+          "price": 25,
+          "image": "catalogue-images/06faba1cf106a7deb7b09abb9495413a682a6f61.jpg",
+          "images": [],
+          "stock": 3,
+          "active": true
+        },
+        {
+          "id": "v-32a157da-090e-4040-a936-401e3f02cbc0",
+          "name": "Yellow",
+          "sku": "b",
+          "color": "#decd7a",
+          "price": 25,
+          "image": "catalogue-images/4a1abaf005fe7056c00b9d4454936ddd311b00a2.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-9ca43f38-b82c-4334-8683-490ff129d178",
+          "name": "Clear",
+          "sku": "c",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/1e3cc8790b5330079d68d9d09d54902bd4f501d3.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-a85b604a-ed6b-44fd-b7ca-7a4aa0016183",
+          "name": "Blue",
+          "sku": "d",
+          "color": "#2367df",
+          "price": 25,
+          "image": "catalogue-images/80ed10f964baea5d149f04068686ae1d39ed489b.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-13ae524f-6366-4926-90f9-8283c17a9551",
+          "name": "Green",
+          "sku": "e",
+          "color": "#98c47d",
+          "price": 25,
+          "image": "catalogue-images/96b6f5f8ea39843a1b72cd7db0a9e701edd56547.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-8e99fc53-76b4-4cfc-b5c1-08f9b8ddce6d",
+          "name": "Black",
+          "sku": "f",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/e33671a8b4fb3786d59953c0da9b502cc4ef84f2.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
@@ -13572,7 +13661,7 @@
         "id": "faq-05",
         "topic": "Orders & payments",
         "question": "When is my order confirmed?",
-        "answer": "We start on your order once we have received your payment. For custom designs, we first confirm the price with you."
+        "answer": "We start on your order once we have received your payment. For custom designs, we also contact you for more information about your design."
       },
       {
         "id": "faq-06",
