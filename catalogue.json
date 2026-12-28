@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ef0b0b4b-e3dc-4de9-896a-41998295eb12",
+  "revision": "release-14229e5a-dc08-4c4a-94ed-9587c2b56b9b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13153,7 +13153,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "5mm x 195mm",
+      "description": "5mm x 200mm",
       "image": "catalogue-images/06faba1cf106a7deb7b09abb9495413a682a6f61.jpg",
       "frontImage": "",
       "backImage": "",
@@ -13228,6 +13228,28 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-7ad4a4fc-b047-45a0-8834-89a17b40f1dc",
+      "name": "Clear Straight Glass Straw",
+      "sku": "aa",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": 13,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "5mm x 200mm",
+      "image": "catalogue-images/baa3f7519c89dc7afd179a8cd02557089acfed52.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
