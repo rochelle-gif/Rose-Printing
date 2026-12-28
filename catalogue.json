@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fe488c9a-848e-45f5-9b68-3ba37ebf4ec6",
+  "revision": "release-3e94bd2f-3846-41b5-b618-662d1a9f13ce",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11801,7 +11801,7 @@
       "backImage": "",
       "active": true,
       "demo": false,
-      "variantLabel": "Colour",
+      "variantLabel": "Designs",
       "variants": [
         {
           "id": "v-11bc9110-43ae-4bcf-8089-f867ead1367a",
