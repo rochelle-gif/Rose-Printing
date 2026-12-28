@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-bce8875d-7fee-47d3-9c12-a99d99839d1b",
+  "revision": "release-dda55168-a213-45aa-b5dc-23fe87120c3c",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13316,6 +13316,51 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-b184c58b-a39c-426a-b603-618c502fef93",
+      "name": "Silicone Straw",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Glass Can Cup Accessories",
+      "image": "catalogue-images/aad0c686bf585de8708881bc138c2742fcd71844.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-0c3017b6-6e49-45e3-b593-f5ca10e1aa8f",
+          "name": "Lighrt Pink",
+          "sku": "aa",
+          "color": "#f1acba",
+          "price": 25,
+          "image": "catalogue-images/aad0c686bf585de8708881bc138c2742fcd71844.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-04229e73-30b0-4257-9de0-b58e4f595e9c",
+          "name": "Mint Green",
+          "sku": "bb",
+          "color": "#a0cf9d",
+          "price": 25,
+          "image": "catalogue-images/71360cb678025e855d3b9cc8ed3e1e6cdcb76c4c.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
