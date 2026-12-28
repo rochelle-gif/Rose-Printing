@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e3a96d1b-8e4d-4a08-9a46-03b928efc241",
+  "revision": "release-5219d072-e26d-4701-8657-043457721a41",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2867,14 +2867,14 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
+        "Christmas",
         "Gifts",
-        "Kids",
-        "Christmas"
+        "Kids"
       ],
       "description": "Stainless Steel Skinny Tumbler with Lid and Straw 20oz 600ml",
-      "image": "catalogue-images/4f471136098390293e060fe15bd310a42b828a9c.webp",
-      "frontImage": "catalogue-images/b3a301d31f334775e4bfa928e963cefd21e47fd5.webp",
-      "backImage": "catalogue-images/0dd5b0203497e0b609e12e5228818488ac96b65f.webp",
+      "image": "catalogue-images/9f1acc0f352ba695a01d03a857cbc087497ad562.jpg",
+      "frontImage": "catalogue-images/a0c2470abf1a3184c99c1d0f820c1dc884a5a29e.jpg",
+      "backImage": "catalogue-images/2227488e242031e0b4ac67f40d9fc79ed5e7ee12.jpg",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
@@ -2894,9 +2894,9 @@
       "promotion": false,
       "categories": [],
       "description": "Stainless Steel Skinny Tumbler with Lid and Straw 20oz 600ml",
-      "image": "catalogue-images/24dbdf2e9ff9b6777e9b478c2369a44008b406bc.webp",
-      "frontImage": "catalogue-images/4de414c9a5dba5e31434dbad83d238af954a617b.webp",
-      "backImage": "catalogue-images/ecee5813929d29468d12a993f66b3dd41097f1d3.webp",
+      "image": "catalogue-images/401843b8e5aa2a812bc8b43f85513895c6bcfacb.jpg",
+      "frontImage": "catalogue-images/f47de2dc6ea3f3240ca932f8b1e2605ff50f65d1.jpg",
+      "backImage": "catalogue-images/d587c1313fae561b24740e558f3bf84f18101cf9.jpg",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
