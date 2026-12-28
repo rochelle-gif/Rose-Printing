@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-3e94bd2f-3846-41b5-b618-662d1a9f13ce",
+  "revision": "release-fbb0377d-aa32-414a-bcbc-49c1819633f7",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13150,6 +13150,7 @@
       "subcategoryId": "cup-accessories",
       "printType": "",
       "stock": null,
+      "pin": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
@@ -13327,6 +13328,7 @@
       "subcategoryId": "cup-accessories",
       "printType": "",
       "stock": null,
+      "pin": 1,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
