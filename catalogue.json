@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-cf33c0d5-118e-4c18-87ac-8f9ecffd98eb",
+  "revision": "release-acb6a6c7-f424-432e-9756-d9b47b707736",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13430,7 +13430,7 @@
         {
           "id": "v-f67619ef-20b8-46c3-af86-7cb792128186",
           "name": "Pink Angel",
-          "sku": "gg",
+          "sku": "3",
           "color": "",
           "price": 25,
           "image": "catalogue-images/3307cc4c06be5b1ce9fe32002bc703a9109e9524.jpg",
@@ -13441,7 +13441,7 @@
         {
           "id": "v-bb0aece1-b3b2-4e31-94a8-a609e6d9607d",
           "name": "Blue Angel",
-          "sku": "ggg",
+          "sku": "2",
           "color": "",
           "price": 25,
           "image": "catalogue-images/4f7c440805efdcf376db80b013a50a26fb51755c.jpg",
@@ -13475,7 +13475,7 @@
         {
           "id": "v-79dcf143-799d-4d2e-9ad6-30533413127c",
           "name": "White Chicken",
-          "sku": "bg",
+          "sku": "22",
           "color": "",
           "price": 25,
           "image": "catalogue-images/c30851f8d3c1577ee582d3f9cc4b84c3ff2c2baf.jpg",
