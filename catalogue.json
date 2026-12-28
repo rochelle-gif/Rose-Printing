@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fc2f893d-9399-4578-a71c-c0fbf2b83407",
+  "revision": "release-fe488c9a-848e-45f5-9b68-3ba37ebf4ec6",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13380,6 +13380,28 @@
           "image": "catalogue-images/8d4f615429e8e4facfbf2e63f5afd99993d85c15.jpg",
           "images": [],
           "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-69025e62-0e5e-4c84-bd65-ade61eff74e6",
+          "name": "Blue",
+          "sku": "ee",
+          "color": "#63b8f0",
+          "price": 25,
+          "image": "catalogue-images/20ecd27f85e22cd1ecdb29d590bc705fca003a1b.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-808831e8-02d9-4f45-9de8-6af1a37ff59a",
+          "name": "Dark Pink",
+          "sku": "ff",
+          "color": "#fb6264",
+          "price": 25,
+          "image": "catalogue-images/13248776267fde7552dcfd2ad4c6455f6aa6a0f7.jpg",
+          "images": [],
+          "stock": 1,
           "active": true
         }
       ]
