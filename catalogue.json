@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fa885a83-232f-44cb-850d-4d96f36ad45c",
+  "revision": "release-cf33c0d5-118e-4c18-87ac-8f9ecffd98eb",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13254,7 +13254,7 @@
     {
       "id": "p-81df0187-5d27-4e3f-8c9d-436050dd7368",
       "name": "Straight Stainless Steel Straw",
-      "sku": "z",
+      "sku": "o",
       "price": 25,
       "department": "printing",
       "collectionId": "glass-can-cups",
