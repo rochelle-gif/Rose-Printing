@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-acb6a6c7-f424-432e-9756-d9b47b707736",
+  "revision": "release-056eac2e-b9b1-430a-91cc-a12fada147ad",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13475,7 +13475,7 @@
         {
           "id": "v-79dcf143-799d-4d2e-9ad6-30533413127c",
           "name": "White Chicken",
-          "sku": "22",
+          "sku": "1",
           "color": "",
           "price": 25,
           "image": "catalogue-images/c30851f8d3c1577ee582d3f9cc4b84c3ff2c2baf.jpg",
