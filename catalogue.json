@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-8eb483a0-d958-4ec8-8bff-b664fab48955",
+  "revision": "release-fb9fdd49-d740-4a9f-9d1f-0979c6a5552d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13425,7 +13425,7 @@
       "backImage": "",
       "active": true,
       "demo": false,
-      "variantLabel": "Colour",
+      "variantLabel": "Designs",
       "variants": [
         {
           "id": "v-f67619ef-20b8-46c3-af86-7cb792128186",
@@ -13434,6 +13434,17 @@
           "color": "",
           "price": 25,
           "image": "catalogue-images/3307cc4c06be5b1ce9fe32002bc703a9109e9524.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-bb0aece1-b3b2-4e31-94a8-a609e6d9607d",
+          "name": "Blue Angel",
+          "sku": "ggg",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/4f7c440805efdcf376db80b013a50a26fb51755c.jpg",
           "images": [],
           "stock": 1,
           "active": true
