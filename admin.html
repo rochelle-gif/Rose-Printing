@@ -1459,7 +1459,7 @@ details.pf-section{display:block}details.pf-section>summary{display:flex;align-i
 /* Home page: pink arrows that show the cards open a shop */
 #homePage .portal{position:relative}#homePage .portal .portal-info{position:static}#homePage .portal .portal-arrow,#homePage .portal-nail .portal-arrow{display:grid;place-items:center;position:absolute;right:16px;top:16px;z-index:3;width:46px;height:46px;background:#a53660;border:2px solid #fff;color:#fff;font-size:22px;line-height:1;box-shadow:0 4px 14px #5136463d}#homePage .portal:hover .portal-arrow{background:#a53660;transform:translate(2px,-2px)}
 /* Banner of a collection */
-#shopHero .back-link{align-self:flex-start}
+.hero-links{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:4px}#shopHero .hero-links .back-link{margin:0;display:inline-flex;align-items:center;min-height:36px;padding:9px 14px;background:#a53660;border-radius:4px;color:#fff;font-size:10px;font-weight:750;letter-spacing:.09em;line-height:1.2;text-transform:uppercase;transition:background .2s}#shopHero .hero-links .back-link:hover{background:#7f2348}
 #shopHero.is-collection h1{font-size:clamp(38px,3.8vw,54px);font-weight:400;line-height:1}#shopHero.is-collection h1.is-long{font-size:clamp(32px,3vw,42px);line-height:1.04}
 .hero-search{width:100%;max-width:400px;background:#fff!important;border:1px solid #d9b9c4;border-radius:8px!important;min-height:46px;padding:0 12px;margin-top:6px}.hero-search .search{background:transparent;width:100%;min-width:0;border:0}body[data-page="nail-it"] .hero-search{border-color:#a3c7b9}
 /* Filters: one bar that opens when clicked */
@@ -1472,7 +1472,7 @@ details.pf-section{display:block}details.pf-section>summary{display:flex;align-i
 .product .print-type{display:inline-block;max-width:100%;margin-top:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:top}
 .product .product-name{display:flex;align-items:flex-start;justify-content:flex-start;line-height:1.14;height:2.3em;min-height:0;text-align:left;padding:0;flex:none}.product .product-name span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 .product .product-description{-webkit-line-clamp:var(--about-lines,0);height:calc(1.45em*var(--about-lines,0));flex:none}.product .product-description:empty{visibility:hidden}
-.product .stock-line{display:none;height:1.5em;margin:0;text-align:left;white-space:nowrap;overflow:hidden;flex:none}.has-stock .product .stock-line{display:block}
+.product .options-available{display:none;margin:0;height:1.5em;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:none}.product-grid.has-options .options-available{display:block}.product .stock-line{display:none;height:1.5em;margin:0;text-align:left;white-space:nowrap;overflow:hidden;flex:none}.has-stock .product .stock-line{display:block}
 .product .product-bottom{margin-top:auto!important;padding-top:4px;display:flex;flex-direction:column;align-items:stretch;gap:8px}.product .product-bottom .price{min-height:1.5em;white-space:nowrap}.product .product-bottom .add{width:100%;min-height:42px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;line-height:1.15}
 .accessory-card .product-image-btn,.accessory-card .product-name{color:inherit;text-decoration:none}
 /* Product window */
@@ -1488,8 +1488,10 @@ details.pf-section{display:block}details.pf-section>summary{display:flex;align-i
  #shopPage .collection-grid .collection-card{position:relative}#shopPage .collection-grid .collection-card-info{position:static}#shopPage .collection-grid .collection-arrow{display:grid;right:6px;bottom:auto;top:6px;width:24px;height:24px;font-size:13px;background:#a53660;border:1px solid #fff;color:#fff;z-index:2}
  #shopPage #shopHero.is-collection{height:auto;grid-template-rows:auto;grid-template-columns:minmax(0,1fr) 34%;min-height:150px}#shopPage #shopHero.is-collection #shopVisual{height:100%;min-height:150px}
  #shopHero.is-collection .shop-hero-copy{padding:12px 10px 13px 13px;gap:7px}#shopHero.is-collection h1{font-size:27px;line-height:1.02}#shopHero.is-collection h1.is-long{font-size:22px;line-height:1.06}
+ .hero-links{gap:6px;margin-bottom:2px}#shopHero .hero-links .back-link{min-height:34px;padding:7px 10px;font-size:9.5px;letter-spacing:.04em}
  .hero-search{min-height:42px;padding:0 9px;margin-top:2px}.hero-search .search{font-size:16px;padding:8px 0}
  .filter-bar{margin-bottom:12px}.filter-toggle{min-height:46px;padding:6px 13px}.filter-panel{padding:2px 12px 13px;gap:11px}.filter-panel .chip,.filter-panel .sticker-chip{min-height:36px;padding:5px 11px;font-size:13px}.filter-panel .tag-row,.filter-panel .sticker-colours{gap:7px 6px}.filter-sort .select{flex:1;min-width:0;font-size:16px}
+ .product .product-name,#detailHeading,#shopPage .collection-grid .collection-card h3{font-weight:700;-webkit-text-stroke:.45px currentColor}
  .product .product-content{gap:5px}.product .product-name{font-size:16.5px;line-height:1.14}.product .print-type{margin-top:0}.product .type-room{height:18px;margin-top:3px}.product .product-description{display:none}.product .product-bottom{gap:5px;padding-top:2px}.product .product-bottom .add{min-height:40px;font-size:12.5px;padding:6px 5px}
  .product .listing-meta .dept{letter-spacing:.01em}
  dialog.detail-dialog,dialog.detail-dialog[open]{width:100%;max-width:100%;height:100vh;height:100dvh;max-height:100vh;max-height:100dvh;margin:0;inset:0;border-radius:0}
@@ -1558,7 +1560,7 @@ details.pf-section{display:block}details.pf-section>summary{display:flex;align-i
   <main id="shopPage" class="view hide">
     <section class="shop-hero wrap" id="shopHero">
       <div class="shop-hero-copy">
-        <a data-site-route="home" href="/" class="back-link" id="heroBack">← All shops</a><a data-site-route="printing" href="/roseprinting" class="back-link hide" id="heroParent"></a>
+        <div class="hero-links"><a data-site-route="home" href="/" class="back-link" id="heroBack">← All shops</a><a data-site-route="printing" href="/roseprinting" class="back-link hide" id="heroParent"></a></div>
         <div class="shop-kicker" id="shopKicker"></div>
         <h1 id="shopTitle"></h1>
         <p id="shopDescription"></p>
@@ -3698,12 +3700,12 @@ function renderSubcategoryFilters(){
 // Card for the accessories of a category. It looks like a product card and opens the accessories.
 function accessoryCard(c,s){
  const list=activeProducts().filter(p=>p.collectionId===c.id&&p.subcategoryId===s.id&&!p.launchingSoon),href=esc(routeHref(page+'/'+c.id+'/'+s.id)),name=extraName(c,s),low=list.length?Math.min(...list.map(p=>priceRange(p).min)):0;
- return '<article class="product accessory-card"><a class="product-image-btn" href="'+href+'" aria-label="View '+esc(name)+'">'+photo({name,image:s.image||list.find(p=>p.image)?.image||c.image})+'</a><div class="product-content"><div class="listing-meta"><div class="dept">'+esc(singular(c.name))+'</div><div class="type-room"></div></div><a class="product-name" href="'+href+'"><span>'+esc(name)+'</span></a><p class="product-description"></p><div class="stock-line"></div><div class="product-bottom"><span class="price">'+(list.length?'<small>From </small>'+format(low):'')+'</span><a class="add" href="'+href+'">Choose Accessories</a></div></div></article>';
+ return '<article class="product accessory-card"><a class="product-image-btn" href="'+href+'" aria-label="View '+esc(name)+'">'+photo({name,image:s.image||list.find(p=>p.image)?.image||c.image})+'</a><div class="product-content"><div class="listing-meta"><div class="dept">'+esc(singular(c.name))+'</div><div class="type-room"></div></div><a class="product-name" href="'+href+'"><span>'+esc(name)+'</span></a><p class="product-description"></p><div class="options-available"></div><div class="stock-line"></div><div class="product-bottom"><span class="price">'+(list.length?'<small>From </small>'+format(low):'')+'</span><a class="add" href="'+href+'">Choose Accessories</a></div></div></article>';
 }
 function listingCard(p){
   const vs=activeVariants(p),has=p.variants.length>0,on=vs.length===1?vs[0]:null;
   const action=p.launchingSoon?'<button class="add" disabled>Launching soon</button>':!canBuy(p)?'<button class="add" disabled>Out of stock</button>':'<button class="add" data-add="'+esc(p.id)+'">'+(has?'Choose '+esc(p.variantLabel):'+ Add to bag')+'</button>';
-  return '<article class="product" id="product-'+esc(p.id)+'"><button class="product-image-btn" data-detail="'+esc(p.id)+'" aria-label="View '+esc(p.name)+'">'+photo(p,on)+(p.demo?'<span class="image-caption">Sample</span>':!p.image&&!firstVariantImage(p)&&collectionFor(p)?.image?'<span class="image-caption">Illustration</span>':'')+'</button><div class="product-content"><div class="listing-meta"><div class="dept">'+esc(cardKind(p))+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div>'+'<div class="type-room">'+(p.printType?'<span class="print-type">'+esc(p.printType)+'</span>':'')+'</div></div><button class="product-name" data-detail="'+esc(p.id)+'"><span>'+esc(p.name)+'</span></button><p class="product-description">'+esc(p.description||'')+'</p>'+(stockLine(productStock(p))||'<div class="stock-line"></div>')+'<div class="product-bottom"><span class="price">'+priceLabel(p)+'</span>'+action+'</div></div></article>';
+  return '<article class="product" id="product-'+esc(p.id)+'"><button class="product-image-btn" data-detail="'+esc(p.id)+'" aria-label="View '+esc(p.name)+'">'+photo(p,on)+(p.demo?'<span class="image-caption">Sample</span>':!p.image&&!firstVariantImage(p)&&collectionFor(p)?.image?'<span class="image-caption">Illustration</span>':'')+'</button><div class="product-content"><div class="listing-meta"><div class="dept">'+esc(cardKind(p))+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div>'+'<div class="type-room">'+(p.printType?'<span class="print-type">'+esc(p.printType)+'</span>':'')+'</div></div><button class="product-name" data-detail="'+esc(p.id)+'"><span>'+esc(p.name)+'</span></button><p class="product-description">'+esc(p.description||'')+'</p>'+'<div class="options-available">'+(vs.length?vs.length+' '+esc(optionLabel(p.variantLabel,vs.length))+' available':'')+'</div>'+(stockLine(productStock(p))||'<div class="stock-line"></div>')+'<div class="product-bottom"><span class="price">'+priceLabel(p)+'</span>'+action+'</div></div></article>';
 }
 const cardKind=p=>singular(subcategoryFor(p)?.name||collectionFor(p)?.name||DEPT[p.department]);
 /* Cards are drawn a few at a time while scrolling. A phone cannot hold hundreds of cards and photos at once. */
@@ -3713,7 +3715,7 @@ function showCards(items,empty){
  const key=page+'|'+items.map(p=>p.id).join(),again=key===cardKey?cardsShown:0;cardKey=key;cardList=items;cardsShown=0;
  // Every card keeps the same room for each line, so all cards and buttons line up.
  const grid=$('productGrid'),longest=items.reduce((n,p)=>Math.max(n,(p.description||'').length),0);
- grid.classList.toggle('two-line-kind',items.some(p=>p.promotion||cardKind(p).length>17));grid.classList.toggle('has-type',items.some(p=>p.printType));grid.classList.toggle('has-stock',items.some(p=>productStock(p)!==null));
+ grid.classList.toggle('two-line-kind',items.some(p=>p.promotion||cardKind(p).length>17));grid.classList.toggle('has-type',items.some(p=>p.printType));grid.classList.toggle('has-options',items.some(p=>activeVariants(p).length));grid.classList.toggle('has-stock',items.some(p=>productStock(p)!==null));
  grid.style.setProperty('--about-lines',!longest?0:Math.min(3,Math.ceil(longest/34)));
  grid.innerHTML=firstCards+empty;moreCards(Math.max(CARDS,again));
 }
