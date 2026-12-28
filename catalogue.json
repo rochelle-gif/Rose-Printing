@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9b2be297-ff50-408d-867e-cc3a96eba384",
+  "revision": "release-fe2af08a-7c6f-4684-8a6b-2374ad647537",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13232,7 +13232,7 @@
     {
       "id": "p-7ad4a4fc-b047-45a0-8834-89a17b40f1dc",
       "name": "Straight Clear Glass Straw",
-      "sku": "aa",
+      "sku": "g",
       "price": 25,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -13254,7 +13254,7 @@
     {
       "id": "p-81df0187-5d27-4e3f-8c9d-436050dd7368",
       "name": "Straight Stainless Steel Straw",
-      "sku": "",
+      "sku": "h",
       "price": 25,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -13276,7 +13276,7 @@
     {
       "id": "p-242907a0-04c1-415a-a71f-893150619f30",
       "name": "Bent Stainless Steel Straw",
-      "sku": "",
+      "sku": "i",
       "price": 25,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -13298,7 +13298,7 @@
     {
       "id": "p-b1c16781-3cd8-45ce-a22c-c5e5f1b5775b",
       "name": "Straw Cleaner",
-      "sku": "",
+      "sku": "j",
       "price": 15,
       "department": "printing",
       "collectionId": "glass-can-cups",
