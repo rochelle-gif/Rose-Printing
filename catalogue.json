@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f713abe3-d3c6-42ac-99af-368512564e7f",
+  "revision": "release-f7b15701-9475-4037-ad99-ba8e18d71645",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13150,7 +13150,6 @@
       "subcategoryId": "cup-accessories",
       "printType": "",
       "stock": null,
-      "pin": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
@@ -13328,7 +13327,6 @@
       "subcategoryId": "cup-accessories",
       "printType": "",
       "stock": null,
-      "pin": 1,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
@@ -13402,6 +13400,40 @@
           "color": "#fb6264",
           "price": 25,
           "image": "catalogue-images/13248776267fde7552dcfd2ad4c6455f6aa6a0f7.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-f12f1529-c92a-4073-a470-39641913101d",
+      "name": "Straw Cover (Straw Not Included)",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Angel",
+      "image": "catalogue-images/3307cc4c06be5b1ce9fe32002bc703a9109e9524.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-f67619ef-20b8-46c3-af86-7cb792128186",
+          "name": "Pink Angel",
+          "sku": "gg",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/3307cc4c06be5b1ce9fe32002bc703a9109e9524.jpg",
           "images": [],
           "stock": 1,
           "active": true
