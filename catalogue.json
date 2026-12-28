@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-dda55168-a213-45aa-b5dc-23fe87120c3c",
+  "revision": "release-28222b4d-fb30-4e24-a0b1-f8cce4c87372",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13358,6 +13358,17 @@
           "image": "catalogue-images/71360cb678025e855d3b9cc8ed3e1e6cdcb76c4c.jpg",
           "images": [],
           "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-1aea98ff-b36d-4684-92cf-cafe1628f972",
+          "name": "Yellow",
+          "sku": "cc",
+          "color": "#fbdc5c",
+          "price": 25,
+          "image": "catalogue-images/62cceb0e281be0c70e9f00bbbf42b0eb45497ab0.jpg",
+          "images": [],
+          "stock": 1,
           "active": true
         }
       ]
