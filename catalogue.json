@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f7b15701-9475-4037-ad99-ba8e18d71645",
+  "revision": "release-1d08d011-f03d-411a-9e92-08a6af422d7d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13434,6 +13434,40 @@
           "color": "",
           "price": 25,
           "image": "catalogue-images/3307cc4c06be5b1ce9fe32002bc703a9109e9524.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-63677eae-1319-44af-8ec1-ada6008ae29c",
+      "name": "Animal (Straw Not Included)",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "White Chicken",
+      "image": "catalogue-images/c30851f8d3c1577ee582d3f9cc4b84c3ff2c2baf.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "id": "v-79dcf143-799d-4d2e-9ad6-30533413127c",
+          "name": "White Chicken",
+          "sku": "bg",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/c30851f8d3c1577ee582d3f9cc4b84c3ff2c2baf.jpg",
           "images": [],
           "stock": 1,
           "active": true
