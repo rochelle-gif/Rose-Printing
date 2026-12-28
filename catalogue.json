@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-28222b4d-fb30-4e24-a0b1-f8cce4c87372",
+  "revision": "release-fc2f893d-9399-4578-a71c-c0fbf2b83407",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13369,6 +13369,17 @@
           "image": "catalogue-images/62cceb0e281be0c70e9f00bbbf42b0eb45497ab0.jpg",
           "images": [],
           "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-c604e78f-be60-43ab-b87d-7c9d3d283341",
+          "name": "Orange",
+          "sku": "dd",
+          "color": "#ffb373",
+          "price": 25,
+          "image": "catalogue-images/8d4f615429e8e4facfbf2e63f5afd99993d85c15.jpg",
+          "images": [],
+          "stock": 2,
           "active": true
         }
       ]
