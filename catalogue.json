@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e73bbacc-7cd2-4248-a9c0-27787762d499",
+  "revision": "release-fa2f984c-e121-40f7-b1e9-9bef25b91c18",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8881,7 +8881,7 @@
     {
       "id": "p-008f87d6-5159-4d06-b95f-8e7b1d299e95",
       "name": "Proe En Sien, Die Here Is Goed",
-      "sku": "122 Proe En Sien, Die Here Is Goed",
+      "sku": "122",
       "price": 150,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -8905,7 +8905,7 @@
     {
       "id": "p-7044672f-14a3-42d3-8fd9-39583c763a42",
       "name": "Hoop Blom Weer",
-      "sku": "123 Hoop Blom Weer",
+      "sku": "123",
       "price": 150,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -8929,7 +8929,7 @@
     {
       "id": "p-e4953e47-5647-4f05-a896-4cd5413af31e",
       "name": "Nuut Gemaak Deur Genade",
-      "sku": "124 Nuut Gemaak Deur Genade",
+      "sku": "124",
       "price": 150,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -8953,7 +8953,7 @@
     {
       "id": "p-e98f76ae-ca94-4436-abda-2e169482161c",
       "name": "Geloof Neem Jou Verder",
-      "sku": "125 Geloof Neem Jou Verder",
+      "sku": "125",
       "price": 150,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -8977,7 +8977,7 @@
     {
       "id": "p-3d306f52-8406-400a-9734-e44a668a5e67",
       "name": "Red Hearts",
-      "sku": "126 Red Hearts",
+      "sku": "126",
       "price": 150,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -9001,7 +9001,7 @@
     {
       "id": "p-ca42792b-fa75-4931-b5ea-4d96174aa6d4",
       "name": "My Hart Sing Van Genade",
-      "sku": "127 My Hart Sing Van Genade",
+      "sku": "127",
       "price": 150,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -9025,7 +9025,7 @@
     {
       "id": "p-a9ca8c45-f842-46dd-a8ae-c9e4b023e67d",
       "name": "Onder Sy Vlerke Is Ek Veilig",
-      "sku": "128 Onder Sy Vlerke Is Ek Veilig",
+      "sku": "128",
       "price": 150,
       "department": "printing",
       "collectionId": "glass-can-cups",
@@ -9050,7 +9050,7 @@
     {
       "id": "p-1476b3df-2a77-4b02-adcc-e341d8ab8651",
       "name": "Geloof Bo Bekommernis",
-      "sku": "129 Geloof Bo Bekommernis",
+      "sku": "129",
       "price": 150,
       "department": "printing",
       "collectionId": "glass-can-cups",
