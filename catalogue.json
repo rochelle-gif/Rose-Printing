@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e3415311-22ec-4bea-88bc-72a82fc3e770",
+  "revision": "release-3115c1ac-f543-4889-a56d-523d2945d65d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13412,6 +13412,44 @@
           "price": 25,
           "image": "catalogue-images/13248776267fde7552dcfd2ad4c6455f6aa6a0f7.jpg",
           "images": [],
+          "stock": 1,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-80609925-023e-4b85-b779-e53182de3510",
+      "name": "Bookcase",
+      "sku": "5.2",
+      "price": 60,
+      "department": "printing",
+      "collectionId": "3d-prints",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "3D Print",
+      "image": "catalogue-images/fc4f238ec3b1b935974a0501ea8388958314222d.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-a4fe8093-63e2-43ee-8b47-00139bd7a537",
+          "name": "White",
+          "sku": "5.2",
+          "color": "#eeeeef",
+          "price": 60,
+          "image": "catalogue-images/fc4f238ec3b1b935974a0501ea8388958314222d.jpg",
+          "images": [
+            "catalogue-images/2f8e0facdf33a623cdca8166db430798cedd60e5.jpg"
+          ],
           "stock": 1,
           "active": true
         }
