@@ -428,7 +428,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-cc54a70a-a81a-4ca6-a70f-75768298a69f",
+  "revision": "release-73bd45d2-4f4c-4cc9-a132-29b5c1e9c063",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13169,7 +13169,7 @@
           "price": 25,
           "image": "catalogue-images/06faba1cf106a7deb7b09abb9495413a682a6f61.jpg",
           "images": [],
-          "stock": 4,
+          "stock": 5,
           "active": true
         },
         {
@@ -13191,7 +13191,7 @@
           "price": 25,
           "image": "catalogue-images/1e3cc8790b5330079d68d9d09d54902bd4f501d3.jpg",
           "images": [],
-          "stock": 6,
+          "stock": 8,
           "active": true
         },
         {
