@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-021597b8-4886-4203-9117-b202617095fd",
+  "revision": "release-a48878b8-660e-4694-a5c4-5983d34575c6",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13433,13 +13433,26 @@
         "Book merch"
       ],
       "description": "3D Print",
-      "image": "catalogue-images/fc4f238ec3b1b935974a0501ea8388958314222d.jpg",
-      "frontImage": "catalogue-images/e2370e888799e0fd3a585ebc5b0c27a6171ad14e.jpg",
+      "image": "catalogue-images/4d89018d522f07146d735c7ddfe6603cdcbd259f.jpg",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
       "variants": [
+        {
+          "id": "v-59b80a53-6bed-48e1-9cb6-a9caf3a6c162",
+          "name": "Pastel Brown",
+          "sku": "5.3",
+          "color": "#c09577",
+          "price": 80,
+          "image": "catalogue-images/a757c5584d327d81e94f9c298cbdeb920465ff81.jpg",
+          "images": [
+            "catalogue-images/72661e04aa83829f541880caa1295cdc6a6cbc5f.jpg"
+          ],
+          "stock": 5,
+          "active": true
+        },
         {
           "id": "v-480ffa03-d8f7-496f-a70d-34a8b1a7f0a4",
           "name": "Pastel Pink",
@@ -13462,19 +13475,6 @@
           "image": "catalogue-images/fc4f238ec3b1b935974a0501ea8388958314222d.jpg",
           "images": [
             "catalogue-images/2f8e0facdf33a623cdca8166db430798cedd60e5.jpg"
-          ],
-          "stock": 5,
-          "active": true
-        },
-        {
-          "id": "v-59b80a53-6bed-48e1-9cb6-a9caf3a6c162",
-          "name": "Pastel Brown",
-          "sku": "5.3",
-          "color": "#c09577",
-          "price": 80,
-          "image": "catalogue-images/a757c5584d327d81e94f9c298cbdeb920465ff81.jpg",
-          "images": [
-            "catalogue-images/72661e04aa83829f541880caa1295cdc6a6cbc5f.jpg"
           ],
           "stock": 5,
           "active": true
