@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-21d5d3bf-4603-4613-9ccb-e1eebe6dd198",
+  "revision": "release-f8553cc6-c4ac-4a26-9968-e328cb3266b5",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13752,6 +13752,30 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-f33c07aa-8a85-4c0c-837b-b8b169522dcd",
+      "name": "Fourth Wing - Xaden Chair",
+      "sku": "5.20",
+      "price": 250,
+      "department": "printing",
+      "collectionId": "3d-prints",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": 1,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "3D Print",
+      "image": "catalogue-images/e5d9f0635c5491da3029929ef21bfce3746b9286.jpg",
+      "frontImage": "catalogue-images/97ec30a0bf727cf6e9fc5042cd33c77473fbc1fb.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
