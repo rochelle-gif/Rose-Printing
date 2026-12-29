@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9dc881b5-4fe6-4172-bac3-7c2151029faf",
+  "revision": "release-1f15aff6-8de6-4961-a9ba-756ef0490c01",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13599,7 +13599,7 @@
           "id": "v-91b94c99-8596-430c-82e0-1a9593549de3",
           "name": "White with Black Wording",
           "sku": "5.10",
-          "color": "",
+          "color": "#f1f1f1",
           "price": 60,
           "image": "catalogue-images/ad933270dfc29734075e3a4d30c6ae45dc7ec60a.jpg",
           "images": [
