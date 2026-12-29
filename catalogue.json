@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-db460108-162d-4142-a797-4a914d123b24",
+  "revision": "release-cada283d-fb64-454d-a62f-10a626f756e2",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13619,6 +13619,20 @@
             "catalogue-images/d08d95deb710834c45d751d112c03b4656b77149.jpg"
           ],
           "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-a2f84801-b840-48c1-b809-f017e31c3569",
+          "name": "Green and Brown",
+          "sku": "5.12",
+          "color": "",
+          "price": 150,
+          "image": "catalogue-images/bfde4937b7a402307394dd3f628e16dadf9d9c02.jpg",
+          "images": [
+            "catalogue-images/7a6b9807e270ec7b43a4a4845258c3c1a5e99f8a.jpg",
+            "catalogue-images/6fb69e5e48b9adb046b839b0fbaef3ca6ac56540.jpg"
+          ],
+          "stock": 2,
           "active": true
         }
       ]
