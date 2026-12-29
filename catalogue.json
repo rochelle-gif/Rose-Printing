@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-779038ce-8a34-4181-afff-a3eb31ecd56f",
+  "revision": "release-9f4d4332-b92d-4cf9-9e4d-3f12a3c04595",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8863,7 +8863,7 @@
       "collectionId": "3d-prints",
       "subcategoryId": "",
       "printType": "",
-      "stock": null,
+      "stock": 1,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
