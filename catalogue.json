@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-178d9c8f-2f13-4e39-acc3-5a2125746119",
+  "revision": "release-87c2a01e-f974-40be-a594-addc9d2a1e64",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13450,7 +13450,7 @@
           "images": [
             "catalogue-images/2f8e0facdf33a623cdca8166db430798cedd60e5.jpg"
           ],
-          "stock": 1,
+          "stock": 5,
           "active": true
         },
         {
@@ -13463,7 +13463,7 @@
           "images": [
             "catalogue-images/72661e04aa83829f541880caa1295cdc6a6cbc5f.jpg"
           ],
-          "stock": 2,
+          "stock": 5,
           "active": true
         }
       ]
