@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-4b1ef90b-3953-486e-81dc-c26196b74def",
+  "revision": "release-6d28d86d-19d0-4872-87b1-4752f2211dcb",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13643,6 +13643,19 @@
           "image": "catalogue-images/5ebc02dfa3aa6e390617b76ac9f25abe48755794.jpg",
           "images": [
             "catalogue-images/3dafa25eff32526c3f3f7a0856ffcc350a4da119.jpg"
+          ],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-9c29eaf7-2606-4c6f-ae6a-8af62ffb98a4",
+          "name": "Pink With White Wording",
+          "sku": "5.18",
+          "color": "#ffb5e3",
+          "price": 60,
+          "image": "catalogue-images/3abb423aa46c04facf6e264739677ad84fceff88.jpg",
+          "images": [
+            "catalogue-images/d0dbf66dc114053be6a42021e3261625a7fa075e.jpg"
           ],
           "stock": 2,
           "active": true
