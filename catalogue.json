@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-cada283d-fb64-454d-a62f-10a626f756e2",
+  "revision": "release-6410b623-fd48-48cb-9b49-8d28c2d1d379",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13542,6 +13542,32 @@
             "catalogue-images/e13205dacce686ce5604de25765c0a3a6ef1d645.jpg"
           ],
           "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-0e8a1cdb-fc01-466d-bf15-c4b12494b360",
+          "name": "Red",
+          "sku": "5.13",
+          "color": "#ec434a",
+          "price": 80,
+          "image": "catalogue-images/b016081d7e565ba558237b070267a07a56e63c3a.jpg",
+          "images": [
+            "catalogue-images/3ce657aa336d5a51ba8828a2a4836a88fa7396d3.jpg"
+          ],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-06acfc3f-032b-4eae-9739-a73b70cbf954",
+          "name": "Green",
+          "sku": "5.14",
+          "color": "#4cd52f",
+          "price": 80,
+          "image": "catalogue-images/f4fee72a2e96340a7b094e0d09ae0df1711ef232.jpg",
+          "images": [
+            "catalogue-images/40ed8d1102a7b92a86066e282065d312521e8588.jpg"
+          ],
+          "stock": 2,
           "active": true
         }
       ]
