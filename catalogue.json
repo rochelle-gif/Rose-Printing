@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-06b84b6a-cfd2-44cb-88e4-72e9e4917db1",
+  "revision": "release-1d0a666e-9b7c-4096-baf0-709fa326c3c1",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8864,6 +8864,7 @@
       "subcategoryId": "",
       "printType": "",
       "stock": 1,
+      "pin": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -13427,6 +13428,7 @@
       "subcategoryId": "",
       "printType": "",
       "stock": null,
+      "pin": 4,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -13582,6 +13584,7 @@
       "subcategoryId": "",
       "printType": "",
       "stock": null,
+      "pin": 3,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -13776,6 +13779,7 @@
       "subcategoryId": "",
       "printType": "",
       "stock": 1,
+      "pin": 1,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
