@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-43cd4a1e-6099-4cb1-ac0e-4fbc97c35ad0",
+  "revision": "release-97fb2c19-0ce9-4fab-a2f4-0147adddaa22",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13451,6 +13451,19 @@
             "catalogue-images/2f8e0facdf33a623cdca8166db430798cedd60e5.jpg"
           ],
           "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-59b80a53-6bed-48e1-9cb6-a9caf3a6c162",
+          "name": "Light Brown",
+          "sku": "5.3",
+          "color": "#c09577",
+          "price": 60,
+          "image": "catalogue-images/a757c5584d327d81e94f9c298cbdeb920465ff81.jpg",
+          "images": [
+            "catalogue-images/72661e04aa83829f541880caa1295cdc6a6cbc5f.jpg"
+          ],
+          "stock": 2,
           "active": true
         }
       ]
