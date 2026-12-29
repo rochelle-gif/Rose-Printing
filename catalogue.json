@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-eb7a88f5-439b-4692-b63a-9c931e1b2131",
+  "revision": "release-50c9adb9-d0d7-450f-a223-f59bd60a1e8e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13711,6 +13711,44 @@
             "catalogue-images/6fb69e5e48b9adb046b839b0fbaef3ca6ac56540.jpg"
           ],
           "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-896c73dd-0331-4493-8c11-25484ebf795c",
+      "name": "Mini Dragon",
+      "sku": "",
+      "price": 20,
+      "department": "printing",
+      "collectionId": "3d-prints",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "3D Print",
+      "image": "catalogue-images/968e8f419b036e98024dab7b62bc65ab5211b9ff.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-47651193-9f1b-4615-b4fd-0e979fefff42",
+          "name": "Mini Black Dragon",
+          "sku": "5.19",
+          "color": "",
+          "price": 20,
+          "image": "catalogue-images/968e8f419b036e98024dab7b62bc65ab5211b9ff.jpg",
+          "images": [
+            "catalogue-images/70993a84e943648ea0f1017e386e38155597322c.jpg"
+          ],
+          "stock": 1,
           "active": true
         }
       ]
