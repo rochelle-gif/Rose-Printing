@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a4d89712-23d5-4fc6-9221-9de5255e11ce",
+  "revision": "release-8a438f00-8316-44ee-b3b0-5c71f502fa38",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13747,6 +13747,19 @@
           "image": "catalogue-images/968e8f419b036e98024dab7b62bc65ab5211b9ff.jpg",
           "images": [
             "catalogue-images/70993a84e943648ea0f1017e386e38155597322c.jpg"
+          ],
+          "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-58aa04f7-c531-4a40-9fe0-b254901c5962",
+          "name": "Gold",
+          "sku": "5.21",
+          "color": "#f4d65f",
+          "price": 15,
+          "image": "catalogue-images/dcdb77bcf2281ca992357e9bab05c3588128934b.jpg",
+          "images": [
+            "catalogue-images/d08961afe8ec2873ab4311202b9538bdf4bf9cc6.jpg"
           ],
           "stock": 1,
           "active": true
