@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-99e4d1b3-752b-4d55-99e4-c44118da8380",
+  "revision": "release-0337eaea-4070-4578-b3b1-a0d38641b5e8",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13588,13 +13588,39 @@
         "Book merch"
       ],
       "description": "3D Print",
-      "image": "catalogue-images/ad933270dfc29734075e3a4d30c6ae45dc7ec60a.jpg",
+      "image": "catalogue-images/dd030a853012da6489af22e78bed2f5893c37760.jpg",
       "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
       "variants": [
+        {
+          "id": "v-0295d1ec-fae5-48fc-8458-c4e11e8b92e3",
+          "name": "Olive Green With White Wording",
+          "sku": "5.17",
+          "color": "#aaaf83",
+          "price": 60,
+          "image": "catalogue-images/5ebc02dfa3aa6e390617b76ac9f25abe48755794.jpg",
+          "images": [
+            "catalogue-images/3dafa25eff32526c3f3f7a0856ffcc350a4da119.jpg"
+          ],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-9c29eaf7-2606-4c6f-ae6a-8af62ffb98a4",
+          "name": "Pink With White Wording",
+          "sku": "5.18",
+          "color": "#ffb5e3",
+          "price": 60,
+          "image": "catalogue-images/3abb423aa46c04facf6e264739677ad84fceff88.jpg",
+          "images": [
+            "catalogue-images/d0dbf66dc114053be6a42021e3261625a7fa075e.jpg"
+          ],
+          "stock": 2,
+          "active": true
+        },
         {
           "id": "v-91b94c99-8596-430c-82e0-1a9593549de3",
           "name": "White with Black Wording",
@@ -13630,32 +13656,6 @@
           "image": "catalogue-images/b29aedc9638588284c91edd028a1bd2aaba8c548.jpg",
           "images": [
             "catalogue-images/d95a1042a8b9cb0e91456802e334f60cfbc95e9a.jpg"
-          ],
-          "stock": 2,
-          "active": true
-        },
-        {
-          "id": "v-0295d1ec-fae5-48fc-8458-c4e11e8b92e3",
-          "name": "Olive Green With White Wording",
-          "sku": "5.17",
-          "color": "#aaaf83",
-          "price": 60,
-          "image": "catalogue-images/5ebc02dfa3aa6e390617b76ac9f25abe48755794.jpg",
-          "images": [
-            "catalogue-images/3dafa25eff32526c3f3f7a0856ffcc350a4da119.jpg"
-          ],
-          "stock": 2,
-          "active": true
-        },
-        {
-          "id": "v-9c29eaf7-2606-4c6f-ae6a-8af62ffb98a4",
-          "name": "Pink With White Wording",
-          "sku": "5.18",
-          "color": "#ffb5e3",
-          "price": 60,
-          "image": "catalogue-images/3abb423aa46c04facf6e264739677ad84fceff88.jpg",
-          "images": [
-            "catalogue-images/d0dbf66dc114053be6a42021e3261625a7fa075e.jpg"
           ],
           "stock": 2,
           "active": true
