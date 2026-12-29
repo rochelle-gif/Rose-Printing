@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-c08524d4-4aac-440c-b3db-670a45e7c356",
+  "revision": "release-9c304fe5-2265-46be-a370-8a16abfd5831",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13580,6 +13580,45 @@
             "catalogue-images/aed74d196c414438dd4cec573eeff1bdd875574d.jpg"
           ],
           "stock": 5,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-da04214f-256d-47ef-b73a-0e6992088f96",
+      "name": "Love With Pots",
+      "sku": "",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "3d-prints",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "3D Print",
+      "image": "catalogue-images/b5ffada94d7754f2b6abeff2482f7894f1689eaa.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-6b1e9645-84d4-4a9c-b5ef-d1406f251d83",
+          "name": "Pink and White",
+          "sku": "5.11",
+          "color": "#ffb5e3",
+          "price": 150,
+          "image": "catalogue-images/b5ffada94d7754f2b6abeff2482f7894f1689eaa.jpg",
+          "images": [
+            "catalogue-images/8c103be24dae2820d6c3137d03899baf0a4bfb3c.jpg",
+            "catalogue-images/d08d95deb710834c45d751d112c03b4656b77149.jpg"
+          ],
+          "stock": 1,
           "active": true
         }
       ]
