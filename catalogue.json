@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-8715e56a-a077-429b-8648-ea8e6708d44f",
+  "revision": "release-5b170328-80ef-4f85-a305-cb77207bf0ac",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13617,6 +13617,32 @@
           "image": "catalogue-images/51b95333009f6697e31a115bf75273da879a0508.jpg",
           "images": [
             "catalogue-images/345d5a98a9284a9b83de1a8b68c0e1bc5d50d7f3.jpg"
+          ],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-bccf15e1-1daa-4b98-a07f-845f467f62fc",
+          "name": "White With Yellow Wording",
+          "sku": "5.16",
+          "color": "#ffde59",
+          "price": 60,
+          "image": "catalogue-images/b29aedc9638588284c91edd028a1bd2aaba8c548.jpg",
+          "images": [
+            "catalogue-images/d95a1042a8b9cb0e91456802e334f60cfbc95e9a.jpg"
+          ],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-0295d1ec-fae5-48fc-8458-c4e11e8b92e3",
+          "name": "Olive Green With White Wording",
+          "sku": "5.17",
+          "color": "#aaaf83",
+          "price": 60,
+          "image": "catalogue-images/5ebc02dfa3aa6e390617b76ac9f25abe48755794.jpg",
+          "images": [
+            "catalogue-images/3dafa25eff32526c3f3f7a0856ffcc350a4da119.jpg"
           ],
           "stock": 2,
           "active": true
