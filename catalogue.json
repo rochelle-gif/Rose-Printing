@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e91fa9e0-9612-481c-9a22-3227a02ed80c",
+  "revision": "release-021597b8-4886-4203-9117-b202617095fd",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13434,12 +13434,25 @@
       ],
       "description": "3D Print",
       "image": "catalogue-images/fc4f238ec3b1b935974a0501ea8388958314222d.jpg",
-      "frontImage": "",
+      "frontImage": "catalogue-images/e2370e888799e0fd3a585ebc5b0c27a6171ad14e.jpg",
       "backImage": "",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
       "variants": [
+        {
+          "id": "v-480ffa03-d8f7-496f-a70d-34a8b1a7f0a4",
+          "name": "Pastel Pink",
+          "sku": "5.8",
+          "color": "#ffb5e3",
+          "price": 80,
+          "image": "catalogue-images/e2370e888799e0fd3a585ebc5b0c27a6171ad14e.jpg",
+          "images": [
+            "catalogue-images/6b4ca25c6c58260071e6f37c16f1ff9c407b3636.jpg"
+          ],
+          "stock": 5,
+          "active": true
+        },
         {
           "id": "v-a4fe8093-63e2-43ee-8b47-00139bd7a537",
           "name": "White",
@@ -13514,19 +13527,6 @@
           "image": "catalogue-images/c428e8a9d3560edd5b10223ac82c0f3b73626338.jpg",
           "images": [
             "catalogue-images/626e1b9b79b5a7aed18f6ccd55084a4984aa9e3b.jpg"
-          ],
-          "stock": 5,
-          "active": true
-        },
-        {
-          "id": "v-480ffa03-d8f7-496f-a70d-34a8b1a7f0a4",
-          "name": "Pastel Pink",
-          "sku": "5.8",
-          "color": "#ffb5e3",
-          "price": 80,
-          "image": "catalogue-images/e2370e888799e0fd3a585ebc5b0c27a6171ad14e.jpg",
-          "images": [
-            "catalogue-images/6b4ca25c6c58260071e6f37c16f1ff9c407b3636.jpg"
           ],
           "stock": 5,
           "active": true
