@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-3a9b6133-0988-4e9e-a920-6281243dd25c",
+  "revision": "release-1dfb3172-2ec0-438b-bb81-00e2a209e3a9",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13454,14 +13454,14 @@
           "active": true
         },
         {
-          "id": "v-480ffa03-d8f7-496f-a70d-34a8b1a7f0a4",
-          "name": "Pastel Pink",
-          "sku": "5.8",
-          "color": "#ffb5e3",
+          "id": "v-3fcaa645-38cd-40ee-9416-8c5885499dd3",
+          "name": "Black",
+          "sku": "5.6",
+          "color": "#424242",
           "price": 80,
-          "image": "catalogue-images/e2370e888799e0fd3a585ebc5b0c27a6171ad14e.jpg",
+          "image": "catalogue-images/b027ab0aba3c53f71c099bb437c1c34662f89e17.jpg",
           "images": [
-            "catalogue-images/6b4ca25c6c58260071e6f37c16f1ff9c407b3636.jpg"
+            "catalogue-images/4b58ec11fe2009840a560ea0efae94d915df327c.jpg"
           ],
           "stock": 5,
           "active": true
@@ -13475,6 +13475,32 @@
           "image": "catalogue-images/fc4f238ec3b1b935974a0501ea8388958314222d.jpg",
           "images": [
             "catalogue-images/2f8e0facdf33a623cdca8166db430798cedd60e5.jpg"
+          ],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-d17330bc-f7a1-4ff3-8496-1ec4bc4fa225",
+          "name": "Light Grey",
+          "sku": "5.9",
+          "color": "#bdbdbd",
+          "price": 80,
+          "image": "catalogue-images/22a0c05e48b74ff1ee418d5eb8c375c80372acdb.jpg",
+          "images": [
+            "catalogue-images/e13205dacce686ce5604de25765c0a3a6ef1d645.jpg"
+          ],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-480ffa03-d8f7-496f-a70d-34a8b1a7f0a4",
+          "name": "Pastel Pink",
+          "sku": "5.8",
+          "color": "#ffb5e3",
+          "price": 80,
+          "image": "catalogue-images/e2370e888799e0fd3a585ebc5b0c27a6171ad14e.jpg",
+          "images": [
+            "catalogue-images/6b4ca25c6c58260071e6f37c16f1ff9c407b3636.jpg"
           ],
           "stock": 5,
           "active": true
@@ -13506,19 +13532,6 @@
           "active": true
         },
         {
-          "id": "v-3fcaa645-38cd-40ee-9416-8c5885499dd3",
-          "name": "Black",
-          "sku": "5.6",
-          "color": "#424242",
-          "price": 80,
-          "image": "catalogue-images/b027ab0aba3c53f71c099bb437c1c34662f89e17.jpg",
-          "images": [
-            "catalogue-images/4b58ec11fe2009840a560ea0efae94d915df327c.jpg"
-          ],
-          "stock": 5,
-          "active": true
-        },
-        {
           "id": "v-762e2435-1fed-4abf-a2e7-7d6424ef0919",
           "name": "Mint Green",
           "sku": "5.7",
@@ -13527,19 +13540,6 @@
           "image": "catalogue-images/c428e8a9d3560edd5b10223ac82c0f3b73626338.jpg",
           "images": [
             "catalogue-images/626e1b9b79b5a7aed18f6ccd55084a4984aa9e3b.jpg"
-          ],
-          "stock": 5,
-          "active": true
-        },
-        {
-          "id": "v-d17330bc-f7a1-4ff3-8496-1ec4bc4fa225",
-          "name": "Light Grey",
-          "sku": "5.9",
-          "color": "#bdbdbd",
-          "price": 80,
-          "image": "catalogue-images/22a0c05e48b74ff1ee418d5eb8c375c80372acdb.jpg",
-          "images": [
-            "catalogue-images/e13205dacce686ce5604de25765c0a3a6ef1d645.jpg"
           ],
           "stock": 5,
           "active": true
