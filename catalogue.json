@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-90c5436a-a3a8-44f5-b539-416e91a66d54",
+  "revision": "release-21d5d3bf-4603-4613-9ccb-e1eebe6dd198",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13719,7 +13719,7 @@
       "id": "p-896c73dd-0331-4493-8c11-25484ebf795c",
       "name": "Mini Dragon",
       "sku": "",
-      "price": 20,
+      "price": 15,
       "department": "printing",
       "collectionId": "3d-prints",
       "subcategoryId": "",
@@ -13743,7 +13743,7 @@
           "name": "Mini Black Dragon",
           "sku": "5.19",
           "color": "",
-          "price": 20,
+          "price": 15,
           "image": "catalogue-images/968e8f419b036e98024dab7b62bc65ab5211b9ff.jpg",
           "images": [
             "catalogue-images/70993a84e943648ea0f1017e386e38155597322c.jpg"
