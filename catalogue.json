@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-2f048c37-ca22-4769-bae5-9b0fd88b8ac3",
+  "revision": "release-523c2f35-d244-4607-b07a-2d4514a9a472",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13322,7 +13322,7 @@
     },
     {
       "id": "p-be93e268-a9b9-4674-9a59-916f854fede1",
-      "name": "Christian",
+      "name": "Christian Designs",
       "sku": "",
       "price": 90,
       "department": "printing",
@@ -13359,7 +13359,7 @@
     },
     {
       "id": "p-4a0e99d4-0e57-43b7-a26b-e5549cdf2927",
-      "name": "Flowers",
+      "name": "Flowers Designs",
       "sku": "",
       "price": 90,
       "department": "printing",
@@ -13393,7 +13393,7 @@
     },
     {
       "id": "p-6e9008d0-92f1-480a-94be-253a13396996",
-      "name": "Book",
+      "name": "Book Designs",
       "sku": "",
       "price": 90,
       "department": "printing",
