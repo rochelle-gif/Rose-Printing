@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b637ca06-10c1-4a13-93bf-043f2322d31a",
+  "revision": "release-408f498b-8047-4f15-a9e4-b142942e291b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13561,11 +13561,22 @@
       "variants": [
         {
           "id": "v-b77b95db-362e-4b04-90d3-b94153edef01",
-          "name": "Geloof Hoop liefde",
+          "name": "Geloof Hoop liefde 1",
           "sku": "3.16",
           "color": "",
           "price": 90,
           "image": "catalogue-images/a85cd4639267eff7f94f66b562a7dca7740852fe.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-1b1e794c-be0c-4b13-bb53-cb507a4faaa9",
+          "name": "Geloof Hoop Liefde 2",
+          "sku": "3.18",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/85120e9eead733e860fdf0cecc6fa384c2cefec5.jpg",
           "images": [],
           "stock": 2,
           "active": true
