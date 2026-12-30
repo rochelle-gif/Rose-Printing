@@ -1461,13 +1461,19 @@ body[data-page="printing"] .shop-hero-copy,body[data-page="nail-it"] .shop-hero-
  .filter-row .filter-bar:has(.filter-toggle[aria-expanded=true])+.previous-page,.filter-row .filter-bar:has(#clearFilters:not(.hide))+.previous-page{flex:1 0 100%}
 }
 @media(max-width:350px){.previous-page{padding:6px 9px;font-size:13px;gap:5px}.filter-row .filter-toggle{padding:5px 9px}}
-/* Page buttons under the products, in the pink of the home page buttons */
-.page-buttons{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:28px}
-.page-buttons .btn{min-height:42px;padding:11px 15px;font-size:12px;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;background:var(--pink);border-color:var(--pink);color:#fff}
-.page-buttons .btn:hover:not(:disabled){background:var(--ink);border-color:var(--ink);color:#fff}
-.page-buttons .btn[aria-current]{background:#fff;color:var(--pink);box-shadow:inset 0 0 0 1px var(--pink)}
-.page-gap{color:var(--pink);font-weight:750}
-@media(max-width:720px){.page-buttons{gap:7px;margin-top:20px}.page-buttons .btn{min-height:44px;padding:10px 11px;font-size:11.5px;letter-spacing:.02em}}
+/* Page selector under the products: one white bar in the shop's pink */
+.page-buttons{display:flex;width:fit-content;max-width:100%;margin:32px auto 0;background:#fff;border:1px solid #dbb7c6;border-radius:12px;box-shadow:0 5px 16px #704e3914;overflow:hidden}
+.page-buttons button,.page-gap{display:flex;align-items:center;justify-content:center;min-width:48px;height:48px;padding:0;border:0;background:none;color:var(--ink);font-size:15px;font-weight:600;line-height:1}
+.page-buttons button{cursor:pointer;transition:background .2s,color .2s}
+.page-buttons button:hover:not(:disabled):not([aria-current]){background:var(--pink-soft);color:var(--pink)}
+.page-buttons button:focus-visible{outline:2px solid var(--pink);outline-offset:-4px;border-radius:9px}
+.page-buttons [aria-current]{background:var(--pink-soft);color:var(--pink);font-weight:800;box-shadow:inset 0 0 0 1.5px var(--pink);border-radius:9px;cursor:default}
+.page-buttons .page-step{gap:9px;padding:0 20px;color:var(--pink);font-weight:700}
+.page-buttons .page-step:disabled{color:#b9a9a6;cursor:default}
+.page-step svg{flex:none}
+.page-gap{min-width:30px;color:#a08f8b;letter-spacing:.08em}
+@media(max-width:720px){.page-buttons{margin-top:22px}.page-buttons button{min-width:42px;height:46px}.page-buttons .page-step{padding:0;min-width:44px}.page-step span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.page-gap{min-width:22px;height:46px}}
+@media(max-width:380px){.page-buttons button{min-width:36px;font-size:14px}.page-buttons .page-step{min-width:36px}.page-gap{min-width:15px;letter-spacing:0}}
 /* Browse all products and search, next to the shop title */
 .shop-head-actions{display:flex;align-items:center;gap:10px;flex:none}
 .shop-head-actions .btn{min-height:46px}
@@ -3665,8 +3671,8 @@ function listingCard(p){
   return '<article class="product" id="product-'+esc(p.id)+'"><button class="product-image-btn" data-detail="'+esc(p.id)+'" aria-label="View '+esc(p.name)+'">'+photo(p,on)+(p.demo?'<span class="image-caption">Sample</span>':!p.image&&!firstVariantImage(p)&&collectionFor(p)?.image?'<span class="image-caption">Illustration</span>':'')+'</button><div class="product-content"><div class="listing-meta"><div class="dept">'+esc(cardKind(p))+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div>'+'<div class="type-room">'+(p.printType?'<span class="print-type">'+esc(p.printType)+'</span>':'')+'</div></div><button class="product-name" data-detail="'+esc(p.id)+'"><span>'+esc(p.name)+'</span></button><p class="product-description">'+esc(p.description||'')+'</p>'+'<div class="options-available">'+(vs.length?vs.length+' '+esc(optionLabel(p.variantLabel,vs.length))+' available':'')+'</div>'+(stockLine(productStock(p))||'<div class="stock-line"></div>')+'<div class="product-bottom"><span class="price">'+priceLabel(p)+'</span>'+action+'</div></div></article>';
 }
 const cardKind=p=>singular(subcategoryFor(p)?.name||collectionFor(p)?.name||DEPT[p.department]);
-/* Products are shown 20 to a page, with page buttons underneath. */
-const CARDS=20;
+/* Products are shown 12 to a page, with the page selector underneath. */
+const CARDS=12;
 let listPage=1,listKey='';
 const viewKey=()=>JSON.stringify([page,selectedCollection,selectedSubcategory,search,sorting,department,selectedAudience,stickerColour,[...themes]]);
 function showCards(items,empty){
@@ -3677,9 +3683,10 @@ function showCards(items,empty){
  grid.classList.toggle('two-line-kind',items.some(p=>p.promotion||cardKind(p).length>17));grid.classList.toggle('has-type',items.some(p=>p.printType));grid.classList.toggle('has-options',items.some(p=>activeVariants(p).length));grid.classList.toggle('has-stock',items.some(p=>productStock(p)!==null));
  grid.style.setProperty('--about-lines',!longest?0:Math.min(3,Math.ceil(longest/34)));
  grid.innerHTML=empty||items.slice((listPage-1)*CARDS,listPage*CARDS).map(listingCard).join('');
- const near=[...Array(pages).keys()].map(i=>i+1).filter(n=>pages<=12||n===1||n===pages||Math.abs(n-listPage)<=2);
+ const near=[...Array(pages).keys()].map(i=>i+1).filter(n=>pages<=5||n===1||n===pages||Math.abs(n-listPage)<=1||listPage===1&&n===3||listPage===pages&&n===pages-2);
  $('pageButtons').classList.toggle('hide',pages<2);
- $('pageButtons').innerHTML=pages<2?'':near.map((n,i)=>(i&&n-near[i-1]>1?'<span class="page-gap" aria-hidden="true">…</span>':'')+'<button type="button" class="btn btn-main" data-list-page="'+n+'"'+(n===listPage?' aria-current="page"':'')+'>Page '+n+'</button>').join('');
+ const step=(n,label,on,arrow)=>'<button type="button" class="page-step" data-list-page="'+n+'"'+(on?'':' disabled')+'>'+(arrow<0?chevron(arrow):'')+'<span>'+label+'</span>'+(arrow>0?chevron(arrow):'')+'</button>',chevron=d=>'<svg aria-hidden="true" width="9" height="15" viewBox="0 0 9 15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="'+(d<0?'M7.5 1.5l-6 6 6 6':'M1.5 1.5l6 6-6 6')+'"/></svg>';
+ $('pageButtons').innerHTML=pages<2?'':step(listPage-1,'Previous',listPage>1,-1)+near.map((n,i)=>(i&&n-near[i-1]>1?'<span class="page-gap" aria-hidden="true">…</span>':'')+'<button type="button" data-list-page="'+n+'" aria-label="Page '+n+' of '+pages+'"'+(n===listPage?' aria-current="page"':'')+'>'+n+'</button>').join('')+step(listPage+1,'Next',listPage<pages,1);
 }
 // The browser remembers the page number and filters, so going back returns to the same products.
 function saveView(){
