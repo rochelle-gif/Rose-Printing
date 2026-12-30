@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-316ceb0a-898a-40ee-acfb-2ba5266868d2",
+  "revision": "release-6cc1cd77-b828-4f18-b9b7-6e3820cce9c8",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11102,7 +11102,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -11110,7 +11110,7 @@
       ],
       "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "catalogue-images/39a74c4c911986ccd25bea3a2b50d20f1d402a16.jpg",
-      "frontImage": "catalogue-images/61a52e8f0bef8690ce8d214b3319f264f418ceaf.jpg",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -11126,7 +11126,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -11134,7 +11134,7 @@
       ],
       "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "catalogue-images/7b3a4fa0c143259a4023c72ca6e7eb2d7302450e.jpg",
-      "frontImage": "catalogue-images/a395a3d2434fb394c8873e6545b7a99857149670.jpg",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -11150,7 +11150,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -11174,7 +11174,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
