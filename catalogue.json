@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-101dd61d-aefd-4d73-80c5-524638a1497c",
+  "revision": "release-afff7ac9-7ad1-48ba-94f2-eb8bc2e62833",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13529,6 +13529,43 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/cd155e53c3861c1995bf280882e3a331b0504d27.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-23010633-366c-4147-8aad-6852afda205b",
+      "name": "Christelik Met Woorde",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans",
+        "Christelik"
+      ],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-b77b95db-362e-4b04-90d3-b94153edef01",
+          "name": "Geloof Hoop liefde",
+          "sku": "3.16",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/a85cd4639267eff7f94f66b562a7dca7740852fe.jpg",
           "images": [],
           "stock": 2,
           "active": true
