@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-906f118e-6d3f-4038-a8cb-9c37ae3a3e26",
+  "revision": "release-3471a014-1c9f-4c1c-8679-2ba73a2b70ba",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13884,11 +13884,44 @@
         },
         {
           "id": "v-cd4a5814-2d17-4ec9-a2ce-3d1965e41a95",
-          "name": "Presents",
+          "name": "Presents Red",
           "sku": "3.37",
           "color": "",
           "price": 90,
           "image": "catalogue-images/94dff5e69fcd6f92779861c42610546160cf6505.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-51e20ade-f680-4223-b70b-18f281b6e707",
+          "name": "Presents Blue",
+          "sku": "3.38",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/68ceb99cb61448beb8d554a60a987accfbc3f921.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-e67baa2b-9a90-424a-ae55-a6d02932aef2",
+          "name": "Christmas Tree",
+          "sku": "3.39",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/4718bc4f5295cd59e97d8df0ddde77ab86738e5e.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-1c04b4cd-f3b7-47ff-aeb5-f66448228150",
+          "name": "Bell Red",
+          "sku": "3.40",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/e7b2931ed738ea622cc94e43f621cbf10532ceb2.jpg",
           "images": [],
           "stock": 2,
           "active": true
