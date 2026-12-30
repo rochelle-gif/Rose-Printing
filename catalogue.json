@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-96e00818-543a-463a-b8b8-fec4cc254033",
+  "revision": "release-906f118e-6d3f-4038-a8cb-9c37ae3a3e26",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13867,6 +13867,28 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/6da67e8167249535518a23919cc63b503651da2c.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-7c956992-21fd-4437-8191-1712cfb9d862",
+          "name": "Bell & Bow",
+          "sku": "3.36",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/aefae28d853d354925613f310b3073ab8e9933cd.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-cd4a5814-2d17-4ec9-a2ce-3d1965e41a95",
+          "name": "Presents",
+          "sku": "3.37",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/94dff5e69fcd6f92779861c42610546160cf6505.jpg",
           "images": [],
           "stock": 2,
           "active": true
