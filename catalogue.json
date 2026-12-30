@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-93922751-e672-48c0-a6b3-c1f21d835d62",
+  "revision": "release-1f23dd72-21d5-4752-9d30-890c0f4d1c0c",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11418,10 +11418,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/8b41f1228f4c287091974a29169197957ee9af1f.jpg",
-          "images": [
-            "catalogue-images/e9f941ccc13a0540adce0c47eb04c98328be4895.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -11431,10 +11429,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/3292bba5aa7e27392b46d52125df969b428a7964.jpg",
-          "images": [
-            "catalogue-images/75b58a082e57a199ad15c077cd073f148a7c8210.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -11444,10 +11440,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/1e2722a1b865f633c5bd7ed00deac4d2ab37d9f7.jpg",
-          "images": [
-            "catalogue-images/0dc6cb28c5b67a4dad90adf8da2ca9e79fe06a00.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -11457,21 +11451,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/62399fea0f52abed464ef4c2a6256c788c1ec34d.jpg",
-          "images": [
-            "catalogue-images/4cf6a083277b04fa023db3895acc23f3fd42d3b7.jpg"
-          ],
-          "stock": null,
-          "active": true
-        },
-        {
-          "id": "v-6a7ea7a6-818f-4c02-99c5-27ac7915fe90",
-          "name": "Dear Sister",
-          "sku": "5.93",
-          "color": "",
-          "price": 40,
-          "image": "",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         }
       ]
