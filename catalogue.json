@@ -4,6 +4,10 @@
     {
       "name": "Clear",
       "look": "#e8f3f7"
+    },
+    {
+      "name": "Peach",
+      "look": "#ffb5af"
     }
   ],
   "collections": [
@@ -440,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-02be2742-45b6-466e-a886-3c458d83deee",
+  "revision": "release-7a7f37b3-b170-4143-ab62-750b9cd9d166",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11779,7 +11783,6 @@
       "subcategoryId": "cup-accessories",
       "printType": "",
       "stock": null,
-      "pin": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
@@ -11884,7 +11887,6 @@
       "subcategoryId": "cup-accessories",
       "printType": "",
       "stock": 13,
-      "pin": 4,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
@@ -11907,7 +11909,6 @@
       "subcategoryId": "cup-accessories",
       "printType": "",
       "stock": 12,
-      "pin": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
@@ -11952,7 +11953,6 @@
       "subcategoryId": "cup-accessories",
       "printType": "",
       "stock": 20,
-      "pin": 1,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
@@ -11975,7 +11975,6 @@
       "subcategoryId": "cup-accessories",
       "printType": "",
       "stock": null,
-      "pin": 3,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
