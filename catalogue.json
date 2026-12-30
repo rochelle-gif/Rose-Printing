@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-bf6b3f7d-4845-4e7b-9a0e-a15ed860d53e",
+  "revision": "release-2e6a65da-ce0d-4188-9fcd-d1186574b1cf",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -12207,23 +12207,23 @@
       "variantLabel": "Designs",
       "variants": [
         {
-          "id": "v-b38978e6-3d26-4903-8159-0e9eb6cfaa1d",
-          "name": "Vriendin",
-          "sku": "5.116",
-          "color": "",
-          "price": 40,
-          "image": "catalogue-images/57ce0aecc49ec2b28ee32e7a9c85071c53683c80.jpg",
-          "images": [],
-          "stock": null,
-          "active": true
-        },
-        {
           "id": "v-8938947e-e806-4930-bd8d-569a5970fb93",
           "name": "Vriendin 2",
           "sku": "5.117",
           "color": "",
           "price": 40,
           "image": "catalogue-images/e44efc0a764d14abcd5463e8a264c15c93d39e63.jpg",
+          "images": [],
+          "stock": null,
+          "active": true
+        },
+        {
+          "id": "v-b38978e6-3d26-4903-8159-0e9eb6cfaa1d",
+          "name": "Vriendin",
+          "sku": "5.116",
+          "color": "",
+          "price": 40,
+          "image": "catalogue-images/57ce0aecc49ec2b28ee32e7a9c85071c53683c80.jpg",
           "images": [],
           "stock": null,
           "active": true
