@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-55019a7a-886a-4614-9d0c-849fdefd7004",
+  "revision": "release-96e00818-543a-463a-b8b8-fec4cc254033",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13818,11 +13818,55 @@
       "variants": [
         {
           "id": "v-86769d6b-93f7-455e-a590-38c45100f98c",
-          "name": "Flower & Bow",
+          "name": "Gold Flower & Bow",
           "sku": "3.31",
           "color": "",
           "price": 90,
           "image": "catalogue-images/f2872dc473840559376493cf10dd4c3e7cc2cf60.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-6fab12ff-d4e2-40fa-ab2f-9ab53d5ce7b3",
+          "name": "Pink Flower & Bow",
+          "sku": "3.32",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/d8a37a0cb568e4530c9c9e87238bff64c29dc4f3.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-8a76e2c0-99f8-46a8-bdcc-ba21078c764a",
+          "name": "Father Christmas",
+          "sku": "3.33",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/b980b28cbfbc1a353a51c4ccb6b6ef1857b41a55.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-fcb1ffd7-bb36-4dce-86e0-55dbe9d23aa9",
+          "name": "Reindeer & Snowman",
+          "sku": "3.34",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/0a315fd90a35bcb79c7d8dab71a46e8510ffdd50.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-dace4eae-a719-44cd-abeb-c7f20fc6423e",
+          "name": "Father Christmas & Tree",
+          "sku": "3.35",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/6da67e8167249535518a23919cc63b503651da2c.jpg",
           "images": [],
           "stock": 2,
           "active": true
