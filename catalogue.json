@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-69b59954-93b5-4761-90fb-28f65a9e258e",
+  "revision": "release-93922751-e672-48c0-a6b3-c1f21d835d62",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11880,7 +11880,7 @@
           "price": 40,
           "image": "catalogue-images/521af0ffeb14acafff7a724604263173fedc4c0f.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -11891,7 +11891,7 @@
           "price": 40,
           "image": "catalogue-images/7b987ec50231d2477290fb753b95ea19c17761b1.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -11902,7 +11902,7 @@
           "price": 40,
           "image": "catalogue-images/8099b29e6d40f33656d2c74bc809145481a467da.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -11913,7 +11913,7 @@
           "price": 40,
           "image": "catalogue-images/e9d1b765bab685c0c6df9246ef7eb80cb3dd72af.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -11924,7 +11924,7 @@
           "price": 40,
           "image": "catalogue-images/4562ad8c5ee131fd8191b298af4a8638e744f81b.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -11935,7 +11935,7 @@
           "price": 40,
           "image": "catalogue-images/42778e12f8edee49aa6a5ae028627faa7898a2db.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -11946,7 +11946,7 @@
           "price": 40,
           "image": "catalogue-images/80d2e49e590f7a818393400dbd26a284e11efe5c.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -11957,7 +11957,7 @@
           "price": 40,
           "image": "catalogue-images/ff614ad0b4c1cf73999ceb5ee505dfcb93895dd3.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -11968,7 +11968,7 @@
           "price": 40,
           "image": "catalogue-images/9ce07ec4b9b5d5414fb30f412f77f4a4b21df348.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -11979,7 +11979,7 @@
           "price": 40,
           "image": "catalogue-images/9657eecdae82f1f9d29a8e131a2c10e28ab696e1.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         }
       ]
