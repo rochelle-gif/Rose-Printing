@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9c09ad4f-8790-40f0-a7d0-111fb8b1d801",
+  "revision": "release-724fcbc5-3b06-4bd7-a9ba-d5908a4d6768",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13640,6 +13640,17 @@
       "demo": false,
       "variantLabel": "Designs",
       "variants": [
+        {
+          "id": "v-3291f677-9d21-459a-a750-3f12216d6699",
+          "name": "Jy Is ...",
+          "sku": "3.25",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/ae7aa170a7aee9ea463c98d953d0a6f1ca48a1a5.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
         {
           "id": "v-8d2e2be4-451b-4507-9c8b-970ecd3ebc00",
           "name": "Klein Geskenkie Groot Liefde",
