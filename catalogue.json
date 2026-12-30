@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-df2be483-01a0-4cf5-8d30-bccb4a6de6ba",
+  "revision": "release-9c09ad4f-8790-40f0-a7d0-111fb8b1d801",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13507,6 +13507,17 @@
           "images": [],
           "stock": 2,
           "active": true
+        },
+        {
+          "id": "v-8f4129f2-affa-4fd4-a6b9-4469bff7e743",
+          "name": "Just Because You're Special",
+          "sku": "3.23",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/d0ce0d2ce0fb336bea1860e2a404991cbf23eae5.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
         }
       ]
     },
@@ -13647,6 +13658,17 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/6b3ce859069772aa1c0f7e1d8f32e8c5d2c1960a.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-4e5c029b-aae2-4ceb-85ae-13b6ef102f44",
+          "name": "'n Bietjie Bederf Net Vir Jou",
+          "sku": "3.24",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/09e6354ee7cc1c93e490be4e0de0908ca058002c.jpg",
           "images": [],
           "stock": 2,
           "active": true
