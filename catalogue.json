@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-cd5c3dc8-a35c-4139-83ac-73f8fad7ad0b",
+  "revision": "release-fb03d32c-ca17-41c2-baa9-e698df9da6df",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13401,6 +13401,17 @@
           "images": [],
           "stock": 2,
           "active": true
+        },
+        {
+          "id": "v-7307f2bf-4b33-4a54-8438-c0ec6f37a5c9",
+          "name": "Flower & Sea Shells",
+          "sku": "3.13",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/cd155e53c3861c1995bf280882e3a331b0504d27.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
         }
       ]
     },
@@ -13435,6 +13446,17 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/fcca7e7172f01a154206d1b33ed059e6a0fe7af9.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-c5a88d9a-d0df-4be7-a182-8605e5480c41",
+          "name": "Book & Coffee",
+          "sku": "3.12",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/c2c509b1ff7370dc8a6c0ef13a516653b6becbe5.jpg",
           "images": [],
           "stock": 2,
           "active": true
