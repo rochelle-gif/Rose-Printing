@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-130951ee-ac12-4e06-b6e8-9e6b27841fea",
+  "revision": "release-ac160241-4183-421f-94ee-94f6c9e3ecf4",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13155,6 +13155,40 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/13d0c9fcd219710a36cbc706941c9b56f4e93961.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-9e725ea6-3aca-4275-acb5-423d4e8c00b1",
+      "name": "Boho Style",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-3f2f35d9-6e72-466b-9f66-6815acc3a298",
+          "name": "Flower Girl Car",
+          "sku": "3.3",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/adca3732ef62cdb1f81c44105e93fdcee826241d.jpg",
           "images": [],
           "stock": 2,
           "active": true
