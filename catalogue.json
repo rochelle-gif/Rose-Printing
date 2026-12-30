@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-931b124a-d425-4a97-aec4-48783a649d37",
+  "revision": "release-e2ceac20-6f7a-4e04-96ce-7b745d0f9f4d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1061,40 +1061,14 @@
       "categories": [
         "Christmas"
       ],
-      "description": "31cm x 36",
-      "image": "catalogue-images/c5386b1c61a82582708a2372cc81a0c8488987e7.webp",
+      "description": "(L)31cm x (W)10cm x (H)36cm",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
       "variantLabel": "Design",
       "variants": [
-        {
-          "id": "v-aed1414b-fd60-4c98-a98e-8533ca6ae903",
-          "name": "The Grinch Joy",
-          "sku": "2.8",
-          "color": "",
-          "price": 130,
-          "image": "catalogue-images/f96c5a994d9a7d15859e44c4fa21ad2f212b0826.webp",
-          "images": [
-            "catalogue-images/bedf171e27fccb156af717237990de47ef5921e3.webp"
-          ],
-          "stock": null,
-          "active": true
-        },
-        {
-          "id": "v-078baff2-3f01-4137-a296-815299ebb663",
-          "name": "The Grinch Window",
-          "sku": "2.7",
-          "color": "",
-          "price": 130,
-          "image": "catalogue-images/626487dc28608a9cc1899144e0dc0b5341b66b31.webp",
-          "images": [
-            "catalogue-images/d41fcedc4037d6043affb89e8f54518a6c9b6c38.webp"
-          ],
-          "stock": null,
-          "active": true
-        },
         {
           "id": "v-62024905-0a7b-4849-8ddf-c37b64333336",
           "name": "The Grinch Heart",
@@ -1105,7 +1079,29 @@
           "images": [
             "catalogue-images/1e015a265779d1ef4fe3f9c049c23a31cd82cf64.webp"
           ],
-          "stock": null,
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-aed1414b-fd60-4c98-a98e-8533ca6ae903",
+          "name": "The Grinch Joy",
+          "sku": "2.8",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/f96c5a994d9a7d15859e44c4fa21ad2f212b0826.webp",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-078baff2-3f01-4137-a296-815299ebb663",
+          "name": "The Grinch Window",
+          "sku": "2.7",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/626487dc28608a9cc1899144e0dc0b5341b66b31.webp",
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -1115,10 +1111,8 @@
           "color": "",
           "price": null,
           "image": "catalogue-images/dfe768f24c8898ec8aa8045ab117b78ed6b94039.webp",
-          "images": [
-            "catalogue-images/266fa2614a3f6aa7d82abe6c090cccff2f78c4e5.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -1128,10 +1122,8 @@
           "color": "",
           "price": 120,
           "image": "catalogue-images/281f168df2cddae5f64233b6166ecdad7194f1bf.webp",
-          "images": [
-            "catalogue-images/1c9d28a3e7a5d17b99b66dbeeae61c7f9ac84635.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
@@ -1415,15 +1407,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "Book merch"
       ],
-      "description": "31cm x 36",
+      "description": "(L)31cm x (W)10cm x (H)36cm",
       "image": "catalogue-images/be6be601d2cb622733bd66fe1728599d64c2bb89.webp",
-      "frontImage": "catalogue-images/c5739befa5631bef793b256633a0e0a50868ab20.webp",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1439,7 +1431,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
