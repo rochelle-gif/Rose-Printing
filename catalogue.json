@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-45f8c797-6050-40e6-a981-6545a819abfc",
+  "revision": "release-cff13dc9-875d-4dcf-8aa8-0d49ec36e002",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13966,6 +13966,17 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/6d2dd61573b1313876110203a60f79706521517d.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-dd9d9ef4-171b-4bcb-8799-c85edb08a3b8",
+          "name": "Candle & Bow",
+          "sku": "3.45",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/fd291b7b1a88fa28ca70840c4be891fa5085817e.jpg",
           "images": [],
           "stock": 2,
           "active": true
