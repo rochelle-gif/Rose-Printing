@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-8a5ea0fd-d6de-4dd9-9ba4-667a58057244",
+  "revision": "release-b9570ed3-4482-4cbd-a802-1841513db134",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11864,7 +11864,7 @@
       "categories": [
         "English"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/521af0ffeb14acafff7a724604263173fedc4c0f.jpg",
       "frontImage": "",
       "backImage": "",
@@ -11956,9 +11956,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/ff614ad0b4c1cf73999ceb5ee505dfcb93895dd3.jpg",
-          "images": [
-            "catalogue-images/070b044e4eed648b50d5cc0deebf7b851deb012a.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
