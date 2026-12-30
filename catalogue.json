@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fa9e2620-cb5c-4de5-8b0c-1908db5ad24e",
+  "revision": "release-e13ccf17-0bf1-4a8a-919d-45642ca1b248",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13344,6 +13344,17 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": [
+        {
+          "id": "v-16500beb-c85f-45b0-94a8-69b94e85dcaa",
+          "name": "Protea & Cross",
+          "sku": "3.29",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/700f7d743105f0d0d05773bc62781343911b207a.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
         {
           "id": "v-3eae69cb-9c7b-48ba-89fe-44907f14781c",
           "name": "Sheep & Flowers",
