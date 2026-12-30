@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-599d2d4a-6e50-4c7a-ab9e-7d79f372320c",
+  "revision": "release-0cb8eb07-667e-4b33-a4c2-f142aa6f085d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13225,6 +13225,42 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/5bd99493e60b426ef10108c21616f0bd3e172bba.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-e512a667-fa4b-4c07-9c43-2803fadc3e44",
+      "name": "Animal Print",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-77c6431c-9c16-43e3-a563-62f6d622672e",
+          "name": "Heart",
+          "sku": "3.5",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/030187ae3c3e5d73d9229ec25141a5d5cf275648.jpg",
           "images": [],
           "stock": 2,
           "active": true
