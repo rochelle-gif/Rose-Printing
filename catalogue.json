@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f0c1648e-7937-4949-8c5f-3914b45d2ac1",
+  "revision": "release-80c456eb-ae73-464e-b88a-7fc89f14ea8f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13267,6 +13267,42 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/030187ae3c3e5d73d9229ec25141a5d5cf275648.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-f7383268-adce-41fa-a6be-2ee6f93acf69",
+      "name": "Flower & Fruits",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "id": "v-9d9953e7-dbc1-47e8-acd9-2cb5d13a2950",
+          "name": "Yellow Lemons & Flowers",
+          "sku": "3.6",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/4d10fffdec9322a5fdd5314be3fe44a6d0cba960.jpg",
           "images": [],
           "stock": 2,
           "active": true
