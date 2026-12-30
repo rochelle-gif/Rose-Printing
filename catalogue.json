@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-cff13dc9-875d-4dcf-8aa8-0d49ec36e002",
+  "revision": "release-aaa21817-cda6-42e3-99e1-c5b37cce08e4",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13977,6 +13977,28 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/fd291b7b1a88fa28ca70840c4be891fa5085817e.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-6d404cb7-f03d-4fe3-ae5d-10f3695bc089",
+          "name": "Gingerbread Man",
+          "sku": "3.46",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/fbc8a72aeeb1240eff52d648cbddd09783eaa501.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-04cfb049-5cda-4ae3-b455-1ca6ebf12d5e",
+          "name": "Gnomes",
+          "sku": "3.47",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/5bbbf6a6ba4c713960b0cac6fee00b057365bcac.jpg",
           "images": [],
           "stock": 2,
           "active": true
