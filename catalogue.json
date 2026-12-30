@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ea705199-e33c-479c-a87a-776ac0a00a42",
+  "revision": "release-931b124a-d425-4a97-aec4-48783a649d37",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -918,8 +918,8 @@
       "categories": [
         "Book merch"
       ],
-      "description": "31cm x 36cm",
-      "image": "catalogue-images/049e06cca0a7458b01543683fff0b01721f9f9ee.webp",
+      "description": "(L)31cm x (W)10cm x (H)36cm",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -933,10 +933,8 @@
           "color": "",
           "price": 120,
           "image": "catalogue-images/193895a1dcfaa5e540b20d772e3a8c1b66f40a13.webp",
-          "images": [
-            "catalogue-images/1c22d345466e68b7609cf921d13c925f25b67834.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -946,10 +944,8 @@
           "color": "",
           "price": 120,
           "image": "catalogue-images/8544e0e30c065d4d51f0da36d51d754f73c07cc8.webp",
-          "images": [
-            "catalogue-images/05013665f4f754659321b3c04cd3c36823ba08b1.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
@@ -1449,9 +1445,9 @@
       "categories": [
         "Book merch"
       ],
-      "description": "31cm x 36cm",
+      "description": "(L)31cm x (W)10cm x (H)36cm",
       "image": "catalogue-images/e613a2f36534523935dd4e1bcb8287676d1de141.webp",
-      "frontImage": "catalogue-images/e050bc74bcf5689e6196eb3874c54b343ef7fb3e.webp",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -12111,15 +12107,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "Christelik"
       ],
-      "description": "31cm x 36cm",
+      "description": "(L)31cm x (W)10cm x (H)36cm",
       "image": "catalogue-images/baa6b68465a5a44baca9f82adbe5c1545f836b46.jpg",
-      "frontImage": "catalogue-images/926fba8e3ea276a7efd4f607e6ae58bccbfa8627.jpg",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -14285,7 +14281,7 @@
     {
       "id": "d-canvas-tote-bag",
       "title": "Canvas Tote Bag",
-      "text": "31cm x 36cm",
+      "text": "(L)31cm x (W)10cm x (H)36cm",
       "link": "tote-bags/tote-bags",
       "auto": "Tote Bag",
       "price": 120
