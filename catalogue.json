@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-3a151911-4d12-4f1e-bee6-ad28cfb5509f",
+  "revision": "release-2f048c37-ca22-4769-bae5-9b0fd88b8ac3",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13385,6 +13385,43 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/4356c8dcf694173ac178f95866176acb81c2a3ee.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-6e9008d0-92f1-480a-94be-253a13396996",
+      "name": "Book",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch",
+        "Gifts"
+      ],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-89afc058-ca33-4cf5-8f47-ea72fee26b20",
+          "name": "Book & Flower",
+          "sku": "3.10",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/fcca7e7172f01a154206d1b33ed059e6a0fe7af9.jpg",
           "images": [],
           "stock": 2,
           "active": true
