@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e13ccf17-0bf1-4a8a-919d-45642ca1b248",
+  "revision": "release-55019a7a-886a-4614-9d0c-849fdefd7004",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13482,6 +13482,17 @@
           "images": [],
           "stock": 2,
           "active": true
+        },
+        {
+          "id": "v-49c4b8b2-73ae-4453-98b6-941ba4b4dee7",
+          "name": "Book lover",
+          "sku": "3.30",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/93dcd869621272134c638d18b222de7ce2e91c29.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
         }
       ]
     },
@@ -13777,6 +13788,43 @@
           "image": "catalogue-images/e0a898644e4bfbfd76329ba5475c5849349d61a1.jpg",
           "images": [],
           "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-2f07c74f-7bf2-4b09-ac66-40e4006e971d",
+      "name": "Christmas",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas",
+        "Kersfees"
+      ],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-86769d6b-93f7-455e-a590-38c45100f98c",
+          "name": "Flower & Bow",
+          "sku": "3.31",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/f2872dc473840559376493cf10dd4c3e7cc2cf60.jpg",
+          "images": [],
+          "stock": 2,
           "active": true
         }
       ]
