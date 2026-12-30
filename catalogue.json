@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-afff7ac9-7ad1-48ba-94f2-eb8bc2e62833",
+  "revision": "release-86762f51-a152-4716-8715-8b7e9aa2c383",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13454,7 +13454,7 @@
     },
     {
       "id": "p-fab7401b-6a57-4bd0-aab8-e098dbd67e25",
-      "name": "Wording",
+      "name": "English Wording",
       "sku": "",
       "price": 90,
       "department": "printing",
