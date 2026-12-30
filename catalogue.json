@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9144b3ad-d3ea-4bbe-a3ce-83235c7ad1ef",
+  "revision": "release-53a5fe48-e636-4000-8897-b6d025de7ea9",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11060,7 +11060,7 @@
       "categories": [
         "Christmas"
       ],
-      "description": "21xm x 18.5cm",
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "catalogue-images/02d0b4f1c739f6b09ec5aaaa2025877706edb955.jpg",
       "frontImage": "catalogue-images/73fe74c781c4ea55d8184be1a3d0182d5b22ddf2.jpg",
       "backImage": "",
@@ -11084,7 +11084,7 @@
       "categories": [
         "Christmas"
       ],
-      "description": "21xm x 18.5cm",
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "catalogue-images/0bbb516bc1c069eb5dc1abd9f7c370d8aa4fddf4.jpg",
       "frontImage": "catalogue-images/96be3648eaf2c814e24770657d6e4c25ce777fea.jpg",
       "backImage": "",
@@ -11108,7 +11108,7 @@
       "categories": [
         "Christmas"
       ],
-      "description": "21xm x 18.5cm",
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "catalogue-images/39a74c4c911986ccd25bea3a2b50d20f1d402a16.jpg",
       "frontImage": "catalogue-images/61a52e8f0bef8690ce8d214b3319f264f418ceaf.jpg",
       "backImage": "",
@@ -11132,7 +11132,7 @@
       "categories": [
         "Christmas"
       ],
-      "description": "21xm x 18.5cm",
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "catalogue-images/7b3a4fa0c143259a4023c72ca6e7eb2d7302450e.jpg",
       "frontImage": "catalogue-images/a395a3d2434fb394c8873e6545b7a99857149670.jpg",
       "backImage": "",
@@ -11156,7 +11156,7 @@
       "categories": [
         "Christmas"
       ],
-      "description": "21xm x 18.5cm",
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "catalogue-images/4f81dd15ac84f479497dcd5411ab0538d6959bb6.jpg",
       "frontImage": "catalogue-images/0b03eb7f71dbd3fc1d7914c598acccde39518cfd.jpg",
       "backImage": "",
@@ -11180,7 +11180,7 @@
       "categories": [
         "Christmas"
       ],
-      "description": "21xm x 18.5cm",
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "catalogue-images/88f04447270089b9ca37a2b0ff3ee117dcc20618.jpg",
       "frontImage": "catalogue-images/33f4d89f723a2ac98ad3d4f3fc63be6ba1d0aea2.jpg",
       "backImage": "",
@@ -14271,7 +14271,7 @@
     {
       "id": "d-jute-tote-bag",
       "title": "Jute Tote Bag",
-      "text": "21xm x 18.5cm",
+      "text": "(L)21xm x (W)12 x (H)18.5cm",
       "link": "tote-bags/jute-tote-bags",
       "auto": "Jute Tote Bag",
       "price": 90
