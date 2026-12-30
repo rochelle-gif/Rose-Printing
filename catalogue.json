@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6cc1cd77-b828-4f18-b9b7-6e3820cce9c8",
+  "revision": "release-81b0e8ad-f807-4b1f-a9cf-9af96444a85e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -10958,7 +10958,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -10966,7 +10966,7 @@
       ],
       "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "catalogue-images/43b6c8b2dfdeeab0b537ee78a067e503e53829d1.jpg",
-      "frontImage": "catalogue-images/1f1848579c6b8f10894691a46891d972d6220885.jpg",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -11054,7 +11054,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -11062,7 +11062,7 @@
       ],
       "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "catalogue-images/02d0b4f1c739f6b09ec5aaaa2025877706edb955.jpg",
-      "frontImage": "catalogue-images/73fe74c781c4ea55d8184be1a3d0182d5b22ddf2.jpg",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -11078,7 +11078,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -11086,7 +11086,7 @@
       ],
       "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "catalogue-images/0bbb516bc1c069eb5dc1abd9f7c370d8aa4fddf4.jpg",
-      "frontImage": "catalogue-images/96be3648eaf2c814e24770657d6e4c25ce777fea.jpg",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
