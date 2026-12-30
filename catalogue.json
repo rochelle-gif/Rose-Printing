@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-86762f51-a152-4716-8715-8b7e9aa2c383",
+  "revision": "release-b637ca06-10c1-4a13-93bf-043f2322d31a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13566,6 +13566,43 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/a85cd4639267eff7f94f66b562a7dca7740852fe.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-2fce5f44-0cc2-446f-a5e5-01af27ea4370",
+      "name": "Afrikaans Woorde",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans",
+        "Gifts"
+      ],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-8d2e2be4-451b-4507-9c8b-970ecd3ebc00",
+          "name": "Klein Geskenkie Groot Liefde",
+          "sku": "3.17",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/fc9e611d00a1372fbbf43d48c2eeda1910e58150.jpg",
           "images": [],
           "stock": 2,
           "active": true
