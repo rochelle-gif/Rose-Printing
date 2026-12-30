@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f7086747-e477-49ed-b12b-8abfcbf37419",
+  "revision": "release-df2be483-01a0-4cf5-8d30-bccb4a6de6ba",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13493,6 +13493,17 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/9538eb2b81f4741c894561cc124282c8f296d9a6.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-3e893c90-2103-4b15-b935-633a76f5ae20",
+          "name": "Chosen Especially For You",
+          "sku": "3.22",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/ffab72d2520bbdb214c9906066492884c23d58a6.jpg",
           "images": [],
           "stock": 2,
           "active": true
