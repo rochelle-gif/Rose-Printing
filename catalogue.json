@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-33555e00-d075-4cee-a52e-11193f1c9ffe",
+  "revision": "release-385ea250-8586-453d-9e51-6eef01623bf1",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -979,7 +979,7 @@
           "sku": "2.9",
           "color": "",
           "price": 130,
-          "image": "catalogue-images/c5386b1c61a82582708a2372cc81a0c8488987e7.webp",
+          "image": "catalogue-images/4a9ad3b99eab760272fa4aa7012ac84be4c9150b.jpg",
           "images": [],
           "stock": 5,
           "active": true
@@ -990,7 +990,7 @@
           "sku": "2.8",
           "color": "",
           "price": 130,
-          "image": "catalogue-images/f96c5a994d9a7d15859e44c4fa21ad2f212b0826.webp",
+          "image": "catalogue-images/fa480fb10616bb2ffd145e404f851e17e9c288e1.jpg",
           "images": [],
           "stock": 5,
           "active": true
@@ -1001,7 +1001,7 @@
           "sku": "2.7",
           "color": "",
           "price": 130,
-          "image": "catalogue-images/626487dc28608a9cc1899144e0dc0b5341b66b31.webp",
+          "image": "catalogue-images/e8539ce55e91a35af65d2dce57ca6b7b43a6c9c5.jpg",
           "images": [],
           "stock": 5,
           "active": true
@@ -1012,7 +1012,7 @@
           "sku": "2.21",
           "color": "",
           "price": null,
-          "image": "catalogue-images/dfe768f24c8898ec8aa8045ab117b78ed6b94039.webp",
+          "image": "catalogue-images/db7555d38f826d4a63798da11f5b7859254c0bd5.jpg",
           "images": [],
           "stock": 5,
           "active": true
@@ -1023,7 +1023,7 @@
           "sku": "2.23",
           "color": "",
           "price": 120,
-          "image": "catalogue-images/281f168df2cddae5f64233b6166ecdad7194f1bf.webp",
+          "image": "catalogue-images/0bcc2199aa09d790ede5a4bdc9eb06529b5aa83d.jpg",
           "images": [],
           "stock": 5,
           "active": true
@@ -1308,7 +1308,7 @@
         "Book merch"
       ],
       "description": "(L)31cm x (W)10cm x (H)36cm",
-      "image": "catalogue-images/be6be601d2cb622733bd66fe1728599d64c2bb89.webp",
+      "image": "catalogue-images/7558e54ab079a117aff78e8705d516f638fc6506.jpg",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -1332,7 +1332,7 @@
         "Book merch"
       ],
       "description": "(L)31cm x (W)10cm x (H)36cm",
-      "image": "catalogue-images/e613a2f36534523935dd4e1bcb8287676d1de141.webp",
+      "image": "catalogue-images/473f590d4b6b2085a5bf36f5ed479522ec714a76.jpg",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -10946,7 +10946,7 @@
         "Christelik"
       ],
       "description": "(L)31cm x (W)10cm x (H)36cm",
-      "image": "catalogue-images/baa6b68465a5a44baca9f82adbe5c1545f836b46.jpg",
+      "image": "catalogue-images/3674b57c25eeca7dfe209bc2d95be4044c71d7be.jpg",
       "frontImage": "",
       "backImage": "",
       "active": true,
