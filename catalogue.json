@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-724fcbc5-3b06-4bd7-a9ba-d5908a4d6768",
+  "revision": "release-fa9e2620-cb5c-4de5-8b0c-1908db5ad24e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13412,6 +13412,17 @@
           "images": [],
           "stock": 2,
           "active": true
+        },
+        {
+          "id": "v-31d3de77-265e-4a53-abbe-117a538eddf8",
+          "name": "Mushroom & Flower",
+          "sku": "3.26",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/c46cab9facc5e985ab10504ecd89ae7307409099.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
         }
       ]
     },
@@ -13719,6 +13730,42 @@
           "image": "catalogue-images/6b4d4984e3df3c3e361dbdf54dde7d21c8db8cfe.jpg",
           "images": [],
           "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-85c8e103-c070-47f0-9d51-3236572a8742",
+      "name": "Christian With Wording",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian"
+      ],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-37432f3a-3561-49c1-8b25-fab3d7f9c85f",
+          "name": "Hope Love Faith",
+          "sku": "3.28",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/e0a898644e4bfbfd76329ba5475c5849349d61a1.jpg",
+          "images": [],
+          "stock": null,
           "active": true
         }
       ]
