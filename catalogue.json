@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e2ceac20-6f7a-4e04-96ce-7b745d0f9f4d",
+  "revision": "release-ac8eef7c-c90b-4ffa-a036-17de1b7aa357",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1359,15 +1359,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "Book merch"
       ],
-      "description": "31cm x 36cm",
+      "description": "(L)31cm x (W)10cm x (H)36cm",
       "image": "catalogue-images/3315016185ba76f3c0b7e63e160af7129bb5713e.webp",
-      "frontImage": "catalogue-images/c6bc052da311d9b253ca4b22c485d2f27e55b779.webp",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1383,7 +1383,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
@@ -1391,7 +1391,7 @@
       ],
       "description": "31cm x 36cm",
       "image": "catalogue-images/babe18afd63c29fa91015e2dab9d5e1ec97f405f.webp",
-      "frontImage": "catalogue-images/d6b6b06c1417c942853158f8839cc80be2f172d2.webp",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
