@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-19814a6d-42cc-456c-ab35-204567c17f96",
+  "revision": "release-cce1d518-ba1e-4d96-9be2-11dafec5327f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -12163,17 +12163,6 @@
           "id": "v-ddd6fa82-f9d0-4125-953a-76b59842c9a7",
           "name": "Mamma Se Liefde",
           "sku": "5.112",
-          "color": "",
-          "price": 40,
-          "image": "catalogue-images/0fabeb5e7a8a8be331c7132422cdf38a50724a83.jpg",
-          "images": [],
-          "stock": null,
-          "active": true
-        },
-        {
-          "id": "v-4bccea9d-8092-462c-b2c8-eabff9f56414",
-          "name": "Mamma Se Liefde.",
-          "sku": "5.109",
           "color": "",
           "price": 40,
           "image": "catalogue-images/0fabeb5e7a8a8be331c7132422cdf38a50724a83.jpg",
