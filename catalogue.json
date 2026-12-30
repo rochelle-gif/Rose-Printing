@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-aaa21817-cda6-42e3-99e1-c5b37cce08e4",
+  "revision": "release-7a6eec1f-933b-416e-871f-8d4966dfa2ca",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13999,6 +13999,28 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/5bbbf6a6ba4c713960b0cac6fee00b057365bcac.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-e94cd967-7603-41c3-b2fa-2ecc4403a804",
+          "name": "Cane",
+          "sku": "3.48",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/d916b9b9ec0a5588187c0f2ee9dd3b2efd46d537.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-0f52335b-e1a0-4718-9480-b98957b1f199",
+          "name": "Red Tree & Father Christmas",
+          "sku": "3.49",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/92d8d3fe5f77dba3a34c89d4fac1c9c328f1a9b7.jpg",
           "images": [],
           "stock": 2,
           "active": true
