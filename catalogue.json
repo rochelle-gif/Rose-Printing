@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0cb8eb07-667e-4b33-a4c2-f142aa6f085d",
+  "revision": "release-f0c1648e-7937-4949-8c5f-3914b45d2ac1",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13105,7 +13105,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Gifts"
+      ],
       "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "",
       "frontImage": "",
@@ -13139,7 +13141,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "English"
+      ],
       "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "",
       "frontImage": "",
@@ -13173,7 +13177,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Gifts"
+      ],
       "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "",
       "frontImage": "",
