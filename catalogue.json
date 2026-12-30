@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-68d1b1c1-c58e-45b2-a0f3-c72b6fe9801b",
+  "revision": "release-e48cf282-ee2a-42aa-b942-f97e93445d3f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11238,8 +11238,8 @@
       "categories": [
         "Afrikaans"
       ],
-      "description": "10cm x 15cm",
-      "image": "catalogue-images/6c4d8b6881dcc08363d419b61f82f09bb8581ce5.jpg",
+      "description": "(L)10cm x (H)15cm",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -11253,10 +11253,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/6c4d8b6881dcc08363d419b61f82f09bb8581ce5.jpg",
-          "images": [
-            "catalogue-images/264702b68863c0cb09ff63d54bccd0f32dd869c6.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -11266,10 +11264,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/57da759e6714bc7e9393bab5b99d1e878253a8de.jpg",
-          "images": [
-            "catalogue-images/f44420015201fac2db4d5c0e042098e38dd0ef47.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -11279,10 +11275,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/ab46ed3dcc692d7e166b63df0a23c9c40afd7d39.jpg",
-          "images": [
-            "catalogue-images/e3b35094ddf13b8e398ac3818eb2878438930deb.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -11292,10 +11286,8 @@
           "color": "",
           "price": null,
           "image": "catalogue-images/e1e49409afd18ce320ca4a54b96a7ffed7210efd.jpg",
-          "images": [
-            "catalogue-images/c54ce2e514a79e30577eaadb7b19f8f0f7de3f12.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
@@ -11384,8 +11376,8 @@
       "categories": [
         "Afrikaans"
       ],
-      "description": "10cm x 15cm",
-      "image": "catalogue-images/54dd62e0968cdf399526961bb8f14983ae6f09fd.jpg",
+      "description": "(L)10cm x (H)15cm",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -11398,11 +11390,11 @@
           "sku": "5.49",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/54dd62e0968cdf399526961bb8f14983ae6f09fd.jpg",
+          "image": "catalogue-images/1c36b3a61045f662ab7d86bc76922f26b3bffd0e.jpg",
           "images": [
-            "catalogue-images/1c36b3a61045f662ab7d86bc76922f26b3bffd0e.jpg"
+            "catalogue-images/54dd62e0968cdf399526961bb8f14983ae6f09fd.jpg"
           ],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -11411,11 +11403,9 @@
           "sku": "5.50",
           "color": "",
           "price": 40,
-          "image": "catalogue-images/2aff26c67ba13df63006585ee0bb8be8c4192d56.jpg",
-          "images": [
-            "catalogue-images/a8ce928146df58e79ea488e2f286ea46157bf3dd.jpg"
-          ],
-          "stock": null,
+          "image": "catalogue-images/a8ce928146df58e79ea488e2f286ea46157bf3dd.jpg",
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -11425,10 +11415,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/2b3c819fe0ac6f932cbd07d4b773ebef05e44fd2.jpg",
-          "images": [
-            "catalogue-images/8c50b9175bc66eef181a417b820a24d2a215508d.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -11438,10 +11426,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/cec3b9c09531becfb635add9c2ef46c9f6700d32.jpg",
-          "images": [
-            "catalogue-images/b4dd983f3801342d3da29de39d8f45221b0635ce.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
