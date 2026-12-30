@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b5ce09ab-2155-4413-9e62-32ab549e170f",
+  "revision": "release-a29d0a1e-266e-421b-b7f9-b30d7a6692d3",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14508,6 +14508,20 @@
           "stock": 2,
           "colours": [
             "Peach"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-3486efc9-5d47-4f4a-93a3-f7a823116397",
+          "name": "Flower Purple & White",
+          "sku": "4",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/ab5e008082956bf6d34f5a77857d2a716b419174.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Purple"
           ],
           "active": true
         }
