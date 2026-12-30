@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1bb548d5-4618-4d08-bb52-453568d2e84e",
+  "revision": "release-94b27a21-74d3-4bba-8ea2-dafa8ee53695",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -12226,7 +12226,7 @@
       "categories": [
         "Afrikaans"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/e44efc0a764d14abcd5463e8a264c15c93d39e63.jpg",
       "frontImage": "",
       "backImage": "",
@@ -12241,9 +12241,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/57ce0aecc49ec2b28ee32e7a9c85071c53683c80.jpg",
-          "images": [
-            "catalogue-images/48818cda2198a505abf9d25cd2514fcbb36452fb.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12254,9 +12252,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/e44efc0a764d14abcd5463e8a264c15c93d39e63.jpg",
-          "images": [
-            "catalogue-images/0dafe6ed4802c55da7b1242bdeac605a478dadbc.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12267,9 +12263,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/ff2d82c564ecdeab0cbcf3786ae0f41619e66922.jpg",
-          "images": [
-            "catalogue-images/ca7935d5b2d56c8e4e83b5595c1e3bf1e96ccd15.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12280,9 +12274,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/88eacd87bbc0d922c28da7302ce006eaa949f09d.jpg",
-          "images": [
-            "catalogue-images/a435b59716126117daa866dd6d233ef0ec50a3a9.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12293,9 +12285,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/469124d877d3b8c2f24a1a86ef765b848ce1dee1.jpg",
-          "images": [
-            "catalogue-images/9589439929ab287cdaf3bf28e92e0f362a1b5a7b.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12306,9 +12296,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/971faee60eeb888262cc755881ff90919a6a6d31.jpg",
-          "images": [
-            "catalogue-images/21813fad124a34c866b7afd04e965dfbf604721e.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         }
