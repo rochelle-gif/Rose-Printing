@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fc3afd03-8015-4730-aae8-38f499b8c31d",
+  "revision": "release-f7086747-e477-49ed-b12b-8abfcbf37419",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13487,17 +13487,6 @@
       "variantLabel": "Designs",
       "variants": [
         {
-          "id": "v-2274f4f6-a855-4c49-ac76-5d618a849eda",
-          "name": "Vroue Se Glans",
-          "sku": "3.14",
-          "color": "",
-          "price": 90,
-          "image": "catalogue-images/6b3ce859069772aa1c0f7e1d8f32e8c5d2c1960a.jpg",
-          "images": [],
-          "stock": 2,
-          "active": true
-        },
-        {
           "id": "v-4dcb305e-03c6-4b1c-9d3b-9ed98c2daf0b",
           "name": "You Deserve Something Lovely",
           "sku": "3.21",
@@ -13636,6 +13625,17 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/fc9e611d00a1372fbbf43d48c2eeda1910e58150.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-1c136612-588c-474a-8b6d-f522c360501c",
+          "name": "Vroue Se Glans",
+          "sku": "3.14",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/6b3ce859069772aa1c0f7e1d8f32e8c5d2c1960a.jpg",
           "images": [],
           "stock": 2,
           "active": true
