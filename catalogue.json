@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-aa8c625f-0271-4203-95f9-32df45154b03",
+  "revision": "release-764a002e-200d-4ba5-9c51-13caa58ffa9b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1875,15 +1875,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "drawstring-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "Kersfees"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/5255f0b3aadbf17896c5653794addd3cd84f9649.webp",
-      "frontImage": "catalogue-images/3e34e834659a2e0d7ced85206900001f843e41f2.webp",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -1899,15 +1899,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "drawstring-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "Kersfees"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/3269eba474638948060d7f073703f2b61a2d0b9b.webp",
-      "frontImage": "catalogue-images/47fe91baa2280d60202e4988c4911b2108fae42a.webp",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -2123,15 +2123,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "drawstring-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "Kersfees"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/3c8d751549a35d99a07287e081a684cec0f3c576.webp",
-      "frontImage": "catalogue-images/31a0dd808135b8126577cde291bf6726d4d2ec94.webp",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -2153,8 +2153,8 @@
       "categories": [
         "Kersfees"
       ],
-      "description": "10cm x 15cm",
-      "image": "catalogue-images/b977562e7d24cc16fad22bf118aa582a47e928e4.webp",
+      "description": "(L)10cm x (H)15cm",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -2171,7 +2171,7 @@
           "images": [
             "catalogue-images/ab4a75de90d53f5aec98dbcbc416b7eb87d1092c.webp"
           ],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -2184,7 +2184,7 @@
           "images": [
             "catalogue-images/6a8dc25b50819d3f35ab2d49b2bc1a222d99b9fe.webp"
           ],
-          "stock": null,
+          "stock": 5,
           "active": true
         }
       ]
@@ -11483,15 +11483,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "drawstring-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "English"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/00f97104c1739905dcc7adac3acb63758f8d4b0e.jpg",
-      "frontImage": "catalogue-images/2ceb52d5dfbf5a9f8adfcb5dd93cabe26252b97e.jpg",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
