@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-65b5f044-97d9-47c4-82b4-8f612431c7df",
+  "revision": "release-617de8be-1f8b-4560-acd7-f81faef38c02",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -12019,7 +12019,7 @@
       "categories": [
         "Afrikaans"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/ecb4643eac34b326c6883c9ba2722f5a1b6a1832.jpg",
       "frontImage": "",
       "backImage": "",
@@ -12034,9 +12034,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/ecb4643eac34b326c6883c9ba2722f5a1b6a1832.jpg",
-          "images": [
-            "catalogue-images/b7fd6d9f3c40e956d8e89cbb1859630f19babe91.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12047,9 +12045,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/797ed0ec1b44f36f816fc11146d9bd8ee334858d.jpg",
-          "images": [
-            "catalogue-images/0b2a89fbea3c32166edd9cf078da460ffff22b57.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12060,9 +12056,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/a94cd80b8b401a541e77b39624dd4c3a3ec38fae.jpg",
-          "images": [
-            "catalogue-images/ea6868ad50d49f250c3fb623cbe3dc1c7fdf7834.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12073,9 +12067,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/6b625db0359f0ff169bd5a1579efec2fe27fd3ea.jpg",
-          "images": [
-            "catalogue-images/df04368f2e7c313bea5c92a7cbd553201d07123d.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12086,9 +12078,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/a6f94404c8db8c65bc9c495bce4cb23f6ae4ba10.jpg",
-          "images": [
-            "catalogue-images/4eddfcce4dcd73a05120b1b3213923b2df66751c.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12099,9 +12089,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/cb905705b4b286d82e2ff0278c58b17882fc3fe6.jpg",
-          "images": [
-            "catalogue-images/2f3f2ab608d91d1a14f719b52b9fe3a5f6b4f561.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12112,9 +12100,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/de876a4200079918626df935a07b232e253a2585.jpg",
-          "images": [
-            "catalogue-images/f073828f208d37d181005f9178d9f455d240b29b.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12125,9 +12111,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/d0fdd11f3b7f5246fecc5ac7b69d438369112006.jpg",
-          "images": [
-            "catalogue-images/f95d2ae092208b26a406f4fa9673ff50714556a6.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12138,9 +12122,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/12c329ce149c2673cacf034864b2df91bed0f17b.jpg",
-          "images": [
-            "catalogue-images/e321340a841c4f4451510fa08790c4445eca71b1.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12151,9 +12133,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/fbd31160b14e65da6e7c963e59379007768df4e6.jpg",
-          "images": [
-            "catalogue-images/44673f1ddb24da06e5a346048ede141f2014d66d.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12164,9 +12144,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/f871b8db4ba222c23d7d2941b8039cc4b6172182.jpg",
-          "images": [
-            "catalogue-images/ac65767319a77acd3930d33e63950a0113327780.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12177,9 +12155,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/a1039d093341566c290269ac9c8520141c3a1bd7.jpg",
-          "images": [
-            "catalogue-images/7868f340707bf78b330d46efb13b23270903724f.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12190,9 +12166,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/0fabeb5e7a8a8be331c7132422cdf38a50724a83.jpg",
-          "images": [
-            "catalogue-images/59ee7ff68aa9fa7168d5fd2ff078c0f372425d30.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         },
@@ -12203,9 +12177,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/0fabeb5e7a8a8be331c7132422cdf38a50724a83.jpg",
-          "images": [
-            "catalogue-images/59ee7ff68aa9fa7168d5fd2ff078c0f372425d30.jpg"
-          ],
+          "images": [],
           "stock": null,
           "active": true
         }
