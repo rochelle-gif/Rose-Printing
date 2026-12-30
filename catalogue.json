@@ -440,7 +440,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ef6b0a30-2ebe-4b20-a610-546ba634ccaa",
+  "revision": "release-04e5b59a-b50f-4a21-b6a2-3f2f087a744b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14168,7 +14168,7 @@
       "subcategoryId": "nail-nail-care-removers",
       "printType": "",
       "stock": 2,
-      "pin": 1,
+      "pin": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
@@ -14191,7 +14191,7 @@
       "subcategoryId": "nail-nail-care-removers",
       "printType": "",
       "stock": 2,
-      "pin": 2,
+      "pin": 1,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
