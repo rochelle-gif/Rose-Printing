@@ -440,7 +440,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-cd71191d-5633-401a-86c2-8ab3665c4ff8",
+  "revision": "release-3674c8f2-60ce-4516-96f5-fd9f46569827",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14321,12 +14321,12 @@
       "id": "p-421585b4-074c-427b-a719-b949cbe2fa26",
       "name": "Long Stiletto",
       "sku": "",
-      "price": 2,
+      "price": 120,
       "department": "nailproduct",
       "collectionId": "nail-products",
       "subcategoryId": "nail-tips",
       "printType": "",
-      "stock": 120,
+      "stock": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
