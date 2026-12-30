@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-37977bb6-feaa-4a8b-bfb5-a42e98f74e24",
+  "revision": "release-db058c87-44fe-48d4-b223-ddc4474a927f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13150,7 +13150,7 @@
       "backImage": "",
       "active": true,
       "demo": false,
-      "variantLabel": "Colour",
+      "variantLabel": "Designs",
       "variants": [
         {
           "id": "v-fed4b5df-7439-4857-b5ce-173317e561fb",
@@ -13269,7 +13269,7 @@
       "backImage": "",
       "active": true,
       "demo": false,
-      "variantLabel": "Colour",
+      "variantLabel": "Designs",
       "variants": [
         {
           "id": "v-77c6431c-9c16-43e3-a563-62f6d622672e",
