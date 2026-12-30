@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b9570ed3-4482-4cbd-a802-1841513db134",
+  "revision": "release-8a95f76f-f884-43aa-91ed-2cf6364e8162",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -12183,7 +12183,7 @@
           "price": 40,
           "image": "catalogue-images/e44efc0a764d14abcd5463e8a264c15c93d39e63.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -12194,7 +12194,7 @@
           "price": 40,
           "image": "catalogue-images/57ce0aecc49ec2b28ee32e7a9c85071c53683c80.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -12205,7 +12205,7 @@
           "price": 40,
           "image": "catalogue-images/ff2d82c564ecdeab0cbcf3786ae0f41619e66922.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -12216,7 +12216,7 @@
           "price": 40,
           "image": "catalogue-images/88eacd87bbc0d922c28da7302ce006eaa949f09d.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -12227,7 +12227,7 @@
           "price": 40,
           "image": "catalogue-images/469124d877d3b8c2f24a1a86ef765b848ce1dee1.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -12238,7 +12238,7 @@
           "price": 40,
           "image": "catalogue-images/971faee60eeb888262cc755881ff90919a6a6d31.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         }
       ]
