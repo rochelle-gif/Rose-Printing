@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d8d66c06-decf-46cb-98ad-43f486822733",
+  "revision": "release-47218340-afae-4ab3-a654-3737a7cb6394",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2956,7 +2956,7 @@
         "Afrikaans"
       ],
       "description": "10cm x 15cm",
-      "image": "catalogue-images/c557a935f105a019b6a8c834a9f2e7290f24d940.webp",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -2970,10 +2970,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/89b9b84da1eaf4828101f0d0400b80156821a0c7.jpg",
-          "images": [
-            "catalogue-images/9c0d2eae6f5c18a7bc69daf1b6f3823747642265.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2983,10 +2981,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/046c1df25a3a106786a7596533ff902b5ebbaa73.jpg",
-          "images": [
-            "catalogue-images/e471a332947fb8116fadb7ae5f04000adf8e3c04.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2996,10 +2992,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/0149c9a831003e214d4beaf228084842026b2759.jpg",
-          "images": [
-            "catalogue-images/a6754997dc57a0f0decb449986fccfd69e22ddcf.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -3009,10 +3003,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/42d03c101aa7f535f0e16a57592db90106561edc.jpg",
-          "images": [
-            "catalogue-images/11c10c874b7b4d62645474d6554447e9a94568e8.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -3022,10 +3014,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/d02ca0fec828bf0ec0a5b48cb804a69a2512a59a.jpg",
-          "images": [
-            "catalogue-images/b7ef82af7b2a581950aecb3f1308d89875d46de9.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -3035,10 +3025,8 @@
           "color": "",
           "price": null,
           "image": "catalogue-images/ea78a653963e60e3f809305744a76f6f15e5ce21.jpg",
-          "images": [
-            "catalogue-images/67ec68c4b61110be6427bbdc2e55a1270e6bf1e9.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
@@ -11441,15 +11429,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "drawstring-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "English"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/e659361e37a4b0636d66eb0d17210a478dae31ed.jpg",
-      "frontImage": "catalogue-images/469e5c9de8a51d47692dccb89a33a4b9ead81f63.jpg",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
