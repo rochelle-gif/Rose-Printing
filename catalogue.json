@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b6d85ff5-3529-4026-9d62-0ea3ed4da60b",
+  "revision": "release-bd87b616-c0d7-450a-a771-8635f8e50173",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13401,17 +13401,6 @@
           "images": [],
           "stock": 2,
           "active": true
-        },
-        {
-          "id": "v-7307f2bf-4b33-4a54-8438-c0ec6f37a5c9",
-          "name": "Flower & Sea Shells",
-          "sku": "3.13",
-          "color": "",
-          "price": 90,
-          "image": "catalogue-images/cd155e53c3861c1995bf280882e3a331b0504d27.jpg",
-          "images": [],
-          "stock": 2,
-          "active": true
         }
       ]
     },
@@ -13493,6 +13482,53 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/6b3ce859069772aa1c0f7e1d8f32e8c5d2c1960a.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-775e0a86-3c1b-4818-9d2f-7a4dc2da075a",
+      "name": "Ocean",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-84ecba3b-1d14-4a72-bb1c-b1978e5d3021",
+          "name": "Sea Shells",
+          "sku": "3.15",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/bcd477d1bd0da83d206ba4d573ce48d8f7f6bd79.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-3d625e40-2652-408a-8a1b-90bd6e6c51c5",
+          "name": "Sea Shells & Bottle",
+          "sku": "3.13",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/cd155e53c3861c1995bf280882e3a331b0504d27.jpg",
           "images": [],
           "stock": 2,
           "active": true
