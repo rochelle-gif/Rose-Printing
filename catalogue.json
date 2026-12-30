@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-3dfaed33-28e1-4846-b505-7c2ba211d86a",
+  "revision": "release-fc3afd03-8015-4730-aae8-38f499b8c31d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13401,6 +13401,17 @@
           "images": [],
           "stock": 2,
           "active": true
+        },
+        {
+          "id": "v-62cb9f2f-47e5-41e8-81e3-632dd1821f95",
+          "name": "Bird & Flower",
+          "sku": "3.20",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/906610b731cafeb27069a26c777d708fc35624f0.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
         }
       ]
     },
@@ -13482,6 +13493,17 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/6b3ce859069772aa1c0f7e1d8f32e8c5d2c1960a.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-4dcb305e-03c6-4b1c-9d3b-9ed98c2daf0b",
+          "name": "You Deserve Something Lovely",
+          "sku": "3.21",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/9538eb2b81f4741c894561cc124282c8f296d9a6.jpg",
           "images": [],
           "stock": 2,
           "active": true
