@@ -3412,6 +3412,15 @@ function splitCups(raw){
  const id='glass-can-cups',subs=Array.isArray(cups.subcategories)?cups.subcategories:[],has=subs.some(s=>s.id===id);
  return {...raw,collections:raw.collections.map(c=>c!==cups?c:{...c,name:c.name==='Glass Can Cups'?'Glass Can Cups & Accessories':c.name,subcategories:has?subs:[{id,name:'Glass Can Cups',image:'demo:0',active:true},...subs]}),products:raw.products.map(p=>p?.collectionId===id&&!p.subcategoryId?{...p,subcategoryId:id}:p),...(Array.isArray(raw.descriptions)?{descriptions:raw.descriptions.map(d=>d?.link===id?{...d,link:id+'/'+id}:d)}:{})};
 }
+// Colours added in the admin. Only Rose Printing uses them, Nail It keeps its own fixed list.
+const allColours=c=>[...STICKER_COLOURS,...(c?.colours||[]).map(x=>[x.name,x.look])];
+function cleanColours(list){
+ const used=new Set([...STICKER_COLOURS.map(c=>c[0]),CHARACTERS].map(n=>n.toLowerCase()));
+ return (Array.isArray(list)?list:[]).slice(0,100).flatMap(c=>{
+  const name=typeof c?.name==='string'?c.name.replace(/\s+/g,' ').trim().slice(0,40):'',look=normalizeHex(c?.look);
+  if(!name||!look||used.has(name.toLowerCase()))return [];used.add(name.toLowerCase());return [{name,look}];
+ });
+}
 function normalizeCatalog(raw){
  raw=splitCups(raw);
  if(!raw||!Array.isArray(raw.categories)||!Array.isArray(raw.products))throw Error('Catalogue must contain categories and products.');
@@ -3431,6 +3440,7 @@ function normalizeCatalog(raw){
   if(nails&&!nails.subcategories.some(x=>x.id==='nail-patting-gel'||x.name.toLowerCase()==='patting gel & accessories'))nails.subcategories.splice(nails.subcategories.findIndex(x=>x.id==='nail-uv-gels')+1,0,{id:'nail-patting-gel',name:'Patting Gel & Accessories',image:'demo:sub-nail-patting-gel',active:true});
  }
  if(!(raw.updates>=2)){const cups=collections.find(c=>c.id==='glass-can-cups');if(cups&&!cups.subcategories.some(isExtra))cups.subcategories.push({id:'cup-accessories',name:'Accessories',image:'demo:sub-cup-accessories',active:true})}
+ const colours=cleanColours(raw.colours),colourNames=new Set(allColours({colours}).map(c=>c[0]));
  const ids=new Set();
  const products=raw.products.map(p=>{
   if(!p||!safeId(p.id)||ids.has(p.id)||typeof p.name!=='string'||!p.name.trim()||!Object.hasOwn(DEPT,p.department)||!validPrice(p.price))throw Error('Invalid product ID, name, collection or price.');
@@ -3441,13 +3451,13 @@ function normalizeCatalog(raw){
    const n=v.name.trim(),lk=n.toLowerCase(),color=normalizeHex(v.color);
    if(variantNames.has(lk)||color===null||v.price!==null&&v.price!==undefined&&!validPrice(v.price))throw Error('Invalid or duplicate variation on '+p.name+'.');
    variantIds.add(v.id);variantNames.add(lk);
-   return {id:v.id,name:n,sku:typeof v.sku==='string'?v.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',color,price:v.price==null?null:roundPrice(v.price),image:validImage(v.image)?v.image:'',images:(Array.isArray(v.images)?v.images:[]).filter(validImage).slice(0,5),stock:cleanStock(v.stock),active:v.active!==false};
+   return {id:v.id,name:n,sku:typeof v.sku==='string'?v.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',color,price:v.price==null?null:roundPrice(v.price),image:validImage(v.image)?v.image:'',images:(Array.isArray(v.images)?v.images:[]).filter(validImage).slice(0,5),stock:cleanStock(v.stock),...(p.department==='printing'&&Array.isArray(v.colours)?{colours:[...new Set(v.colours.filter(c=>colourNames.has(c)))]}:{}),active:v.active!==false};
   });
   const collectionId=defaultCollectionFor(p,collections),collection=collections.find(c=>c.id===collectionId),subcategoryId=defaultSubcategoryFor(p,collection);
-  return {id:p.id,name:p.name.trim().slice(0,120),sku:typeof p.sku==='string'?p.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',price:roundPrice(p.price),department:p.department,collectionId,subcategoryId,printType:printTypeFor(p,collectionId,subcategoryId,raw.updates>=1),...((COLOUR_SUBS[p.subcategoryId]||p.department==='printing')&&STICKER_COLOURS.some(c=>c[0]===p.stickerColour)?{stickerColour:p.stickerColour}:{}),...(p.subcategoryId===STICKERS&&p.character===true?{character:true}:{}),stock:p.soldOut===true&&cleanStock(p.stock)===null&&!p.variants?.length?0:cleanStock(p.stock),...(Number.isInteger(p.pin)&&p.pin>0?{pin:p.pin}:{}),launchingSoon:p.launchingSoon===true,promotion:p.department==='printing'&&p.promotion===true,categories:[...new Set((Array.isArray(p.categories)?p.categories:[]).filter(c=>categories.includes(c)))],description:typeof p.description==='string'?p.description.slice(0,2000):'',image:validImage(p.image)?p.image:'',frontImage:validImage(p.frontImage)?p.frontImage:'',backImage:validImage(p.backImage)?p.backImage:'',active:p.active!==false,demo:p.demo===true,variantLabel:!isPressOnSize(p.department,p.variantLabel)&&typeof p.variantLabel==='string'&&p.variantLabel.trim()?p.variantLabel.trim().slice(0,60):'Colour',variants};
+  return {id:p.id,name:p.name.trim().slice(0,120),sku:typeof p.sku==='string'?p.sku.replace(/[\r\n]/g,' ').trim().slice(0,100):'',price:roundPrice(p.price),department:p.department,collectionId,subcategoryId,printType:printTypeFor(p,collectionId,subcategoryId,raw.updates>=1),...((p.department==='printing'?colourNames.has(p.stickerColour):COLOUR_SUBS[p.subcategoryId]&&STICKER_COLOURS.some(c=>c[0]===p.stickerColour))?{stickerColour:p.stickerColour}:{}),...(p.subcategoryId===STICKERS&&p.character===true?{character:true}:{}),stock:p.soldOut===true&&cleanStock(p.stock)===null&&!p.variants?.length?0:cleanStock(p.stock),...(Number.isInteger(p.pin)&&p.pin>0?{pin:p.pin}:{}),launchingSoon:p.launchingSoon===true,promotion:p.department==='printing'&&p.promotion===true,categories:[...new Set((Array.isArray(p.categories)?p.categories:[]).filter(c=>categories.includes(c)))],description:typeof p.description==='string'?p.description.slice(0,2000):'',image:validImage(p.image)?p.image:'',frontImage:validImage(p.frontImage)?p.frontImage:'',backImage:validImage(p.backImage)?p.backImage:'',active:p.active!==false,demo:p.demo===true,variantLabel:!isPressOnSize(p.department,p.variantLabel)&&typeof p.variantLabel==='string'&&p.variantLabel.trim()?p.variantLabel.trim().slice(0,60):'Colour',variants};
  });
  const setPrices=Object.fromEntries((Array.isArray(raw.descriptions)?raw.descriptions:[]).filter(d=>d&&typeof d.link==='string'&&validPrice(d.price)&&d.price>0).map(d=>[d.link,roundPrice(d.price)]));
- return {version:7,setPrices,collections,promotionImage:validImage(raw.promotionImage)&&!raw.promotionImage.startsWith('demo:')?raw.promotionImage:'',revision:typeof raw.revision==='string'?raw.revision:'legacy',categories,printTypes:[...new Set([...(Array.isArray(raw.printTypes)?raw.printTypes.map(cleanPrintType):PRINT_TYPES),...products.map(p=>p.printType)])].filter(Boolean),updates:3,pausedFilters:categories.filter(c=>Array.isArray(raw.pausedFilters)&&raw.pausedFilters.includes(c)),products,siteContent:normalizeSiteContent(raw.siteContent)};
+ return {version:7,setPrices,colours,collections,promotionImage:validImage(raw.promotionImage)&&!raw.promotionImage.startsWith('demo:')?raw.promotionImage:'',revision:typeof raw.revision==='string'?raw.revision:'legacy',categories,printTypes:[...new Set([...(Array.isArray(raw.printTypes)?raw.printTypes.map(cleanPrintType):PRINT_TYPES),...products.map(p=>p.printType)])].filter(Boolean),updates:3,pausedFilters:categories.filter(c=>Array.isArray(raw.pausedFilters)&&raw.pausedFilters.includes(c)),products,siteContent:normalizeSiteContent(raw.siteContent)};
 }
 let catalogueOnline=location.protocol==='file:';
 let published=normalizeCatalog(JSON.parse($('embeddedCatalog').textContent));
@@ -3638,7 +3648,7 @@ const aToZ=(a,b)=>a.localeCompare(b,'en',{numeric:true,sensitivity:'base'});
 const nameKey=p=>p.name.replace(/^[^\p{L}\p{N}]+/u,''),byName=(a,b)=>aToZ(nameKey(a),nameKey(b));
 function visibleProducts(){
  const term=search.toLowerCase();
- const items=activeProducts().filter(p=>categoryMatch(p)&&(!selectedAudience||p.categories.includes(selectedAudience))&&(!themes.size||p.categories.some(c=>themes.has(c)))&&(page!=='printing'||!stickerColour||p.stickerColour===stickerColour)&&(!term||[p.name,p.description,p.printType,DEPT[p.department],collectionFor(p)?.name,subcategoryFor(p)?.name,...p.categories,...p.variants.map(v=>v.name)].join(' ').toLowerCase().includes(term)));
+ const items=activeProducts().filter(p=>categoryMatch(p)&&(!selectedAudience||p.categories.includes(selectedAudience))&&(!themes.size||p.categories.some(c=>themes.has(c)))&&(page!=='printing'||!stickerColour||p.stickerColour===stickerColour||!!colourVariant(p))&&(!term||[p.name,p.description,p.printType,DEPT[p.department],collectionFor(p)?.name,subcategoryFor(p)?.name,...p.categories,...p.variants.map(v=>v.name)].join(' ').toLowerCase().includes(term)));
  items.sort(byName);
  if(sorting==='low')items.sort((a,b)=>priceRange(a).min-priceRange(b).min);if(sorting==='high')items.sort((a,b)=>priceRange(b).min-priceRange(a).min);
  return items;
@@ -3683,7 +3693,7 @@ function updateCollectionView(){
  $('shopCollectionTitle').textContent=page==='nail-it'?'Shop Nail It':'Shop Rose Printing';$('shopCollectionSubtitle').textContent='Choose a product collection to discover your favourites.';
 }
 const TICK='<span class="tick" aria-hidden="true"><svg width="12" height="9" viewBox="0 0 12 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 4.5l3 3 6-6"/></svg></span>';
-const colourLook=n=>'<span class="look" style="background:'+(n===CHARACTERS?'linear-gradient(135deg,#ffd3e2,#c9d9ff)':STICKER_COLOURS.find(c=>c[0]===n)?.[1]||'#fff')+'"></span>';
+const colourLook=n=>'<span class="look" style="background:'+(n===CHARACTERS?'linear-gradient(135deg,#ffd3e2,#c9d9ff)':allColours(source()).find(c=>c[0]===n)?.[1]||'#fff')+'"></span>';
 const dropOption=(data,value,on,label,look='')=>'<button type="button" class="drop-opt" '+data+'="'+esc(value)+'" aria-pressed="'+on+'">'+TICK+look+'<span>'+esc(label)+'</span></button>';
 const showDrop=(name,on,wide)=>{$(name+'Drop').classList.toggle('hide',!on);$(name+'Menu').classList.toggle('is-wide',wide);if(!on&&openDrop()===$(name+'Drop'))openMenu('')};
 // Nail It: every colour, on stickers and charms. Rose Printing: only colours chosen for products in this list.
@@ -3692,7 +3702,7 @@ function renderStickerColours(){
  if(page==='nail-it'?!stickerPage()||stickerSub!==place:!isShopPage(page))stickerColour='';stickerSub=place;
  let names=[];
  if(page==='nail-it'){if(stickerPage())names=[...STICKER_COLOURS.map(c=>c[0]),...(selectedSubcategory===STICKERS?[CHARACTERS]:[])]}
- else{const used=new Set(activeProducts().filter(categoryMatch).map(p=>p.stickerColour));names=STICKER_COLOURS.map(c=>c[0]).filter(n=>used.has(n));if(!names.includes(stickerColour))stickerColour=''}
+ else{const used=new Set(activeProducts().filter(categoryMatch).flatMap(p=>[p.stickerColour,...activeVariants(p).flatMap(v=>v.colours||[])]));names=allColours(source()).map(c=>c[0]).filter(n=>used.has(n));if(!names.includes(stickerColour))stickerColour=''}
  showDrop('colour',names.length>0,names.length>7);
  $('stickerColours').innerHTML=names.map(n=>dropOption('data-sticker',n,n===stickerColour,n,colourLook(n))).join('');
 }
@@ -3705,10 +3715,16 @@ function renderSubcategoryFilters(){
  if(baby){const opts=source().categories.filter(x=>['girl','boy'].includes(x.toLowerCase())&&!source().pausedFilters.includes(x)).sort(aToZ);if(selectedAudience&&!opts.includes(selectedAudience))selectedAudience='';aud.innerHTML=opts.length?'<div class="drop-list">'+opts.map(x=>dropOption('data-audience',x,x===selectedAudience,x)).join('')+'</div>':''}
  else aud.innerHTML='';
 }
+// Rose Printing: the variation in the colour the shopper chose, one that is in stock if there is one.
+function colourVariant(p){
+ if(page!=='printing'||!stickerColour)return null;
+ const match=activeVariants(p).filter(v=>v.colours?.includes(stickerColour));
+ return match.find(v=>stockOf(p,v)!==0)||match[0]||null;
+}
 function listingCard(p){
-  const vs=activeVariants(p),has=p.variants.length>0,on=vs.length===1?vs[0]:null;
-  const action=p.launchingSoon?'<button class="add" disabled>Launching soon</button>':!canBuy(p)?'<button class="add" disabled>Out of stock</button>':'<button class="add" data-add="'+esc(p.id)+'">'+(has?'Choose '+esc(p.variantLabel):'+ Add to bag')+'</button>';
-  return '<article class="product" id="product-'+esc(p.id)+'"><button class="product-image-btn" data-detail="'+esc(p.id)+'" aria-label="View '+esc(p.name)+'">'+photo(p,on)+(p.demo?'<span class="image-caption">Sample</span>':!p.image&&!firstVariantImage(p)&&collectionFor(p)?.image?'<span class="image-caption">Illustration</span>':'')+'</button><div class="product-content"><div class="listing-meta"><div class="dept">'+esc(cardKind(p))+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div>'+'<div class="type-room">'+(p.printType?'<span class="print-type">'+esc(p.printType)+'</span>':'')+'</div></div><button class="product-name" data-detail="'+esc(p.id)+'"><span>'+esc(p.name)+'</span></button><p class="product-description">'+esc(p.description||'')+'</p>'+'<div class="options-available">'+(vs.length?vs.length+' '+esc(optionLabel(p.variantLabel,vs.length))+' available':'')+'</div>'+(stockLine(productStock(p))||'<div class="stock-line"></div>')+'<div class="product-bottom"><span class="price">'+priceLabel(p)+'</span>'+action+'</div></div></article>';
+  const vs=activeVariants(p),has=p.variants.length>0,match=colourVariant(p),on=match||(vs.length===1?vs[0]:null),pre=match?' data-preselect="'+esc(match.id)+'"':'';
+  const action=p.launchingSoon?'<button class="add" disabled>Launching soon</button>':!canBuy(p)?'<button class="add" disabled>Out of stock</button>':'<button class="add" data-add="'+esc(p.id)+'"'+pre+'>'+(has?'Choose '+esc(p.variantLabel):'+ Add to bag')+'</button>';
+  return '<article class="product" id="product-'+esc(p.id)+'"><button class="product-image-btn" data-detail="'+esc(p.id)+'"'+pre+' aria-label="View '+esc(p.name)+'">'+photo(p,on)+(p.demo?'<span class="image-caption">Sample</span>':!p.image&&!firstVariantImage(p)&&collectionFor(p)?.image?'<span class="image-caption">Illustration</span>':'')+'</button><div class="product-content"><div class="listing-meta"><div class="dept">'+esc(cardKind(p))+(p.promotion?'<span class="promotion-tag">Promotion</span>':'')+'</div>'+'<div class="type-room">'+(p.printType?'<span class="print-type">'+esc(p.printType)+'</span>':'')+'</div></div><button class="product-name" data-detail="'+esc(p.id)+'"'+pre+'><span>'+esc(p.name)+'</span></button><p class="product-description">'+esc(p.description||'')+'</p>'+'<div class="options-available">'+(vs.length?vs.length+' '+esc(optionLabel(p.variantLabel,vs.length))+' available':'')+'</div>'+(stockLine(productStock(p))||'<div class="stock-line"></div>')+'<div class="product-bottom"><span class="price">'+priceLabel(p)+'</span>'+action+'</div></div></article>';
 }
 const cardKind=p=>singular(subcategoryFor(p)?.name||collectionFor(p)?.name||DEPT[p.department]);
 /* Products are shown 12 to a page, with the page selector underneath. */
@@ -3985,7 +4001,7 @@ $('bagButton').onclick=()=>{askCheckout();renderCart();openDialog('cartDialog')}
 document.querySelectorAll('input[name=delivery]').forEach(i=>i.addEventListener('change',()=>{delivery=i.value;renderCart()}));
 document.addEventListener('click',e=>{
  const d=e.target.closest('[data-detail]');if(d)openProduct(d.dataset.detail,d.dataset.preselect||'');
- const a=e.target.closest('[data-add]');if(a){const p=productById(a.dataset.add);if(p?.variants.length)openProduct(p.id);else addProduct(a.dataset.add)}
+ const a=e.target.closest('[data-add]');if(a){const p=productById(a.dataset.add);if(p?.variants.length)openProduct(p.id,a.dataset.preselect||'');else addProduct(a.dataset.add)}
  const arrow=e.target.closest('[data-photo-step]');if(arrow){stepProductPhoto(Number(arrow.dataset.photoStep));return}
  const thumb=e.target.closest('[data-product-photo]');if(thumb){selectProductPhoto(thumb.dataset.productPhoto);return}
  const c=e.target.closest('[data-choose]');if(c&&selectedDetail){const p=productById(selectedDetail);if(p)toggleProductVariant(p,c.dataset.choose)}
