@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-80c456eb-ae73-464e-b88a-7fc89f14ea8f",
+  "revision": "release-741e3fcb-e592-4e5e-b3a0-8b44a78e5fab",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13303,6 +13303,43 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/4d10fffdec9322a5fdd5314be3fe44a6d0cba960.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-be93e268-a9b9-4674-9a59-916f854fede1",
+      "name": "Christian",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christelik",
+        "Christian"
+      ],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-3eae69cb-9c7b-48ba-89fe-44907f14781c",
+          "name": "Sheep & Flowers",
+          "sku": "3.7",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/b561af72fb47c6d7e1271e9bab27606bfad14080.jpg",
           "images": [],
           "stock": 2,
           "active": true
