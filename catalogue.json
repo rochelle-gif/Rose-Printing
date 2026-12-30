@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ec6d5983-6ba5-4c9e-9447-4f7628b4e3a2",
+  "revision": "release-19613a71-0be3-4a3a-a901-b6e13c66cc96",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11700,7 +11700,7 @@
         "Christmas"
       ],
       "description": "10cm x 15cm",
-      "image": "catalogue-images/e29911f78b770885abdb25c15db09dea4539abe9.jpg",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -11714,10 +11714,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/e29911f78b770885abdb25c15db09dea4539abe9.jpg",
-          "images": [
-            "catalogue-images/638a48149af49408be4831825a0d916650e1cf03.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
@@ -11731,15 +11729,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "drawstring-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "Christian"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/4786127438ad1967c97626eca5c2a0fdaf18561f.jpg",
-      "frontImage": "catalogue-images/366f074c20eee4233cb94d0e134157833bd0956c.jpg",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
