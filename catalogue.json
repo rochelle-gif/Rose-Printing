@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1f23dd72-21d5-4752-9d30-890c0f4d1c0c",
+  "revision": "release-f616036f-7d73-4648-a92a-e91683d18c56",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2733,7 +2733,7 @@
       "categories": [
         "English"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "",
       "frontImage": "",
       "backImage": "",
@@ -2748,10 +2748,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/549c117175c040a9b5e30c366dcecd2923b26f0b.webp",
-          "images": [
-            "catalogue-images/a79cf3479aa57c65094c07b75d0ec7ae35e4267e.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2761,10 +2759,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/92ebf5ddea990ece03641aa11a6c9f4b77f2a4ed.webp",
-          "images": [
-            "catalogue-images/cabb46d6de7f7958752f35fbca79e39c505bc9ad.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2774,10 +2770,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/aeecc6d14375481cb7721ae94115d8ea581b4fd9.webp",
-          "images": [
-            "catalogue-images/31b0e8a5549773c9eb1b363be710da5223768128.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2787,10 +2781,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/c967968ae1e8b70827ab1cf1f3d3c5c61fd8e2d4.webp",
-          "images": [
-            "catalogue-images/67ea8862a2905f692bf92991376845a6979e450f.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2800,10 +2792,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/326c5dddefa30ff1b77b753510045985f069f453.webp",
-          "images": [
-            "catalogue-images/8d591757a78b565dcfa0ac55c139727c161a9d74.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2813,10 +2803,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/337eb0d6e809949e820c1d657882cdd32c550f08.webp",
-          "images": [
-            "catalogue-images/2501b1fd7027027ce1d12373a862403faee524de.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2826,10 +2814,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/2da7444cffab90b69a23c76b34966ce83a41c831.jpg",
-          "images": [
-            "catalogue-images/9d08a6376f94e31b30c2035c2ff1e25ea8745548.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2839,10 +2825,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/ef95722f044a917fe3e6413c2439b63d2eed811f.jpg",
-          "images": [
-            "catalogue-images/5480c990bb2a92e2597236b8723c045a5436e989.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2852,10 +2836,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/2da7444cffab90b69a23c76b34966ce83a41c831.jpg",
-          "images": [
-            "catalogue-images/7a24de99fec6242cd3968af823f3f68468bf8f54.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
