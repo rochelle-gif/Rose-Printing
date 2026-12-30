@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-df41974d-38be-4ac3-9887-82bb56393b4f",
+  "revision": "release-5181565c-6c98-42a0-b536-1b1a52f60913",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14026,6 +14026,28 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-8ee7f433-caf3-4c83-819f-03dad59b150b",
+      "name": "Super Strong Base Coat",
+      "sku": "",
+      "price": 40,
+      "department": "nailproduct",
+      "collectionId": "nail-products",
+      "subcategoryId": "nail-base-top-coats",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Miss Smoo 15ml Super Strong Base Coat",
+      "image": "catalogue-images/0437782d59b588d44b44ef9ceedfb526abf2cb23.webp",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
