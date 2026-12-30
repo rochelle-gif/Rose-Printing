@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-741e3fcb-e592-4e5e-b3a0-8b44a78e5fab",
+  "revision": "release-23e057f9-c1f2-4413-84c0-e0f62ccfb1cf",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13231,6 +13231,17 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/5bd99493e60b426ef10108c21616f0bd3e172bba.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-12dad9cc-1b45-40c6-9ab1-cc4a52095ad6",
+          "name": "Packed With Love",
+          "sku": "3.8",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/cf09628eaf8e7e10c48934394f4a21886c155911.jpg",
           "images": [],
           "stock": 2,
           "active": true
