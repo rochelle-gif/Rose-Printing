@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-523c2f35-d244-4607-b07a-2d4514a9a472",
+  "revision": "release-cd5c3dc8-a35c-4139-83ac-73f8fad7ad0b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13369,7 +13369,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Gifts"
+      ],
       "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "",
       "frontImage": "",
@@ -13385,6 +13387,17 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/4356c8dcf694173ac178f95866176acb81c2a3ee.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-d89335f6-8d6a-4333-98b0-9d686a1c8209",
+          "name": "Train",
+          "sku": "3.11",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/2f690458a73de6bcdab367ad173f5cab455a1c75.jpg",
           "images": [],
           "stock": 2,
           "active": true
