@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e7ac91c7-25b2-4bda-b432-64c6b0c4d919",
+  "revision": "release-9144b3ad-d3ea-4bbe-a3ce-83235c7ad1ef",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8361,7 +8361,7 @@
         "Christmas",
         "Kersfees"
       ],
-      "description": "3cm x 12cm",
+      "description": "(L)3cm x (H)12cm",
       "image": "catalogue-images/d5a1cdd63e4d14063509e433ebab624c914cb13a.webp",
       "frontImage": "",
       "backImage": "",
@@ -8385,7 +8385,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "3cm x 12cm",
+      "description": "(L)3cm x (H)12cm",
       "image": "catalogue-images/6c4ab5a505c88fb95f1f3f94780b86a0fab97a95.webp",
       "frontImage": "",
       "backImage": "",
@@ -8409,7 +8409,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "3cm x 12cm",
+      "description": "(L)3cm x (H)12cm",
       "image": "catalogue-images/b3fd6931ed06dd3362608e71a808fa285a2167dc.webp",
       "frontImage": "",
       "backImage": "",
@@ -8433,7 +8433,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "3cm x 12cm",
+      "description": "(L)3cm x (H)12cm",
       "image": "catalogue-images/2013a882d09639428f1a111e0f8eba28b806bfbb.webp",
       "frontImage": "",
       "backImage": "",
@@ -8458,7 +8458,7 @@
         "Christmas",
         "Kersfees"
       ],
-      "description": "3cm x 12cm",
+      "description": "(L)3cm x (H)12cm",
       "image": "catalogue-images/bd438697c47c6160e6018cad2e0c931a59fd0661.webp",
       "frontImage": "",
       "backImage": "",
@@ -8482,7 +8482,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "3cm x 12cm",
+      "description": "(L)3cm x (H)12cm",
       "image": "catalogue-images/dc0365429770968648828ad96039d1b55ca61d4a.webp",
       "frontImage": "",
       "backImage": "",
@@ -8506,7 +8506,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "3cm x 12cm",
+      "description": "(L)3cm x (H)12cm",
       "image": "catalogue-images/4c7d9b7c599be0622e47c8633cbba1f83882a476.webp",
       "frontImage": "",
       "backImage": "",
@@ -14287,7 +14287,7 @@
     {
       "id": "d-bookmarks--acrylic-bookmarks",
       "title": "Acrylic Bookmarks with Tassel",
-      "text": "3cm x 12cm",
+      "text": "(L)3cm x (H)12cm",
       "link": "bookmarks/acrylic-bookmarks",
       "auto": "Acrylic Bookmarks with Tassel"
     },
