@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-23e057f9-c1f2-4413-84c0-e0f62ccfb1cf",
+  "revision": "release-3a151911-4d12-4f1e-bee6-ad28cfb5509f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13351,6 +13351,40 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/b561af72fb47c6d7e1271e9bab27606bfad14080.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-4a0e99d4-0e57-43b7-a26b-e5549cdf2927",
+      "name": "Flowers",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-e090fd16-a8f5-467d-b4cf-3904ccf2fa42",
+          "name": "Mix Flowers & Bee & Presents",
+          "sku": "3.9",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/4356c8dcf694173ac178f95866176acb81c2a3ee.jpg",
           "images": [],
           "stock": 2,
           "active": true
