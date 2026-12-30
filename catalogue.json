@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-abb128e0-7643-42e3-9364-a287954a6a1e",
+  "revision": "release-55e6e5ab-4091-4bd5-a42f-14ab73f8fa4e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2575,7 +2575,7 @@
       "categories": [
         "Afrikaans"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "",
       "frontImage": "",
       "backImage": "",
@@ -2590,10 +2590,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/12c7a1dc8578a6754b9a1cb34d7303fc2d1314c4.webp",
-          "images": [
-            "catalogue-images/381c35f2d41e5bb7a5669b47d78669a4f96e79a0.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2603,10 +2601,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/b5dbd07501d5eb70fd69facb63fa62af831b9a31.webp",
-          "images": [
-            "catalogue-images/a92e5def819bf22c173567e29fdea4d4bba1f0f0.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2616,10 +2612,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/218868685ff2099e96d92030f9a9c7fdbeff8a2d.webp",
-          "images": [
-            "catalogue-images/d3a49aedc728f5b8650ca3269d6ae89b2eb6f81d.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2629,10 +2623,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/cc0c53671ccb4b15d4a0a7e949df188b6c9d2706.jpg",
-          "images": [
-            "catalogue-images/b575f06e564f4f71389fc4e5806706c54fdeb9de.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2642,10 +2634,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/7299576bd0d192938a3b45641589730d47542a53.jpg",
-          "images": [
-            "catalogue-images/672ee75c35350552e8affd3c31b961d9210aed13.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2655,10 +2645,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/0838016cacca7df46fa4b62686314f1bcbde7046.jpg",
-          "images": [
-            "catalogue-images/1742ef1392d6a66ab4139161ddf5c5f2bcb22978.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2668,10 +2656,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/fc4867577e01bf5d6716b1695b264ec8fc4a37a0.jpg",
-          "images": [
-            "catalogue-images/72214bb3af3c36421b28481b61241f78847a25db.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2681,10 +2667,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/66611c14130395e9dc0778f3a78c1dcfa12cc87a.jpg",
-          "images": [
-            "catalogue-images/b4ccae7bba1a18e60d51c0853c73bc7ac4cba176.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2694,10 +2678,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/b6f0bd0a364e2a8267a3ce60ca4889ffabe0171f.jpg",
-          "images": [
-            "catalogue-images/1f82a6209f2fa1fbba83d518d091d455d739c01c.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
@@ -11812,7 +11794,7 @@
         "English"
       ],
       "description": "(L)10cm x (H)15cm",
-      "image": "catalogue-images/521af0ffeb14acafff7a724604263173fedc4c0f.jpg",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -11947,7 +11929,7 @@
         "Afrikaans"
       ],
       "description": "(L)10cm x (H)15cm",
-      "image": "catalogue-images/ecb4643eac34b326c6883c9ba2722f5a1b6a1832.jpg",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
