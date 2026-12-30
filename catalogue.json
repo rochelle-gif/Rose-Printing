@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-8a95f76f-f884-43aa-91ed-2cf6364e8162",
+  "revision": "release-69b59954-93b5-4761-90fb-28f65a9e258e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -12070,7 +12070,7 @@
           "price": 40,
           "image": "catalogue-images/cb905705b4b286d82e2ff0278c58b17882fc3fe6.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -12081,7 +12081,7 @@
           "price": 40,
           "image": "catalogue-images/de876a4200079918626df935a07b232e253a2585.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -12092,7 +12092,7 @@
           "price": 40,
           "image": "catalogue-images/d0fdd11f3b7f5246fecc5ac7b69d438369112006.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -12103,7 +12103,7 @@
           "price": 40,
           "image": "catalogue-images/12c329ce149c2673cacf034864b2df91bed0f17b.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -12114,7 +12114,7 @@
           "price": 40,
           "image": "catalogue-images/fbd31160b14e65da6e7c963e59379007768df4e6.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -12125,7 +12125,7 @@
           "price": 40,
           "image": "catalogue-images/f871b8db4ba222c23d7d2941b8039cc4b6172182.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -12136,7 +12136,7 @@
           "price": 40,
           "image": "catalogue-images/a1039d093341566c290269ac9c8520141c3a1bd7.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -12147,7 +12147,7 @@
           "price": 40,
           "image": "catalogue-images/0fabeb5e7a8a8be331c7132422cdf38a50724a83.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         }
       ]
