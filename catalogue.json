@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-408f498b-8047-4f15-a9e4-b142942e291b",
+  "revision": "release-3dfaed33-28e1-4846-b505-7c2ba211d86a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13614,6 +13614,43 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/fc9e611d00a1372fbbf43d48c2eeda1910e58150.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-7af0d9a3-f20d-4fdb-9832-97a7491df572",
+      "name": "Christmas Kids",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas",
+        "Kids"
+      ],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-3126301d-1eec-4b2e-8ca0-cd618db187d7",
+          "name": "Merry Christmas",
+          "sku": "3.19",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/6b4d4984e3df3c3e361dbdf54dde7d21c8db8cfe.jpg",
           "images": [],
           "stock": 2,
           "active": true
