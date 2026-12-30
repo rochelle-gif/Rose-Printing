@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ac8eef7c-c90b-4ffa-a036-17de1b7aa357",
+  "revision": "release-fda642c7-1493-4126-a7a3-ae53119b0c51",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1191,13 +1191,13 @@
       "categories": [
         "Gaming"
       ],
-      "description": "31cm x 36cm",
-      "image": "catalogue-images/20f82861d60df5043d857dd5b78f95db2db9a7fa.webp",
-      "frontImage": "catalogue-images/36f9794a7dc3271e94781ddcbee67d3383589a3f.webp",
+      "description": "(L)31cm x (W)10cm x (H)36cm",
+      "image": "",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
-      "variantLabel": "Colour",
+      "variantLabel": "Design",
       "variants": [
         {
           "id": "v-c6dfe3df-3889-492e-a2f1-3fccf8bafaf2",
@@ -1206,10 +1206,8 @@
           "color": "",
           "price": 120,
           "image": "catalogue-images/20f82861d60df5043d857dd5b78f95db2db9a7fa.webp",
-          "images": [
-            "catalogue-images/36f9794a7dc3271e94781ddcbee67d3383589a3f.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -1219,10 +1217,8 @@
           "color": "",
           "price": 120,
           "image": "catalogue-images/d814b9279923faefa258ee90bf982c76fd9e7b41.webp",
-          "images": [
-            "catalogue-images/07cadf050c86f733461098feb9f37b306fb6d06e.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
