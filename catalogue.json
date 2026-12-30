@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fda642c7-1493-4126-a7a3-ae53119b0c51",
+  "revision": "release-88878914-28bb-4546-90c9-2ef4c04380e0",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1238,8 +1238,8 @@
       "categories": [
         "Book merch"
       ],
-      "description": "31cm x 36cm",
-      "image": "catalogue-images/9f2962d2ecf1a158adbb87f49fea6d8fe61abc47.webp",
+      "description": "(L)31cm x (W)10cm x (H)36cm",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -1253,10 +1253,8 @@
           "color": "",
           "price": 120,
           "image": "catalogue-images/9f2962d2ecf1a158adbb87f49fea6d8fe61abc47.webp",
-          "images": [
-            "catalogue-images/61cd6ffe1809494b74271a56b3eb7395a0cdee43.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -1266,10 +1264,8 @@
           "color": "",
           "price": 120,
           "image": "catalogue-images/f92384db9700f336fcf9247c3b0d36c2edddb70c.webp",
-          "images": [
-            "catalogue-images/364383d954850f91002e8f4965b7d24372bfdbb4.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
