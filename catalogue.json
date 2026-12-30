@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1696c10c-645d-4997-b513-f25e5d04a8aa",
+  "revision": "release-130951ee-ac12-4e06-b6e8-9e6b27841fea",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13089,6 +13089,74 @@
           "image": "catalogue-images/8ed6d912fa4edffbe38876eaed41e849bbe6f2d7.webp",
           "images": [],
           "stock": 1,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-6ab64311-8877-4b7b-b173-9523c003334d",
+      "name": "Flower Garden",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-7b9df004-2eed-4b93-9be3-e369190f4704",
+          "name": "Flower Garden",
+          "sku": "3.1",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/acfd54cf12d66a0de7cb779247f806daf23ff3c6.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-a8be9578-1f11-4f84-aae4-cc83afee8302",
+      "name": "Sunflower",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-fed4b5df-7439-4857-b5ce-173317e561fb",
+          "name": "Sunflower Bee Butterflies",
+          "sku": "3.2",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/13d0c9fcd219710a36cbc706941c9b56f4e93961.jpg",
+          "images": [],
+          "stock": 2,
           "active": true
         }
       ]
