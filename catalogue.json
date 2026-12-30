@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-ac160241-4183-421f-94ee-94f6c9e3ecf4",
+  "revision": "release-599d2d4a-6e50-4c7a-ab9e-7d79f372320c",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13189,6 +13189,42 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/adca3732ef62cdb1f81c44105e93fdcee826241d.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-b7f53702-1ea7-4788-8997-43d141c04bd8",
+      "name": "Flowers With Wording",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "English"
+      ],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-99ea9603-dd79-4041-b72a-e47de2b92b9e",
+          "name": "Love & Brown Flowers",
+          "sku": "3.4",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/5bd99493e60b426ef10108c21616f0bd3e172bba.jpg",
           "images": [],
           "stock": 2,
           "active": true
