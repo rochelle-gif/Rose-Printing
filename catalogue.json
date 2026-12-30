@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f616036f-7d73-4648-a92a-e91683d18c56",
+  "revision": "release-f0bcc27f-6ba5-4577-b363-4ee85107d6aa",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2385,7 +2385,7 @@
       "categories": [
         "English"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "",
       "frontImage": "",
       "backImage": "",
@@ -2400,10 +2400,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/449145aba108d7edb64e1518e00943367a72ca68.webp",
-          "images": [
-            "catalogue-images/65489d8fe4ed347255167ac5c29dae8c3ced77f7.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2413,10 +2411,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/4c3ea22ec6ec5af8a78b1a6aa2636dae043b18d0.webp",
-          "images": [
-            "catalogue-images/ffed9cad1123eca685fc7f78fbc03704eb581a0c.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2426,10 +2422,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/f77c54c522310d949a7425bd16f4bad70fff5d55.webp",
-          "images": [
-            "catalogue-images/37d23ecb37ffd06c73e39e3e5e4668583080f936.webp"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2439,10 +2433,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/a18847e08364f6509ca463f04d156ad95ca9f37d.jpg",
-          "images": [
-            "catalogue-images/54277349be1d7bbdfa0353bf8d05a15c652af044.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2452,10 +2444,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/811bb760b92ace956f5488c5e088865f05bed108.jpg",
-          "images": [
-            "catalogue-images/59ebdd65068f0ea074facdb825ec977c436a87bb.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2465,10 +2455,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/a1c0a0b243737510e2537c0555ec038cbbffdb00.jpg",
-          "images": [
-            "catalogue-images/27b6ccad6d257892ba47683efdb8165c381d5444.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2478,10 +2466,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/39fcc4a37ba8c6855303554bc881504766e3f917.jpg",
-          "images": [
-            "catalogue-images/bdafbdaa6b0e6c3456a41e1808e6cc411068808b.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         },
         {
@@ -2491,10 +2477,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/d059875c80e865e546c15634d28f1eb00c7f6411.jpg",
-          "images": [
-            "catalogue-images/b7346b9d1b5e77162c97bb3fe343a161f8573e82.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
@@ -14405,7 +14389,7 @@
     {
       "id": "d-tote-bags--drawstring-bags",
       "title": "Drawstring Bag",
-      "text": "10cm x 15cm",
+      "text": "(L)10cm x (H)15cm",
       "link": "tote-bags/drawstring-bags",
       "auto": "Drawstring Bag",
       "price": 40
