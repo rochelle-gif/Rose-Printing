@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-764a002e-200d-4ba5-9c51-13caa58ffa9b",
+  "revision": "release-09f8851f-23b2-4f40-9183-7b902160cc77",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -2168,9 +2168,7 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/2cf55c55ff2d71c2eda59418099ffa7765309423.webp",
-          "images": [
-            "catalogue-images/ab4a75de90d53f5aec98dbcbc416b7eb87d1092c.webp"
-          ],
+          "images": [],
           "stock": 5,
           "active": true
         },
@@ -2181,9 +2179,7 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/b977562e7d24cc16fad22bf118aa582a47e928e4.webp",
-          "images": [
-            "catalogue-images/6a8dc25b50819d3f35ab2d49b2bc1a222d99b9fe.webp"
-          ],
+          "images": [],
           "stock": 5,
           "active": true
         }
@@ -2905,15 +2901,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "drawstring-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "Kersfees"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/51f641b8d5ec93e7c83b0c8a1db0d55d13a9dd8d.webp",
-      "frontImage": "catalogue-images/415f9eb2c57c08ead9a2b999081f5713fa8826a6.webp",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -2929,15 +2925,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "drawstring-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "Kersfees"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/ae6149a924b3a5988a655f02312fdc81f16dee53.webp",
-      "frontImage": "catalogue-images/c4481b6a0ba4c334e0ccc8985a0478075874c0a6.webp",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
