@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-7a6eec1f-933b-416e-871f-8d4966dfa2ca",
+  "revision": "release-beca5dfd-a39c-436e-9f76-dea8bebab782",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -823,7 +823,7 @@
         "Gifts"
       ],
       "description": "(L)31cm x (W)10cm x (H)36cm",
-      "image": "catalogue-images/a12f9022d4648aa8c8d83d8ff1456596fa2bc835.webp",
+      "image": "catalogue-images/aa25a70bdd08dfb0977cba243a6c84823801d781.jpg",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -847,7 +847,7 @@
         "Gifts"
       ],
       "description": "(L)31cm x (W)10cm x (H)36cm",
-      "image": "catalogue-images/56b5dd9e1773ceef528cf8e3ab5e8c472be4e177.webp",
+      "image": "catalogue-images/7431a63fd98b166bbe293f83acc9689f419dc09a.jpg",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -895,7 +895,7 @@
         "Book merch"
       ],
       "description": "(L)31cm x (W)10cm x (H)36cm",
-      "image": "catalogue-images/9dc2cc41f37d4088378cfd301c9e1599d768691f.webp",
+      "image": "catalogue-images/1d6f9619bfa67565408aa2b383c67d91648feab7.jpg",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -932,7 +932,7 @@
           "sku": "2.1",
           "color": "",
           "price": 120,
-          "image": "catalogue-images/193895a1dcfaa5e540b20d772e3a8c1b66f40a13.webp",
+          "image": "catalogue-images/2e0c28ca095a68981ec6ae72cdc4a49b46e6e6e8.jpg",
           "images": [],
           "stock": 5,
           "active": true
@@ -943,7 +943,7 @@
           "sku": "2.25",
           "color": "",
           "price": 120,
-          "image": "catalogue-images/8544e0e30c065d4d51f0da36d51d754f73c07cc8.webp",
+          "image": "catalogue-images/dbee4bae370eec958e85459d2527603ddb17b35f.jpg",
           "images": [],
           "stock": 5,
           "active": true
@@ -1107,7 +1107,7 @@
           "sku": "2.2",
           "color": "",
           "price": 120,
-          "image": "catalogue-images/20f82861d60df5043d857dd5b78f95db2db9a7fa.webp",
+          "image": "catalogue-images/fed9d0f217d97e7b29bce92b2cb47fa1257b0c54.jpg",
           "images": [],
           "stock": 5,
           "active": true
@@ -1118,7 +1118,7 @@
           "sku": "2.3",
           "color": "",
           "price": 120,
-          "image": "catalogue-images/d814b9279923faefa258ee90bf982c76fd9e7b41.webp",
+          "image": "catalogue-images/6355aab6f7949cecca7e48533e9b1b2ffa52a8c2.jpg",
           "images": [],
           "stock": 5,
           "active": true
@@ -1154,7 +1154,7 @@
           "sku": "2.4",
           "color": "",
           "price": 120,
-          "image": "catalogue-images/9f2962d2ecf1a158adbb87f49fea6d8fe61abc47.webp",
+          "image": "catalogue-images/fabb666db485151325178006059b80def337dca7.jpg",
           "images": [],
           "stock": 5,
           "active": true
@@ -1165,7 +1165,7 @@
           "sku": "2.6",
           "color": "",
           "price": 120,
-          "image": "catalogue-images/f92384db9700f336fcf9247c3b0d36c2edddb70c.webp",
+          "image": "catalogue-images/e5a271e2c8b6725a5c7e388294abc79e520b7b60.jpg",
           "images": [],
           "stock": 5,
           "active": true
