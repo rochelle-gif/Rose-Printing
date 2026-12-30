@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fb03d32c-ca17-41c2-baa9-e698df9da6df",
+  "revision": "release-b6d85ff5-3529-4026-9d62-0ea3ed4da60b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -13457,6 +13457,42 @@
           "color": "",
           "price": 90,
           "image": "catalogue-images/c2c509b1ff7370dc8a6c0ef13a516653b6becbe5.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-fab7401b-6a57-4bd0-aab8-e098dbd67e25",
+      "name": "Wording",
+      "sku": "",
+      "price": 90,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "jute-tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans"
+      ],
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-2274f4f6-a855-4c49-ac76-5d618a849eda",
+          "name": "Vroue Se Glans",
+          "sku": "3.14",
+          "color": "",
+          "price": 90,
+          "image": "catalogue-images/6b3ce859069772aa1c0f7e1d8f32e8c5d2c1960a.jpg",
           "images": [],
           "stock": 2,
           "active": true
