@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-5898d0d9-a1e3-4dac-95a8-f17b958c7b46",
+  "revision": "release-3159202d-586f-4807-a2f1-f5c3c01c1ca1",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1447,7 +1447,7 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
