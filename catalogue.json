@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d75aac9f-7d6c-444b-a5ab-3d0bb51d13a1",
+  "revision": "release-316ceb0a-898a-40ee-acfb-2ba5266868d2",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -959,15 +959,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "Book merch"
       ],
-      "description": "21cm x 18.5cm",
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "catalogue-images/b0a90aedc7ff29a5513bc3390c05f340c3f47d7f.webp",
-      "frontImage": "catalogue-images/0c2255b349c978fe8a33f8541fbeb3a968d840cd.webp",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -983,15 +983,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "jute-tote-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 2,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "Gifts"
       ],
-      "description": "Jute Tote Bag",
+      "description": "(L)21xm x (W)12 x (H)18.5cm",
       "image": "catalogue-images/73e782197312c37bf981c8a8633b080035030018.webp",
-      "frontImage": "catalogue-images/d277292d4cb37fb79099aeb34644ad6b7cd83f07.webp",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
