@@ -434,7 +434,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6c8082ac-28e7-4d38-ae3c-69626e73451c",
+  "revision": "release-aa8c625f-0271-4203-95f9-32df45154b03",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -11507,15 +11507,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "drawstring-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "English"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/da5ede77cb7863db747bd063eeed34c13cac75a9.jpg",
-      "frontImage": "catalogue-images/da5ede77cb7863db747bd063eeed34c13cac75a9.jpg",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -11531,15 +11531,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "drawstring-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "English"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/072cf4e06723591c05f13b3213dcdab8fb2ae94a.jpg",
-      "frontImage": "catalogue-images/072cf4e06723591c05f13b3213dcdab8fb2ae94a.jpg",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -11555,15 +11555,15 @@
       "collectionId": "tote-bags",
       "subcategoryId": "drawstring-bags",
       "printType": "DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "English"
       ],
-      "description": "10cm x 15cm",
+      "description": "(L)10cm x (H)15cm",
       "image": "catalogue-images/341b315f9fa11500b484220a63f0b22f6fa4ec65.jpg",
-      "frontImage": "catalogue-images/0688c9c8e11340766057d9aeea48cc3f3e0eb514.jpg",
+      "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
@@ -11585,8 +11585,8 @@
       "categories": [
         "Christian"
       ],
-      "description": "10cm x 15cm",
-      "image": "catalogue-images/7d00f81cb878452074c1a78ca68e4e9964c553c8.jpg",
+      "description": "(L)10cm x (H)15cm",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -11600,10 +11600,8 @@
           "color": "",
           "price": 40,
           "image": "catalogue-images/7d00f81cb878452074c1a78ca68e4e9964c553c8.jpg",
-          "images": [
-            "catalogue-images/2d4cf77cc973505796e5309a7ed53bdb3da1f551.jpg"
-          ],
-          "stock": null,
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
