@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-2c97f84e-1e0d-4e48-865b-2b6bd8417c5a",
+  "revision": "release-f12e707c-9398-41b2-8f07-d5b0b2f7c440",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15894,6 +15894,18 @@
           "image": "catalogue-images/811cabf825c7a3bf1b07e233e9baa6a3b28438fc.jpg",
           "images": [],
           "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-77f74967-bb58-41f6-81c0-e5f2ef78cccf",
+          "name": "Brown Floral",
+          "sku": "2.26",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/c5f983339ab57d8249989f24c9b21b4dc83c6090.jpg",
+          "images": [],
+          "stock": 5,
+          "colours": [],
           "active": true
         }
       ]
