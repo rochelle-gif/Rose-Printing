@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e1200d41-91b0-4cc9-a18b-019497b44f04",
+  "revision": "release-3f2fd6a0-17e1-4730-863c-42082eeb8665",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14470,12 +14470,36 @@
       "variantLabel": "Colour",
       "variants": [
         {
+          "id": "v-bf023763-9134-4ab9-9cab-18baccef4d90",
+          "name": "Pink Flower",
+          "sku": "3",
+          "color": "#f7aab7",
+          "price": 25,
+          "image": "catalogue-images/83974876a8e747db362680a6658eb4f0e4f6e409.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [],
+          "active": true
+        },
+        {
           "id": "v-ff988aaa-d1d9-4263-a283-54aa3635399c",
-          "name": "Green Floer",
-          "sku": "5",
+          "name": "Green Flower",
+          "sku": "1",
           "color": "#84a955",
           "price": 25,
           "image": "catalogue-images/a6b207e23e16a56056fa023625af3cb6a62b21c3.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-96d65417-c2e9-4929-aa6f-2b7727ae2f23",
+          "name": "White & Pink Flower",
+          "sku": "9",
+          "color": "#ececec",
+          "price": 25,
+          "image": "catalogue-images/827bc23a3c9a69f5efc8001245a7d7b00f2d4730.jpg",
           "images": [],
           "stock": 1,
           "colours": [],
