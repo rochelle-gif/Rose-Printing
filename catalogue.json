@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0918a636-4198-49a8-8a6a-85af11818eba",
+  "revision": "release-907df2b6-e5b4-43a2-868b-0f896cfe231a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15427,7 +15427,7 @@
       "variants": [
         {
           "id": "v-28761481-9467-4471-a222-24eb320512bc",
-          "name": "Blue Topper",
+          "name": "Blue Straw Topper",
           "sku": "74",
           "color": "",
           "price": 25,
@@ -15441,7 +15441,7 @@
         },
         {
           "id": "v-61ddf510-541b-4868-929d-a8a43d936a2a",
-          "name": "Pink Topper",
+          "name": "Pink Straw Topper",
           "sku": "75",
           "color": "",
           "price": 25,
@@ -15455,7 +15455,7 @@
         },
         {
           "id": "v-f796ea3f-c4fb-462c-950e-bc679c0defc3",
-          "name": "White Topper",
+          "name": "White Straw Topper",
           "sku": "76",
           "color": "",
           "price": 25,
@@ -15469,7 +15469,7 @@
         },
         {
           "id": "v-fc2187f4-a87f-4f97-81e4-71b08eb2817d",
-          "name": "Purple Topper",
+          "name": "Purple Straw Topper",
           "sku": "77",
           "color": "",
           "price": 25,
@@ -15483,7 +15483,7 @@
         },
         {
           "id": "v-2beaf1e5-3cfc-4ffd-a110-eba36c5ef309",
-          "name": "Grey Topper",
+          "name": "Grey Straw Topper",
           "sku": "78",
           "color": "",
           "price": 25,
@@ -15497,11 +15497,11 @@
         },
         {
           "id": "v-446fce5e-17e2-443b-9d51-3d28f7fe76cc",
-          "name": "Clear Topper",
+          "name": "Clear Straw Topper",
           "sku": "79",
           "color": "",
           "price": 25,
-          "image": "",
+          "image": "catalogue-images/3f3691bb47cc5566c9a5e6f005a2a561cc0fbf9d.jpg",
           "images": [],
           "stock": 1,
           "colours": [
@@ -15536,7 +15536,7 @@
       "variants": [
         {
           "id": "v-9b9d5fbf-a9ea-47f4-ad8e-6b905280c4e2",
-          "name": "Orange Topper",
+          "name": "Orange Straw Topper",
           "sku": "80",
           "color": "",
           "price": 25,
@@ -15550,7 +15550,7 @@
         },
         {
           "id": "v-353ee771-ecb4-4fad-bb04-504cb72fcbe4",
-          "name": "Green Topper",
+          "name": "Green Straw Topper",
           "sku": "81",
           "color": "",
           "price": 25,
