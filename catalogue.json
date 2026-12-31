@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-5a3ea326-20b9-46fc-b98a-b1a966690171",
+  "revision": "release-931530ca-5605-4857-b19b-b288055a95c9",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15838,6 +15838,17 @@
           "images": [],
           "stock": 5,
           "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-a3054eb2-b7a5-4775-8109-1d2c87db1762",
+          "name": "Candle & Flowera",
+          "sku": "2.53",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/420ee805502c7bd95bd3511c0aa43c0f6b3880f3.jpg",
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
