@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-2f838d94-16ab-493d-bd28-2c1c1364e944",
+  "revision": "release-99e7887b-8dc8-401d-a29b-7e88f78041a7",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -867,30 +867,6 @@
       ],
       "description": "(L)31cm x (W)10cm x (H)36cm",
       "image": "catalogue-images/7431a63fd98b166bbe293f83acc9689f419dc09a.jpg",
-      "frontImage": "",
-      "backImage": "",
-      "active": true,
-      "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
-      "id": "p-b43d18ee-bd68-4d7b-8b51-55677d6c33aa",
-      "name": "Die Here Is My Herder",
-      "sku": "2.15",
-      "price": 120,
-      "department": "printing",
-      "collectionId": "tote-bags",
-      "subcategoryId": "tote-bags",
-      "printType": "DTF Printed",
-      "stock": 5,
-      "launchingSoon": false,
-      "promotion": false,
-      "categories": [
-        "Christelik"
-      ],
-      "description": "(L)31cm x (W)10cm x (H)36cm",
-      "image": "catalogue-images/ea04d6e365d3be9176894b43e797d118fe2b334d.jpg",
       "frontImage": "",
       "backImage": "",
       "active": true,
@@ -10991,6 +10967,17 @@
           "color": "",
           "price": 130,
           "image": "catalogue-images/4d167b960915f7fe6434b0421d971b9ab7f37a2f.jpg",
+          "images": [],
+          "stock": 3,
+          "active": true
+        },
+        {
+          "id": "v-7bbe6314-ca3e-4f55-9fe7-fa71e221fec9",
+          "name": "Die Here Is My Herder",
+          "sku": "2.15",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/4d73e3392c84f50ff3b2f02d7545fbbff478d0ff.jpg",
           "images": [],
           "stock": 3,
           "active": true
