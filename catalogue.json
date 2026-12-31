@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-592eab2d-3737-4fcb-b05f-c50effc2026f",
+  "revision": "release-366dae40-55df-4e10-b185-b7e0b66c2733",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15535,6 +15535,20 @@
       "variantLabel": "Colour",
       "variants": [
         {
+          "id": "v-c8658693-de2a-4e97-991b-d1a602811746",
+          "name": "Pink Straw Topper",
+          "sku": "84",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/7c7ad22389f68411b6130e7d688ef03812240e52.jpg",
+          "images": [],
+          "stock": 3,
+          "colours": [
+            "Pink"
+          ],
+          "active": true
+        },
+        {
           "id": "v-9b9d5fbf-a9ea-47f4-ad8e-6b905280c4e2",
           "name": "Orange Straw Topper",
           "sku": "80",
@@ -15587,20 +15601,6 @@
           "stock": 2,
           "colours": [
             "Blue"
-          ],
-          "active": true
-        },
-        {
-          "id": "v-c8658693-de2a-4e97-991b-d1a602811746",
-          "name": "Pink Straw Topper",
-          "sku": "84",
-          "color": "",
-          "price": 25,
-          "image": "catalogue-images/7c7ad22389f68411b6130e7d688ef03812240e52.jpg",
-          "images": [],
-          "stock": 3,
-          "colours": [
-            "Pink"
           ],
           "active": true
         },
