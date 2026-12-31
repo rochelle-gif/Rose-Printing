@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f8d09b09-a269-4b30-96a3-8fba8671b9fb",
+  "revision": "release-5a3ea326-20b9-46fc-b98a-b1a966690171",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15826,6 +15826,18 @@
           "image": "catalogue-images/e1980ea6f5538682f5022808ac9353deded1c704.jpg",
           "images": [],
           "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-876f7839-7f49-4990-bbe6-076a1f0e8df9",
+          "name": "Yellow Bicycle & Flowers",
+          "sku": "2.52",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/ef575e06323d305620849eb9eb4aa2027a7e01c6.jpg",
+          "images": [],
+          "stock": 5,
+          "colours": [],
           "active": true
         }
       ]
