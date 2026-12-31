@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0d93e7f9-7c5e-4bb4-b2d6-f8621dede60a",
+  "revision": "release-b318baa6-a6f4-43c5-acce-e491333484aa",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15828,6 +15828,42 @@
           "color": "",
           "price": 130,
           "image": "catalogue-images/77ada30c06269c47cc9202f45872c69f45d19231.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-9fe94a1b-2fc3-4288-ac46-5e178fa91c91",
+      "name": "Kids",
+      "sku": "",
+      "price": 120,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Kids"
+      ],
+      "description": "(L)31cm x (W)10cm x (H)36cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-c9d21d0b-cb09-4366-9036-ea4ccd50d400",
+          "name": "The Simpsons",
+          "sku": "2.38",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/447ca57023a881a219b0251f1bc67584f78086d1.jpg",
           "images": [],
           "stock": 5,
           "active": true
