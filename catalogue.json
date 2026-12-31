@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-dfda55dc-b1f5-4428-8991-3353002c1552",
+  "revision": "release-15826159-fef6-49fa-95d5-1f567b6a6c46",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15669,6 +15669,17 @@
           "images": [],
           "stock": null,
           "active": true
+        },
+        {
+          "id": "v-5604c4ac-74ce-41a9-911a-2ceb3cbcca13",
+          "name": "Bible & Flowers",
+          "sku": "2.35",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/4d1d33b8b8fe4e88b42c9a64548e89d6b1ce0aa4.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
         }
       ]
     },
@@ -15733,6 +15744,54 @@
           "color": "",
           "price": 130,
           "image": "catalogue-images/29cd3c6449b1d0d08f9f58f9244f90ed1d724504.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-962d5910-ddbd-4650-9e4d-2dbb5abbc014",
+          "name": "Purple Flower & Shoes",
+          "sku": "2.34",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/02839abe0de965b5904a85d694979220459312dc.jpg",
+          "images": [],
+          "stock": 5,
+          "colours": [],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-fe3847fb-850d-4a1a-a9cb-5ba87fdb0b32",
+      "name": "English Wording",
+      "sku": "",
+      "price": 130,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "English"
+      ],
+      "description": "(L)31cm x (W)10cm x (H)36cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-4c7b48f5-3e43-44af-949d-777539a8d785",
+          "name": "Notes",
+          "sku": "2.36",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/5d22e3390ff025809d9c192f3da6ce614eb4c7ea.jpg",
           "images": [],
           "stock": 5,
           "active": true
