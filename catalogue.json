@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6d5c5a75-b74b-45aa-b73b-a6896153be63",
+  "revision": "release-195d99d5-9465-43b4-b081-d78c2e34bf32",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14874,6 +14874,99 @@
           "image": "catalogue-images/09f90e5a7f7237d8dd3334f5308f52aa2eac4052.jpg",
           "images": [],
           "stock": 1,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-c29e7566-e361-4f42-b2de-0e98373f144d",
+      "name": "Animal - Silicone Straw Toppe",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "(H)18cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-adae297e-57d2-40a6-b317-cce7b468b6f2",
+          "name": "Green Frog",
+          "sku": "48",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/8f395455e6d6a3c320966908f83f348e9746f3e0.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Green"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-4db06414-483f-41a6-99f0-510b0c5a1ede",
+          "name": "Pink Rabbit",
+          "sku": "49",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/f26acbdf90768fb0251e6607eaf9c7de711e57ab.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Pink"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-27ff29ed-5dc4-4972-80a0-32907f5c2f9d",
+          "name": "Pink Cat",
+          "sku": "50",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/bc918c6593f962e53a0b9e005f05eeedb7a5b4ec.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Pink"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-aece5fe0-df0b-4460-a990-ce7ff1c5b2d7",
+          "name": "White Chicken",
+          "sku": "51",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/f6b59dcf77fcb96a4b75727b8b3869230d3e35ee.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "White"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-6e98b664-738c-4060-97e6-868341a6861f",
+          "name": "White Bear",
+          "sku": "52",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/d20f49fdc96ef32c93f4eb10fc9235e4e69b5b34.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "White"
+          ],
           "active": true
         }
       ]
