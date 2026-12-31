@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d3487b0a-8e94-424c-bb0e-2a8551d30e6b",
+  "revision": "release-afdfd9d8-8761-40ed-8fdf-0df7f7d369e4",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15709,7 +15709,7 @@
       "id": "p-e059e6a6-2be4-42d0-b45f-d02defb9a29f",
       "name": "Gift",
       "sku": "",
-      "price": 130,
+      "price": 120,
       "department": "printing",
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
@@ -15717,7 +15717,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Gifts"
+      ],
       "description": "(L)31cm x (W)10cm x (H)36cm",
       "image": "",
       "frontImage": "",
@@ -15731,7 +15733,7 @@
           "name": "Mixed Flower Vase",
           "sku": "2.30",
           "color": "",
-          "price": 130,
+          "price": 120,
           "image": "catalogue-images/4f460b0c579f7d54cc6e070670457601cfc02f1e.jpg",
           "images": [],
           "stock": 5,
@@ -15742,7 +15744,7 @@
           "name": "Sunflowers",
           "sku": "2.31",
           "color": "",
-          "price": 130,
+          "price": 120,
           "image": "catalogue-images/cfb6125ebe89ce5fae54345b00e6aad1dbcf4a8f.jpg",
           "images": [],
           "stock": 5,
@@ -15753,7 +15755,7 @@
           "name": "Flowers & Butterflies",
           "sku": "2.32",
           "color": "",
-          "price": 130,
+          "price": 120,
           "image": "catalogue-images/7bc1ba513615f70f9c15cf80c2de20de84c73ffc.jpg",
           "images": [],
           "stock": 5,
@@ -15764,7 +15766,7 @@
           "name": "Blue Flowers & Dove",
           "sku": "2.33",
           "color": "",
-          "price": 130,
+          "price": 120,
           "image": "catalogue-images/29cd3c6449b1d0d08f9f58f9244f90ed1d724504.jpg",
           "images": [],
           "stock": 5,
@@ -15775,11 +15777,22 @@
           "name": "Purple Flower & Shoes",
           "sku": "2.34",
           "color": "",
-          "price": 130,
+          "price": 120,
           "image": "catalogue-images/02839abe0de965b5904a85d694979220459312dc.jpg",
           "images": [],
           "stock": 5,
           "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-e5de93c8-ffe3-4485-8bb2-5a173c1904a0",
+          "name": "Blue Sea Shells",
+          "sku": "2.45",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/deb4ecaebc2cde119388afadd60f83fbef81403d.jpg",
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
