@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d721fbf8-b8bc-4c49-96ad-28b37b1a3a47",
+  "revision": "release-54e9d868-68d6-4f09-9382-31600fd931d9",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15875,17 +15875,6 @@
           "active": true
         },
         {
-          "id": "v-76872242-abb0-4464-8c04-7759e5fe3512",
-          "name": "Woman & Cross",
-          "sku": "2.11",
-          "color": "",
-          "price": 130,
-          "image": "catalogue-images/076c144b3e06317d09b0879691609f7c9dfac1a8.jpg",
-          "images": [],
-          "stock": 5,
-          "active": true
-        },
-        {
           "id": "v-77f74967-bb58-41f6-81c0-e5f2ef78cccf",
           "name": "Brown Floral",
           "sku": "2.26",
@@ -16126,6 +16115,30 @@
       ],
       "description": "(L)31cm x (W)10cm x (H)36cm",
       "image": "catalogue-images/811cabf825c7a3bf1b07e233e9baa6a3b28438fc.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-b4f069fb-f0ff-4c7d-84ff-f93b0f56ca2b",
+      "name": "Praying Woman",
+      "sku": "2.11",
+      "price": 120,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "stock": 5,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "(L)31cm x (W)10cm x (H)36cm",
+      "image": "catalogue-images/076c144b3e06317d09b0879691609f7c9dfac1a8.jpg",
       "frontImage": "",
       "backImage": "",
       "active": true,
