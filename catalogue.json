@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-bfeb9535-042a-4f2f-9dc7-dac73d14a828",
+  "revision": "release-e20bbcf5-c87c-4d0e-b20b-e89430518749",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14447,85 +14447,6 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
-    },
-    {
-      "id": "p-83590b9a-cbba-46bc-b1d7-6a97325d9446",
-      "name": "Straw Topper",
-      "sku": "",
-      "price": 25,
-      "department": "printing",
-      "collectionId": "glass-can-cups",
-      "subcategoryId": "cup-accessories",
-      "printType": "",
-      "stock": null,
-      "launchingSoon": false,
-      "promotion": false,
-      "categories": [],
-      "description": "Straw Not Included",
-      "image": "",
-      "frontImage": "",
-      "backImage": "",
-      "active": true,
-      "demo": false,
-      "variantLabel": "Colour",
-      "variants": [
-        {
-          "id": "v-f7770baf-7001-4c2f-b305-a6034940e68a",
-          "name": "Flower White & Pink",
-          "sku": "1",
-          "color": "",
-          "price": 25,
-          "image": "catalogue-images/6c814a108290c9ce3878d73e5685dd282e03ab6e.jpg",
-          "images": [],
-          "stock": 1,
-          "colours": [
-            "White"
-          ],
-          "active": true
-        },
-        {
-          "id": "v-c8b51d9f-bc0d-4c89-ad3e-917936311951",
-          "name": "Flower Yellow & Pink",
-          "sku": "2",
-          "color": "",
-          "price": 25,
-          "image": "catalogue-images/a3b795b8847b2753d6ddd32202ca021baae40e90.jpg",
-          "images": [],
-          "stock": 2,
-          "colours": [
-            "Yellow"
-          ],
-          "active": true
-        },
-        {
-          "id": "v-8bbf4491-52ab-4d71-be6e-c22e7395bee5",
-          "name": "Flower Peach & White",
-          "sku": "3",
-          "color": "",
-          "price": 25,
-          "image": "catalogue-images/0e05ad76a9c06899762cdfff7f8fe5b1242a264d.jpg",
-          "images": [],
-          "stock": 2,
-          "colours": [
-            "Peach"
-          ],
-          "active": true
-        },
-        {
-          "id": "v-3486efc9-5d47-4f4a-93a3-f7a823116397",
-          "name": "Flower Purple & White",
-          "sku": "4",
-          "color": "",
-          "price": 25,
-          "image": "catalogue-images/ab5e008082956bf6d34f5a77857d2a716b419174.jpg",
-          "images": [],
-          "stock": 1,
-          "colours": [
-            "Purple"
-          ],
-          "active": true
-        }
-      ]
     },
     {
       "id": "p-b5d46b1e-6122-44cf-82a5-95dad3c7b960",
