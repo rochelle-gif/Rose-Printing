@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f7085c57-57d0-4659-8dda-23e7cde03f15",
+  "revision": "release-6a42e610-bd18-41cc-9c3a-327cbe84790f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15885,6 +15885,17 @@
           "color": "",
           "price": 120,
           "image": "catalogue-images/2e15d306a9aad8c2a9ec4ca822b93baa753e5fb4.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-dc26852a-89e0-46ab-9c8d-bf030ab37659",
+          "name": "Net Vir Jou",
+          "sku": "2.48",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/d8f41f17d7615c9584f5ada54b1b685368df225f.jpg",
           "images": [],
           "stock": 5,
           "active": true
