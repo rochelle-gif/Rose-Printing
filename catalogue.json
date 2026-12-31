@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-15826159-fef6-49fa-95d5-1f567b6a6c46",
+  "revision": "release-0d93e7f9-7c5e-4bb4-b2d6-f8621dede60a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15792,6 +15792,42 @@
           "color": "",
           "price": 130,
           "image": "catalogue-images/5d22e3390ff025809d9c192f3da6ce614eb4c7ea.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-779755ed-243f-432f-8838-e6863be2f706",
+      "name": "Afrikaans Wording",
+      "sku": "",
+      "price": 120,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Afrikaans"
+      ],
+      "description": "(L)31cm x (W)10cm x (H)36cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-221fb732-928e-4981-84ae-41c32e7405a6",
+          "name": "Met Liefde Gegee",
+          "sku": "2.37",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/77ada30c06269c47cc9202f45872c69f45d19231.jpg",
           "images": [],
           "stock": 5,
           "active": true
