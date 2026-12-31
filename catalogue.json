@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a75032d3-7476-47e9-bf30-cf9336521c97",
+  "revision": "release-0b569550-d43e-47fc-8d49-2ddeabfb2b67",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14526,6 +14526,18 @@
           "image": "catalogue-images/45cf1023ea294ecb3a0030a64c6ec79cb98bfa3f.jpg",
           "images": [],
           "stock": 1,
+          "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-e9ce84f4-c910-42e3-9830-4bc641847d18",
+          "name": "Peach & White Flower",
+          "sku": "2",
+          "color": "#f6b0af",
+          "price": 25,
+          "image": "catalogue-images/9ff1f0ec740cb7048bc0e7b43596ce4a94160ecd.jpg",
+          "images": [],
+          "stock": 2,
           "colours": [],
           "active": true
         }
