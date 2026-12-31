@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-3201e18c-c982-44d7-9161-f0e90176d0f5",
+  "revision": "release-fee7dde3-915c-4f44-9f8e-56d962e2bf7d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -827,54 +827,6 @@
       "variants": []
     },
     {
-      "id": "p-1e3c4b80-a04b-4fa9-9f01-c7e291b51801",
-      "name": "Praying Woman",
-      "sku": "2.11",
-      "price": 120,
-      "department": "printing",
-      "collectionId": "tote-bags",
-      "subcategoryId": "tote-bags",
-      "printType": "DTF Printed",
-      "stock": 5,
-      "launchingSoon": false,
-      "promotion": false,
-      "categories": [
-        "Gifts"
-      ],
-      "description": "(L)31cm x (W)10cm x (H)36cm",
-      "image": "catalogue-images/aa25a70bdd08dfb0977cba243a6c84823801d781.jpg",
-      "frontImage": "",
-      "backImage": "",
-      "active": true,
-      "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
-      "id": "p-537f643a-1fd4-4fe3-9c2d-3f7dda31cec3",
-      "name": "Praying Hands",
-      "sku": "2.12",
-      "price": 120,
-      "department": "printing",
-      "collectionId": "tote-bags",
-      "subcategoryId": "tote-bags",
-      "printType": "DTF Printed",
-      "stock": 5,
-      "launchingSoon": false,
-      "promotion": false,
-      "categories": [
-        "Gifts"
-      ],
-      "description": "(L)31cm x (W)10cm x (H)36cm",
-      "image": "catalogue-images/7431a63fd98b166bbe293f83acc9689f419dc09a.jpg",
-      "frontImage": "",
-      "backImage": "",
-      "active": true,
-      "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
       "id": "p-a8c916cc-0ee0-4ff5-b738-521558ff376c",
       "name": "The Summer I Turned Pretty",
       "sku": "2.10",
@@ -1050,30 +1002,6 @@
       "variants": []
     },
     {
-      "id": "p-56452eb4-dd67-41e0-9eaf-a8a7cbfb1c55",
-      "name": "Just One More Chapter",
-      "sku": "2.17",
-      "price": 120,
-      "department": "printing",
-      "collectionId": "tote-bags",
-      "subcategoryId": "tote-bags",
-      "printType": "DTF Printed",
-      "stock": 5,
-      "launchingSoon": false,
-      "promotion": false,
-      "categories": [
-        "Book merch"
-      ],
-      "description": "(L)31cm x (W)10cm x (H)36cm",
-      "image": "catalogue-images/d473beda34d8a594844d8fb2e314b8cd38bb8a73.jpg",
-      "frontImage": "",
-      "backImage": "",
-      "active": true,
-      "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
-    },
-    {
       "id": "p-ccc6aaf5-a2b6-4b06-97f3-d75d27b8b160",
       "name": "GTA6",
       "sku": "",
@@ -1193,27 +1121,51 @@
     },
     {
       "id": "p-8eab1de3-8d66-4f42-a8bc-4b46c64972ef",
-      "name": "Books & Coffee",
+      "name": "Book",
       "sku": "2.14",
       "price": 120,
       "department": "printing",
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
-      "stock": 5,
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Book merch"
+        "Book merch",
+        "Gifts"
       ],
       "description": "(L)31cm x (W)10cm x (H)36cm",
-      "image": "catalogue-images/5c11d02ab7bb92cbee4348cba9f839aecbe407c3.jpg",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-16943311-fed4-4f85-9bc1-c14f749c0ecc",
+          "name": "Just One More Chapter",
+          "sku": "2.17",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/cbcc04443823d5dc01241e7d3bd1c57c59335815.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-296eaf03-b95f-4d62-8538-5ecd2034f837",
+          "name": "Books & Coffee & Pretty Things",
+          "sku": "2.14",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/a76c244723331ef08b91cff06be10a56c8fc9de3.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        }
+      ]
     },
     {
       "id": "p-5f3cfe70-8608-47fa-966f-e0e4ac5e4ed6",
