@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0b579f70-0fe7-4da3-a53b-c05890a56380",
+  "revision": "release-b9ee603a-538c-447f-a8c3-8e17bfca5114",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14680,7 +14680,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "(H)18cm",
+      "description": "Glass Straw Not Inculded",
       "image": "",
       "frontImage": "",
       "backImage": "",
@@ -14699,6 +14699,20 @@
           "stock": 1,
           "colours": [
             "Pink"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-d2a75ef4-fce9-43ba-bd99-48de4944b0a2",
+          "name": "Blue",
+          "sku": "38",
+          "color": "#7faacb",
+          "price": 25,
+          "image": "catalogue-images/00f55aa98e5c2366778f849f55f44bd87c603ea5.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Blue"
           ],
           "active": true
         }
