@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b318baa6-a6f4-43c5-acce-e491333484aa",
+  "revision": "release-9570f3c6-6676-4b6c-9987-894898a7914a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15680,6 +15680,17 @@
           "images": [],
           "stock": 5,
           "active": true
+        },
+        {
+          "id": "v-e1bcc3ca-d79a-42d3-b682-0cfa7de8be6c",
+          "name": "Walk By Faith",
+          "sku": "2.39",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/4366aa2bf8505555422c8275b27fa72c0076eaf4.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
         }
       ]
     },
@@ -15864,6 +15875,42 @@
           "color": "",
           "price": 130,
           "image": "catalogue-images/447ca57023a881a219b0251f1bc67584f78086d1.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-6c05bd00-369c-48cb-983a-2fb7e08afa13",
+      "name": "Legacy Of Gods",
+      "sku": "",
+      "price": 130,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "(L)31cm x (W)10cm x (H)36cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-306dc1c1-04e4-467d-8846-848a46a11614",
+          "name": "God Of Malice",
+          "sku": "2.40",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/bb5cf3cb7b1988a9359ffd27537331dbeefa2008.jpg",
           "images": [],
           "stock": 5,
           "active": true
