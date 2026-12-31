@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-67b75113-b4a4-4093-8dc5-010e80a86f10",
+  "revision": "release-c6b58b0c-38ac-4102-8156-8aa4cfc70cf0",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14921,20 +14921,6 @@
       "variantLabel": "Colour",
       "variants": [
         {
-          "id": "v-adae297e-57d2-40a6-b317-cce7b468b6f2",
-          "name": "Green Frog",
-          "sku": "48",
-          "color": "",
-          "price": 25,
-          "image": "catalogue-images/8f395455e6d6a3c320966908f83f348e9746f3e0.jpg",
-          "images": [],
-          "stock": 1,
-          "colours": [
-            "Green"
-          ],
-          "active": true
-        },
-        {
           "id": "v-4db06414-483f-41a6-99f0-510b0c5a1ede",
           "name": "Pink Rabbit",
           "sku": "49",
@@ -14945,6 +14931,20 @@
           "stock": 1,
           "colours": [
             "Pink"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-adae297e-57d2-40a6-b317-cce7b468b6f2",
+          "name": "Green Frog",
+          "sku": "48",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/8f395455e6d6a3c320966908f83f348e9746f3e0.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Green"
           ],
           "active": true
         },
