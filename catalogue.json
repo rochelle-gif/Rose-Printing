@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-14db341f-dca9-4f67-aea2-428973095320",
+  "revision": "release-d4a0df32-fe5f-4b48-849d-fc153f66134e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -461,7 +461,8 @@
     "Valentines",
     "Teacher",
     "Christelik",
-    "Kersfees"
+    "Kersfees",
+    "Halloween"
   ],
   "printTypes": [
     "UV Printed Wrap",
@@ -14461,7 +14462,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "Straw Not Included",
+      "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
       "backImage": "",
@@ -14680,7 +14681,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "Glass Straw Not Inculded",
+      "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
       "backImage": "",
@@ -14815,7 +14816,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "(H)18cm",
+      "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
       "backImage": "",
@@ -14891,7 +14892,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "(H)18cm",
+      "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
       "backImage": "",
@@ -14984,7 +14985,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "(H)18cm",
+      "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
       "backImage": "",
@@ -15078,7 +15079,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [],
-      "description": "(H)18cm",
+      "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
       "backImage": "",
@@ -15128,8 +15129,10 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
-      "description": "(H)18cm",
+      "categories": [
+        "Halloween"
+      ],
+      "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
       "backImage": "",
@@ -15244,7 +15247,7 @@
     {
       "id": "d-glass-can-cups--cup-accessories",
       "title": "Glass Can Cup Accessories",
-      "text": "(H)18cm",
+      "text": "Glass Straw Not Included",
       "link": "glass-can-cups/cup-accessories",
       "auto": "Glass Can Cup Accessories"
     },
