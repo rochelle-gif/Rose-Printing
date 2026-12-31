@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-afdfd9d8-8761-40ed-8fdf-0df7f7d369e4",
+  "revision": "release-e9ae0018-3529-4a05-b07b-2a1e357cf24d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15650,7 +15650,7 @@
       "id": "p-777d5ee7-bbbd-45d2-821a-f100302c9c3d",
       "name": "Christian",
       "sku": "",
-      "price": 130,
+      "price": 120,
       "department": "printing",
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
@@ -15675,10 +15675,10 @@
           "name": "God Is Good",
           "sku": "2.29",
           "color": "",
-          "price": null,
+          "price": 120,
           "image": "catalogue-images/0a3644ec342c42105befa5947d40138f913e3273.jpg",
           "images": [],
-          "stock": null,
+          "stock": 5,
           "active": true
         },
         {
@@ -15686,7 +15686,7 @@
           "name": "Bible & Flowers",
           "sku": "2.35",
           "color": "",
-          "price": 130,
+          "price": 120,
           "image": "catalogue-images/4d1d33b8b8fe4e88b42c9a64548e89d6b1ce0aa4.jpg",
           "images": [],
           "stock": 5,
@@ -15861,8 +15861,19 @@
           "name": "Met Liefde Gegee",
           "sku": "2.37",
           "color": "",
-          "price": 130,
+          "price": 120,
           "image": "catalogue-images/77ada30c06269c47cc9202f45872c69f45d19231.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-97c915a5-943a-441c-b4ad-fc8e2bf8652a",
+          "name": "Spesiaal Vir Jou",
+          "sku": "2.46",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/2e15d306a9aad8c2a9ec4ca822b93baa753e5fb4.jpg",
           "images": [],
           "stock": 5,
           "active": true
