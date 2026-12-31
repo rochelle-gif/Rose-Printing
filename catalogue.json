@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-aec66941-14af-4082-bd34-d88d408f3e26",
+  "revision": "release-99043b6a-ce34-4303-8b1c-3b0330b3876e",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14548,6 +14548,18 @@
           "color": "#6a3f72",
           "price": 25,
           "image": "catalogue-images/f868eee26e658f70f0837604c7e05d0f21b7e0f7.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-405c4fe4-9047-4db0-b008-4ca5aee1abda",
+          "name": "Pink Flower 2",
+          "sku": "6",
+          "color": "#f08fc1",
+          "price": 25,
+          "image": "catalogue-images/154ecf8c600824fff7b9b8a7bf90f854deb45d11.jpg",
           "images": [],
           "stock": 1,
           "colours": [],
