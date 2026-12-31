@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f0c7ae1c-ee85-4670-b745-238f2a773592",
+  "revision": "release-2047d7d1-fe6f-4b98-9214-dd2a870d369b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15060,6 +15060,57 @@
           "colours": [
             "White",
             "Black"
+          ],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-a21563d2-583c-4f47-b746-a94968241678",
+      "name": "Skull - Silicone Straw Topper",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "(H)18cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-cdca81d1-a445-40f8-b2e4-a538ee03021b",
+          "name": "Pink Skull",
+          "sku": "58",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/5af587e70eaacf6bb0b1e415cad0aacb212c7f3f.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Pink"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-2ad02ee7-5824-4e6a-8543-ae22ed98062f",
+          "name": "Purple Skull",
+          "sku": "59",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/c3b8c2316c026021d0ca62a9b1e56df47e8d0fca.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Purple"
           ],
           "active": true
         }
