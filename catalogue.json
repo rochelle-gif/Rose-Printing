@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-931530ca-5605-4857-b19b-b288055a95c9",
+  "revision": "release-fd52137f-74d8-43a2-81fa-9c87edd5dc95",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15849,6 +15849,18 @@
           "image": "catalogue-images/420ee805502c7bd95bd3511c0aa43c0f6b3880f3.jpg",
           "images": [],
           "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-93c1bbc1-39b6-4d67-89d4-1def51054c21",
+          "name": "Purple Flowes & Butterflies",
+          "sku": "2.54",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/4d1d120a960cba84f691ec14fe08373a04eecf60.jpg",
+          "images": [],
+          "stock": 5,
+          "colours": [],
           "active": true
         }
       ]
