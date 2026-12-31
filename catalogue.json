@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-2047d7d1-fe6f-4b98-9214-dd2a870d369b",
+  "revision": "release-14db341f-dca9-4f67-aea2-428973095320",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15111,6 +15111,121 @@
           "stock": 1,
           "colours": [
             "Purple"
+          ],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-00785dbb-8ee9-4b45-8d4e-fb0fa371cc05",
+      "name": "Halloween - Silicone Straw Topper",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "(H)18cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-2a05b14b-2bea-44e0-928b-127f63eb5290",
+          "name": "Halloween 1",
+          "sku": "60",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/efaadeea114aacc7cc1f0ada95bb353a8be27035.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Black",
+            "White"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-6ed13690-533b-4533-a585-d2becea23e9a",
+          "name": "Halloween 2",
+          "sku": "61",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/5c7ef97d558c8f3c0e10d7cec147404415f76d8a.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "White",
+            "Black",
+            "Pink"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-157a4136-0477-4c53-9816-a12ff82e84a2",
+          "name": "Halloween 3",
+          "sku": "62",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/b56bc0691fe89998a967df2d2fa39585edda0b63.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "White",
+            "Black"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-7aad77cf-b930-4508-af8e-d9ff74a931ed",
+          "name": "Halloween 4",
+          "sku": "63",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/f69bacac820a3cd52038d2b2b1636d6910c3c283.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Black",
+            "White",
+            "Blue"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-c066f4d3-562b-4027-8888-49733158a95a",
+          "name": "Halloween 5",
+          "sku": "64",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/819f0ddfe86c1239c8793615a0fdf31a334fe615.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "White",
+            "Black"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-03b1624f-6e32-4e67-b691-ae0fbad731c0",
+          "name": "Halloween 6",
+          "sku": "65",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/1ea1daf2b77fdf3da5e6cca9225f5101ab736e28.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Orange",
+            "Black"
           ],
           "active": true
         }
