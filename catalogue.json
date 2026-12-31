@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-199a55ea-1046-4a3b-a043-f796d84197f5",
+  "revision": "release-234d1141-72f5-4ff0-b475-bdc5e38a7bcb",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14478,7 +14478,9 @@
           "image": "catalogue-images/83974876a8e747db362680a6658eb4f0e4f6e409.jpg",
           "images": [],
           "stock": 1,
-          "colours": [],
+          "colours": [
+            "Pink"
+          ],
           "active": true
         },
         {
@@ -14490,7 +14492,9 @@
           "image": "catalogue-images/a6b207e23e16a56056fa023625af3cb6a62b21c3.jpg",
           "images": [],
           "stock": 1,
-          "colours": [],
+          "colours": [
+            "Green"
+          ],
           "active": true
         },
         {
@@ -14502,7 +14506,9 @@
           "image": "catalogue-images/827bc23a3c9a69f5efc8001245a7d7b00f2d4730.jpg",
           "images": [],
           "stock": 1,
-          "colours": [],
+          "colours": [
+            "White"
+          ],
           "active": true
         },
         {
@@ -14514,7 +14520,9 @@
           "image": "catalogue-images/57646a650650d44799c8646d23fe8263d24d3ae9.jpg",
           "images": [],
           "stock": 1,
-          "colours": [],
+          "colours": [
+            "Purple"
+          ],
           "active": true
         },
         {
@@ -14526,7 +14534,9 @@
           "image": "catalogue-images/45cf1023ea294ecb3a0030a64c6ec79cb98bfa3f.jpg",
           "images": [],
           "stock": 1,
-          "colours": [],
+          "colours": [
+            "White"
+          ],
           "active": true
         },
         {
@@ -14538,7 +14548,9 @@
           "image": "catalogue-images/9ff1f0ec740cb7048bc0e7b43596ce4a94160ecd.jpg",
           "images": [],
           "stock": 2,
-          "colours": [],
+          "colours": [
+            "Peach"
+          ],
           "active": true
         },
         {
@@ -14550,7 +14562,9 @@
           "image": "catalogue-images/f868eee26e658f70f0837604c7e05d0f21b7e0f7.jpg",
           "images": [],
           "stock": 1,
-          "colours": [],
+          "colours": [
+            "Purple"
+          ],
           "active": true
         },
         {
@@ -14562,7 +14576,9 @@
           "image": "catalogue-images/154ecf8c600824fff7b9b8a7bf90f854deb45d11.jpg",
           "images": [],
           "stock": 1,
-          "colours": [],
+          "colours": [
+            "Pink"
+          ],
           "active": true
         },
         {
@@ -14574,7 +14590,9 @@
           "image": "catalogue-images/a838cc08af9e0a6b9dbd54bfe81f83079cc9891c.jpg",
           "images": [],
           "stock": 1,
-          "colours": [],
+          "colours": [
+            "Purple"
+          ],
           "active": true
         },
         {
@@ -14586,7 +14604,9 @@
           "image": "catalogue-images/b39c03732397bf76120c9d2acdca48a33c28d9c5.jpg",
           "images": [],
           "stock": 2,
-          "colours": [],
+          "colours": [
+            "Purple"
+          ],
           "active": true
         },
         {
@@ -14598,7 +14618,9 @@
           "image": "catalogue-images/7375ab73f8b6078564909a6e291dac3cbe032091.jpg",
           "images": [],
           "stock": 1,
-          "colours": [],
+          "colours": [
+            "White"
+          ],
           "active": true
         },
         {
@@ -14610,7 +14632,9 @@
           "image": "catalogue-images/ae374eec9f185b86bee52f0a72bc421cf4306988.jpg",
           "images": [],
           "stock": 1,
-          "colours": [],
+          "colours": [
+            "White"
+          ],
           "active": true
         },
         {
@@ -14622,7 +14646,9 @@
           "image": "catalogue-images/e45cd0e81c120891f81cef3be4260fc0533927ae.jpg",
           "images": [],
           "stock": 2,
-          "colours": [],
+          "colours": [
+            "Yellow"
+          ],
           "active": true
         }
       ]
