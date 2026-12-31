@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-6a42e610-bd18-41cc-9c3a-327cbe84790f",
+  "revision": "release-ac840731-101b-4fa8-8bba-1008e8515c17",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15925,6 +15925,17 @@
       "demo": false,
       "variantLabel": "Designs",
       "variants": [
+        {
+          "id": "v-c29ecfe3-1608-4f2e-bd2d-2c38b0efc5b5",
+          "name": "Unicorn",
+          "sku": "2.49",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/709d3266ab5e199a9f33a58b7d2559294801a638.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
         {
           "id": "v-c9d21d0b-cb09-4366-9036-ea4ccd50d400",
           "name": "The Simpsons",
