@@ -8,6 +8,10 @@
     {
       "name": "Peach",
       "look": "#ffb5af"
+    },
+    {
+      "name": "Brown",
+      "look": "#aa7942"
     }
   ],
   "collections": [
@@ -444,7 +448,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d4a0df32-fe5f-4b48-849d-fc153f66134e",
+  "revision": "release-2a0662de-7c75-4f8c-95b3-df6a4623b215",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15230,6 +15234,72 @@
             "Orange",
             "Black"
           ],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-505cf03b-ca6d-467a-b457-38b7fb46dfcc",
+      "name": "Christmas - Silicone Straw Topper",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christmas"
+      ],
+      "description": "Glass Straw Not Included",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-0933ad03-600f-468c-a454-673576922650",
+          "name": "Christmas 1",
+          "sku": "66",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/e5b2c1c088b2d424f66e77730c131d62d206f93c.jpg",
+          "images": [],
+          "stock": 2,
+          "colours": [
+            "Red",
+            "Green"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-736a8706-6d3c-4f0f-8c5a-a24750bdd460",
+          "name": "Christmas 2",
+          "sku": "67",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/57c7db21dbb606306129460b2db6f85df9f703aa.jpg",
+          "images": [],
+          "stock": 2,
+          "colours": [
+            "Green",
+            "Red"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-0b148e17-b320-49ba-ad88-4cd1f6ce304f",
+          "name": "Christmas 3",
+          "sku": "68",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/82be27f84a07b2ccce40ab4358789f1f37879e54.jpg",
+          "images": [],
+          "stock": 2,
           "active": true
         }
       ]
