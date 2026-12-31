@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1b79b31c-e601-4f2d-a883-1f5ed437d986",
+  "revision": "release-0d43caf5-85c2-4a3d-8f0c-ec50258504a4",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15291,8 +15291,7 @@
           "images": [],
           "stock": 2,
           "colours": [
-            "Red",
-            "Green"
+            "Red"
           ],
           "active": true
         },
