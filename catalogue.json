@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-b9ee603a-538c-447f-a8c3-8e17bfca5114",
+  "revision": "release-8a0a87dd-f2f4-4c43-9213-cff840431724",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14713,6 +14713,31 @@
           "stock": 1,
           "colours": [
             "Blue"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-508eace6-f82f-4c59-9d41-8b8d0e8a5e02",
+          "name": "Pink Angle",
+          "sku": "39",
+          "color": "#e99bb3",
+          "price": 25,
+          "image": "catalogue-images/cab19f464f5c55be7119db868cbe10b66e749522.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-94dbd45e-2b67-43ec-bbc5-a5ab4e0befd0",
+          "name": "White & Pink Angle",
+          "sku": "40",
+          "color": "#f8f9f6",
+          "price": 25,
+          "image": "catalogue-images/18ed2e0a1549a2b1e5136d702bac48f30f716df8.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "White"
           ],
           "active": true
         }
