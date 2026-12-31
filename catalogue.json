@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fee7dde3-915c-4f44-9f8e-56d962e2bf7d",
+  "revision": "release-2d867dbd-7f6e-4c14-ba8d-20425eda1c04",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1217,27 +1217,39 @@
     },
     {
       "id": "p-8961f64e-1254-4a0f-aba9-8d42df67c2c8",
-      "name": "Nightmare Before Christmas",
-      "sku": "2.20",
-      "price": 120,
+      "name": "Christmas",
+      "sku": "",
+      "price": 130,
       "department": "printing",
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
-      "stock": 5,
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
         "Christmas"
       ],
       "description": "(L)31cm x (W)10cm x (H)36cm",
-      "image": "catalogue-images/4779490d0b7a7bc7befd7ce94ac0f7bf0aa8db66.jpg",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-937bc6f8-e452-47e8-98db-def7e946e7d8",
+          "name": "Nightmare Before Christmas",
+          "sku": "2.20",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/55061746669c2e0386e2b5ca0ee3b587843ff583.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        }
+      ]
     },
     {
       "id": "p-27180037-d6b0-4372-8a4a-6f7e5ed681b3",
