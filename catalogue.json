@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1941b590-9749-4f32-9f2c-892f5a16259a",
+  "revision": "release-ef3bc4f9-7ce8-453a-9bd5-a3e3aedfeb88",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -12358,7 +12358,7 @@
             "catalogue-images/7a6b9807e270ec7b43a4a4845258c3c1a5e99f8a.jpg",
             "catalogue-images/6fb69e5e48b9adb046b839b0fbaef3ca6ac56540.jpg"
           ],
-          "stock": 2,
+          "stock": 1,
           "active": true
         }
       ]
