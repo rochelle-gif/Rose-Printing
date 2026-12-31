@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1b8c83c8-9c2e-4570-b425-d9d7644d2ed3",
+  "revision": "release-d3487b0a-8e94-424c-bb0e-2a8551d30e6b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -10893,7 +10893,7 @@
       "id": "p-a554a76c-e3a2-441c-8e21-beec21c79c52",
       "name": "Christelik",
       "sku": "",
-      "price": 130,
+      "price": 120,
       "department": "printing",
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
@@ -10918,7 +10918,7 @@
           "name": "Jesus Is Lief Vir Jou",
           "sku": "2.27",
           "color": "",
-          "price": 130,
+          "price": 120,
           "image": "catalogue-images/25f8f4abe3c86d416c58f6af848289a8d8bed8fd.jpg",
           "images": [],
           "stock": 3,
@@ -10929,7 +10929,7 @@
           "name": "Wandel Deur Geloof",
           "sku": "2.28",
           "color": "",
-          "price": 130,
+          "price": 120,
           "image": "catalogue-images/4d167b960915f7fe6434b0421d971b9ab7f37a2f.jpg",
           "images": [],
           "stock": 3,
@@ -10940,10 +10940,21 @@
           "name": "Die Here Is My Herder",
           "sku": "2.15",
           "color": "",
-          "price": 130,
+          "price": 120,
           "image": "catalogue-images/4d73e3392c84f50ff3b2f02d7545fbbff478d0ff.jpg",
           "images": [],
           "stock": 3,
+          "active": true
+        },
+        {
+          "id": "v-5a478f6e-4e52-4e66-ace7-0d45c26a5f45",
+          "name": "Hy Maak My Paaie Glyk",
+          "sku": "2.44",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/0caca52903d294c162e4fe1543f2a2ba5ec07cb0.jpg",
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
@@ -15849,7 +15860,7 @@
       "id": "p-9fe94a1b-2fc3-4288-ac46-5e178fa91c91",
       "name": "Kids",
       "sku": "",
-      "price": 130,
+      "price": 120,
       "department": "printing",
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
@@ -15897,6 +15908,17 @@
           "color": "",
           "price": 120,
           "image": "catalogue-images/8c98517a0e6ddf314837fbc6019995b40763f8b9.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-a3a3ba82-d028-4dda-b19b-96e303081a78",
+          "name": "Tangled",
+          "sku": "2.43",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/82867852a95f02e79e403da397fb0d13e8a9e154.jpg",
           "images": [],
           "stock": 5,
           "active": true
