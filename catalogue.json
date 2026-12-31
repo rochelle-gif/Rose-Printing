@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-99043b6a-ce34-4303-8b1c-3b0330b3876e",
+  "revision": "release-60d5b890-5aa2-4018-99f9-43976a2e3d0f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14560,6 +14560,30 @@
           "color": "#f08fc1",
           "price": 25,
           "image": "catalogue-images/154ecf8c600824fff7b9b8a7bf90f854deb45d11.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-17e03068-3ad9-4663-8cb8-4ec6d631d195",
+          "name": "Purple Flower 3",
+          "sku": "7",
+          "color": "#9a5aa4",
+          "price": 25,
+          "image": "catalogue-images/a838cc08af9e0a6b9dbd54bfe81f83079cc9891c.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-9d8e79f0-4924-4192-9517-af663de14dcb",
+          "name": "Purple & White Flower",
+          "sku": "8",
+          "color": "#a45eaa",
+          "price": 25,
+          "image": "catalogue-images/b39c03732397bf76120c9d2acdca48a33c28d9c5.jpg",
           "images": [],
           "stock": 1,
           "colours": [],
