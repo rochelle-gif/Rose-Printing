@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-384a7d37-4ee9-442b-a791-68b136d28c3f",
+  "revision": "release-9d16eace-1c18-49c1-b630-b242ea15e91b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15631,6 +15631,43 @@
           "colours": [
             "Green"
           ],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-777d5ee7-bbbd-45d2-821a-f100302c9c3d",
+      "name": "Christian",
+      "sku": "",
+      "price": 130,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Christian",
+        "English"
+      ],
+      "description": "(L)31cm x (W)10cm x (H)36cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-989f986f-e900-4520-8ca5-70825d915feb",
+          "name": "God Is Good",
+          "sku": "2.29",
+          "color": "",
+          "price": null,
+          "image": "catalogue-images/0a3644ec342c42105befa5947d40138f913e3273.jpg",
+          "images": [],
+          "stock": null,
           "active": true
         }
       ]
