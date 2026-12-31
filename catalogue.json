@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9b043a00-b677-41c0-a2c7-a3a33ac77f04",
+  "revision": "release-4ca6d468-0103-44c6-a0d4-9b51fb384c6f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -10951,27 +10951,51 @@
     },
     {
       "id": "p-a554a76c-e3a2-441c-8e21-beec21c79c52",
-      "name": "Jesus Is Lief Vir Jou",
-      "sku": "2.27",
-      "price": 120,
+      "name": "Christelik",
+      "sku": "",
+      "price": 130,
       "department": "printing",
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
       "printType": "DTF Printed",
-      "stock": 5,
+      "stock": null,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
+        "Afrikaans",
         "Christelik"
       ],
       "description": "(L)31cm x (W)10cm x (H)36cm",
-      "image": "catalogue-images/3674b57c25eeca7dfe209bc2d95be4044c71d7be.jpg",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-f65c164f-e5e8-4d85-891a-3af5bebb921d",
+          "name": "Jesus Is Lief Vir Jou",
+          "sku": "2.27",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/25f8f4abe3c86d416c58f6af848289a8d8bed8fd.jpg",
+          "images": [],
+          "stock": 3,
+          "active": true
+        },
+        {
+          "id": "v-7d7ee878-79f5-4912-ad45-a2cc7b3adc9b",
+          "name": "Wandel Deur Geloof",
+          "sku": "2.28",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/4d167b960915f7fe6434b0421d971b9ab7f37a2f.jpg",
+          "images": [],
+          "stock": 3,
+          "active": true
+        }
+      ]
     },
     {
       "id": "p-326aaec3-41a9-40b8-a637-313c7bfb39c4",
