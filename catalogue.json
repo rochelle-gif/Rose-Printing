@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-8934175c-8d35-428c-a029-b027deefd171",
+  "revision": "release-1b79b31c-e601-4f2d-a883-1f5ed437d986",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15507,6 +15507,129 @@
           "stock": 1,
           "colours": [
             "Clear"
+          ],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-db3c7929-b230-42ca-ba17-8198ac3e3466",
+      "name": "Silicone Straw Topper 2",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "Glass Straw Not Included",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-9b9d5fbf-a9ea-47f4-ad8e-6b905280c4e2",
+          "name": "Orange Topper",
+          "sku": "80",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/016c09d0978dcb9624a146b35b01368ce12ffff3.jpg",
+          "images": [],
+          "stock": 3,
+          "colours": [
+            "Orange"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-353ee771-ecb4-4fad-bb04-504cb72fcbe4",
+          "name": "Green Topper",
+          "sku": "81",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/175b8cf186bd4993f1ed13df342a77b6003159af.jpg",
+          "images": [],
+          "stock": 2,
+          "colours": [
+            "Green"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-2c2a5d6c-0c4b-4de5-a4c3-16eef36fdf6f",
+          "name": "Red Straw Topper",
+          "sku": "82",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/d85c671a0fa75c08bde640170366108b61ad3177.jpg",
+          "images": [],
+          "stock": 3,
+          "colours": [
+            "Red"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-52af7bca-1ab5-4b92-8d39-8e60d900b94f",
+          "name": "Blue Straw Topper",
+          "sku": "83",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/df25761595a706b8492f2472bcfc81fb9396ad92.jpg",
+          "images": [],
+          "stock": 2,
+          "colours": [
+            "Blue"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-c8658693-de2a-4e97-991b-d1a602811746",
+          "name": "Pink Straw Topper",
+          "sku": "84",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/7c7ad22389f68411b6130e7d688ef03812240e52.jpg",
+          "images": [],
+          "stock": 3,
+          "colours": [
+            "Pink"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-121b89d3-a913-46ec-8fbe-cf7dd13cc9c8",
+          "name": "Black Straw Topper",
+          "sku": "85",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/2043137b319af38ebd830d406256bd65f7271687.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Black"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-ccb06f1d-9ff5-453f-86ef-3c46e783cb9d",
+          "name": "Yellow Straw Topper",
+          "sku": "86",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/e7a4cec6f63a44a6960eeafde9f3d2532f98f877.jpg",
+          "images": [],
+          "stock": 3,
+          "colours": [
+            "Yellow"
           ],
           "active": true
         }
