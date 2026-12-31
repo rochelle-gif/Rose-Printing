@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-a140ed7e-0ecd-43f0-a95d-94d70cf76d56",
+  "revision": "release-26e3dec6-cd0f-4a16-98b3-eda6249318fb",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14648,6 +14648,43 @@
           "stock": 2,
           "colours": [
             "Yellow"
+          ],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-d4f14e6a-d07d-45f9-9aa4-8bc0978f3e2c",
+      "name": "Silicone Straw Topper - Angel",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "(H)18cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-a40cbd39-e2a1-4fac-91f3-150db305d374",
+          "name": "Pink & White Angle",
+          "sku": "37",
+          "color": "#d88499",
+          "price": 25,
+          "image": "catalogue-images/0018a6c14e827c99ef19692d7acb10c991f79d53.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Pink"
           ],
           "active": true
         }
