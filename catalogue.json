@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-0b569550-d43e-47fc-8d49-2ddeabfb2b67",
+  "revision": "release-aec66941-14af-4082-bd34-d88d408f3e26",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14538,6 +14538,18 @@
           "image": "catalogue-images/9ff1f0ec740cb7048bc0e7b43596ce4a94160ecd.jpg",
           "images": [],
           "stock": 2,
+          "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-07eac392-0b7a-4596-aa29-1beb029eed23",
+          "name": "Purple Flower 2",
+          "sku": "4",
+          "color": "#6a3f72",
+          "price": 25,
+          "image": "catalogue-images/f868eee26e658f70f0837604c7e05d0f21b7e0f7.jpg",
+          "images": [],
+          "stock": 1,
           "colours": [],
           "active": true
         }
