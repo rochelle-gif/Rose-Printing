@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-26e3dec6-cd0f-4a16-98b3-eda6249318fb",
+  "revision": "release-0b579f70-0fe7-4da3-a53b-c05890a56380",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14648,6 +14648,20 @@
           "stock": 2,
           "colours": [
             "Yellow"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-8cacba0b-df4c-4956-9185-706c3a207639",
+          "name": "Purple Flower 4",
+          "sku": "36",
+          "color": "#e09ce5",
+          "price": 25,
+          "image": "catalogue-images/4e87efe6fe30f038e2fcbec29322deccff032459.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Purple"
           ],
           "active": true
         }
