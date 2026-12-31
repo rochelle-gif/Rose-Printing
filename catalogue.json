@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fa76a9e2-3db5-4656-9508-5e4334f08817",
+  "revision": "release-b21914e5-c2c8-49c1-a7e0-aa55ed6159c7",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15640,6 +15640,45 @@
           "stock": 3,
           "colours": [
             "Yellow"
+          ],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-f751d968-0cd2-4bfa-ab76-2c29620b9411",
+      "name": "Bow - Silicone Straw Topper",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "Glass Straw Not Included",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-ab4bd354-cc8a-45e5-a537-54d6bd22865a",
+          "name": "Green Bow",
+          "sku": "41",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/dcd112084f5493b00db7e3e0ab85d845e3b1650d.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Green"
           ],
           "active": true
         }
