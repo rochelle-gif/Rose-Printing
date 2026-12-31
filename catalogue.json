@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-366dae40-55df-4e10-b185-b7e0b66c2733",
+  "revision": "release-21b9804d-619f-40ba-8544-5e21fa4b7aac",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15282,6 +15282,21 @@
       "variantLabel": "Colour",
       "variants": [
         {
+          "id": "v-0b148e17-b320-49ba-ad88-4cd1f6ce304f",
+          "name": "Christmas 3",
+          "sku": "68",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/82be27f84a07b2ccce40ab4358789f1f37879e54.jpg",
+          "images": [],
+          "stock": 2,
+          "colours": [
+            "Brown",
+            "Red"
+          ],
+          "active": true
+        },
+        {
           "id": "v-0933ad03-600f-468c-a454-673576922650",
           "name": "Christmas 1",
           "sku": "66",
@@ -15311,17 +15326,17 @@
           "active": true
         },
         {
-          "id": "v-0b148e17-b320-49ba-ad88-4cd1f6ce304f",
-          "name": "Christmas 3",
-          "sku": "68",
+          "id": "v-d94c6bbb-b7f2-474a-adab-1b3cac8a6ada",
+          "name": "Christmas 5",
+          "sku": "70",
           "color": "",
           "price": 25,
-          "image": "catalogue-images/82be27f84a07b2ccce40ab4358789f1f37879e54.jpg",
+          "image": "catalogue-images/5777cf87533275d17dcd6a3eb98b6282c8ee3289.jpg",
           "images": [],
           "stock": 2,
           "colours": [
-            "Brown",
-            "Red"
+            "Red",
+            "Brown"
           ],
           "active": true
         },
@@ -15332,21 +15347,6 @@
           "color": "",
           "price": 25,
           "image": "catalogue-images/deb4bb79346aecc8ebac1c9625e4f6f148e3b830.jpg",
-          "images": [],
-          "stock": 2,
-          "colours": [
-            "Red",
-            "Brown"
-          ],
-          "active": true
-        },
-        {
-          "id": "v-d94c6bbb-b7f2-474a-adab-1b3cac8a6ada",
-          "name": "Christmas 5",
-          "sku": "70",
-          "color": "",
-          "price": 25,
-          "image": "catalogue-images/5777cf87533275d17dcd6a3eb98b6282c8ee3289.jpg",
           "images": [],
           "stock": 2,
           "colours": [
@@ -15426,20 +15426,6 @@
       "variantLabel": "Colour",
       "variants": [
         {
-          "id": "v-28761481-9467-4471-a222-24eb320512bc",
-          "name": "Blue Straw Topper",
-          "sku": "74",
-          "color": "",
-          "price": 25,
-          "image": "catalogue-images/817a5d787ca850f825702d73646ba485047fab43.jpg",
-          "images": [],
-          "stock": 4,
-          "colours": [
-            "Blue"
-          ],
-          "active": true
-        },
-        {
           "id": "v-61ddf510-541b-4868-929d-a8a43d936a2a",
           "name": "Pink Straw Topper",
           "sku": "75",
@@ -15450,6 +15436,20 @@
           "stock": 1,
           "colours": [
             "Pink"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-28761481-9467-4471-a222-24eb320512bc",
+          "name": "Blue Straw Topper",
+          "sku": "74",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/817a5d787ca850f825702d73646ba485047fab43.jpg",
+          "images": [],
+          "stock": 4,
+          "colours": [
+            "Blue"
           ],
           "active": true
         },
