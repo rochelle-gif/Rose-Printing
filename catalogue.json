@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-195d99d5-9465-43b4-b081-d78c2e34bf32",
+  "revision": "release-f0c7ae1c-ee85-4670-b745-238f2a773592",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14966,6 +14966,100 @@
           "stock": 1,
           "colours": [
             "White"
+          ],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-a493e08c-1440-4d77-86df-86b0c56da921",
+      "name": "Miscellaneous - Silicone Straw Topper",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "(H)18cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-76cf2d21-342c-421b-a306-42b3d3eb3b0b",
+          "name": "Pink & White Light Baloon",
+          "sku": "53",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/7070cce2d39520e057f9c9466609090628ca07d1.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Pink"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-52b5f5ed-22d9-4c17-b027-adf4d42a4368",
+          "name": "Pink Candy",
+          "sku": "54",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/7477deff501b2c267ef3e9d910b66bccf8321062.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Pink"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-0c2e3a57-58d4-45aa-9948-0ad2d6750ca8",
+          "name": "Pink Apple",
+          "sku": "55",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/475a0701a05caf39978b057cc3f5caf35e91780d.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Pink"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-a0366c31-c802-4e11-9df3-3d629ba57f37",
+          "name": "Rainbow",
+          "sku": "56",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/bc1b1c1843682a53ebd729a1439492c25dc6f6b9.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Mix Coloured"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-095bd18d-dffb-40a7-9310-60c7d4025f0f",
+          "name": "Soccker Ball",
+          "sku": "57",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/460ce3c4382ef4341b214ea1eba36ecf3fc86acc.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "White",
+            "Black"
           ],
           "active": true
         }
