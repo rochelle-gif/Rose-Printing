@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-78fcd3aa-9d1b-4c27-99c2-05cb747c1fe5",
+  "revision": "release-6c692044-48a8-4e62-a0fc-2eae21daea83",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14782,6 +14782,17 @@
       "variantLabel": "Colour",
       "variants": [
         {
+          "id": "v-f0a4de5c-f686-42ae-897d-374689a61329",
+          "name": "Pink & Purple Butterfly",
+          "sku": "42",
+          "color": "#8972b6",
+          "price": 25,
+          "image": "catalogue-images/6194c2bb24c4e161a5a9f74544e0b04d2cb1d925.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        },
+        {
           "id": "v-96b687d5-c79e-41bb-8cfc-2da2f3d7e2ed",
           "name": "Green Butterfly",
           "sku": "41",
@@ -14793,17 +14804,6 @@
           "colours": [
             "Green"
           ],
-          "active": true
-        },
-        {
-          "id": "v-f0a4de5c-f686-42ae-897d-374689a61329",
-          "name": "Pink & Purple Butterfly",
-          "sku": "42",
-          "color": "#8972b6",
-          "price": 25,
-          "image": "catalogue-images/6194c2bb24c4e161a5a9f74544e0b04d2cb1d925.jpg",
-          "images": [],
-          "stock": 1,
           "active": true
         },
         {
@@ -14843,6 +14843,20 @@
       "variantLabel": "Colour",
       "variants": [
         {
+          "id": "v-06e14675-7ba6-4d41-9826-698a0c845473",
+          "name": "Pink & Black Heart",
+          "sku": "46",
+          "color": "#de3e76",
+          "price": 25,
+          "image": "catalogue-images/454128b25461491397cb416ccce18018e2b39ca4.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Pink"
+          ],
+          "active": true
+        },
+        {
           "id": "v-47926b06-c62b-4930-9b75-f15ed63d4a42",
           "name": "Blue & Black Heart",
           "sku": "44",
@@ -14867,20 +14881,6 @@
           "stock": 1,
           "colours": [
             "Black"
-          ],
-          "active": true
-        },
-        {
-          "id": "v-06e14675-7ba6-4d41-9826-698a0c845473",
-          "name": "Pink & Black Heart",
-          "sku": "46",
-          "color": "#de3e76",
-          "price": 25,
-          "image": "catalogue-images/454128b25461491397cb416ccce18018e2b39ca4.jpg",
-          "images": [],
-          "stock": 1,
-          "colours": [
-            "Pink"
           ],
           "active": true
         },
@@ -15016,12 +15016,12 @@
       "variantLabel": "Colour",
       "variants": [
         {
-          "id": "v-76cf2d21-342c-421b-a306-42b3d3eb3b0b",
-          "name": "Pink & White Light Baloon",
-          "sku": "53",
+          "id": "v-52b5f5ed-22d9-4c17-b027-adf4d42a4368",
+          "name": "Pink Candy",
+          "sku": "54",
           "color": "",
           "price": 25,
-          "image": "catalogue-images/7070cce2d39520e057f9c9466609090628ca07d1.jpg",
+          "image": "catalogue-images/7477deff501b2c267ef3e9d910b66bccf8321062.jpg",
           "images": [],
           "stock": 1,
           "colours": [
@@ -15030,12 +15030,12 @@
           "active": true
         },
         {
-          "id": "v-52b5f5ed-22d9-4c17-b027-adf4d42a4368",
-          "name": "Pink Candy",
-          "sku": "54",
+          "id": "v-76cf2d21-342c-421b-a306-42b3d3eb3b0b",
+          "name": "Pink & White Light Baloon",
+          "sku": "53",
           "color": "",
           "price": 25,
-          "image": "catalogue-images/7477deff501b2c267ef3e9d910b66bccf8321062.jpg",
+          "image": "catalogue-images/7070cce2d39520e057f9c9466609090628ca07d1.jpg",
           "images": [],
           "stock": 1,
           "colours": [
