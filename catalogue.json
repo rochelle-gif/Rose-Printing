@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9d16eace-1c18-49c1-b630-b242ea15e91b",
+  "revision": "release-f55bcf97-2b27-4bea-89bf-d2a9c83ee3e9",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15668,6 +15668,40 @@
           "image": "catalogue-images/0a3644ec342c42105befa5947d40138f913e3273.jpg",
           "images": [],
           "stock": null,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-e059e6a6-2be4-42d0-b45f-d02defb9a29f",
+      "name": "Gift",
+      "sku": "",
+      "price": 130,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "(L)31cm x (W)10cm x (H)36cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Designs",
+      "variants": [
+        {
+          "id": "v-e263e667-4d50-4412-9af3-b8c972dd8bd6",
+          "name": "Mixed Flower Vase",
+          "sku": "2.30",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/4f460b0c579f7d54cc6e070670457601cfc02f1e.jpg",
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
