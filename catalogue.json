@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-dad72f8f-fd1b-4036-8b32-d384eebf8056",
+  "revision": "release-fa76a9e2-3db5-4656-9508-5e4334f08817",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14814,20 +14814,6 @@
           "image": "catalogue-images/6194c2bb24c4e161a5a9f74544e0b04d2cb1d925.jpg",
           "images": [],
           "stock": 1,
-          "active": true
-        },
-        {
-          "id": "v-96b687d5-c79e-41bb-8cfc-2da2f3d7e2ed",
-          "name": "Green Bow",
-          "sku": "41",
-          "color": "#6e8436",
-          "price": 25,
-          "image": "catalogue-images/1678d2ca6f6ed09c36984b7ec7332e5b498b7790.jpg",
-          "images": [],
-          "stock": 1,
-          "colours": [
-            "Green"
-          ],
           "active": true
         },
         {
