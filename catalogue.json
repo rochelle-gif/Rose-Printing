@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-3f2fd6a0-17e1-4730-863c-42082eeb8665",
+  "revision": "release-a75032d3-7476-47e9-bf30-cf9336521c97",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14500,6 +14500,30 @@
           "color": "#ececec",
           "price": 25,
           "image": "catalogue-images/827bc23a3c9a69f5efc8001245a7d7b00f2d4730.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-79cabe8e-1a26-4eae-ba86-590ba01bfaf4",
+          "name": "Purple Flower",
+          "sku": "5",
+          "color": "#ab6dcf",
+          "price": 25,
+          "image": "catalogue-images/57646a650650d44799c8646d23fe8263d24d3ae9.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-5ed9d4e1-a185-42fb-ac9c-cfbe9a19df52",
+          "name": "White & Yellow Flower",
+          "sku": "10",
+          "color": "#ecebe9",
+          "price": 25,
+          "image": "catalogue-images/45cf1023ea294ecb3a0030a64c6ec79cb98bfa3f.jpg",
           "images": [],
           "stock": 1,
           "colours": [],
