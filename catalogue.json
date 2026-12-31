@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9570f3c6-6676-4b6c-9987-894898a7914a",
+  "revision": "release-1b8c83c8-9c2e-4570-b425-d9d7644d2ed3",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15849,7 +15849,7 @@
       "id": "p-9fe94a1b-2fc3-4288-ac46-5e178fa91c91",
       "name": "Kids",
       "sku": "",
-      "price": 120,
+      "price": 130,
       "department": "printing",
       "collectionId": "tote-bags",
       "subcategoryId": "tote-bags",
@@ -15873,8 +15873,30 @@
           "name": "The Simpsons",
           "sku": "2.38",
           "color": "",
-          "price": 130,
+          "price": 120,
           "image": "catalogue-images/447ca57023a881a219b0251f1bc67584f78086d1.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-86457a77-04a8-4d7b-b017-3ef32ebee493",
+          "name": "Lilo & Stitch",
+          "sku": "2.41",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/e224df7d0ac69ad7e2cb8c058b08cd150ed6e812.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-20e7d38b-dc44-470a-a723-f440aadc75b1",
+          "name": "Frozen",
+          "sku": "2.42",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/8c98517a0e6ddf314837fbc6019995b40763f8b9.jpg",
           "images": [],
           "stock": 5,
           "active": true
