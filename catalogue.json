@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e9ae0018-3529-4a05-b07b-2a1e357cf24d",
+  "revision": "release-113426d4-d201-4247-849e-68e8a683b2c3",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -10953,6 +10953,17 @@
           "color": "",
           "price": 120,
           "image": "catalogue-images/0caca52903d294c162e4fe1543f2a2ba5ec07cb0.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-5c181492-6739-4f4c-a613-7269641cfdc7",
+          "name": "God Is Goed",
+          "sku": "2.47",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/060d44514b41ebf86c4847bac3611d5443247cda.jpg",
           "images": [],
           "stock": 5,
           "active": true
