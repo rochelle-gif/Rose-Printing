@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fa63c8eb-6b85-40f8-b95c-bc36391f816e",
+  "revision": "release-5b351d7b-987d-4dc0-a4d6-e58c19cc0521",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14739,6 +14739,65 @@
           "colours": [
             "White"
           ],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-e2c3e9cf-11cf-469c-b266-c3763ea9ae10",
+      "name": "Butterly - Silicone Straw Topper",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Glass Straw Not Included",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-96b687d5-c79e-41bb-8cfc-2da2f3d7e2ed",
+          "name": "Green Butterfly",
+          "sku": "41",
+          "color": "#6e8436",
+          "price": 25,
+          "image": "catalogue-images/1678d2ca6f6ed09c36984b7ec7332e5b498b7790.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Green"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-f0a4de5c-f686-42ae-897d-374689a61329",
+          "name": "Pink & Purple Butterfly",
+          "sku": "42",
+          "color": "#8972b6",
+          "price": 25,
+          "image": "catalogue-images/6194c2bb24c4e161a5a9f74544e0b04d2cb1d925.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-19640207-7667-48c6-a930-ef4668c24524",
+          "name": "Pink Butterfly",
+          "sku": "43",
+          "color": "#bc3d71",
+          "price": 25,
+          "image": "catalogue-images/f271e29dabe754915726bb15df24c806f00d1ec4.jpg",
+          "images": [],
+          "stock": 1,
           "active": true
         }
       ]
