@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-fd52137f-74d8-43a2-81fa-9c87edd5dc95",
+  "revision": "release-7848c8d3-2225-48d6-8e91-dee094d04d8c",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15861,6 +15861,17 @@
           "images": [],
           "stock": 5,
           "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-54012d37-de4b-486f-803e-dd8b90ddee51",
+          "name": "Dove & Flowers",
+          "sku": "2.55",
+          "color": "",
+          "price": 120,
+          "image": "catalogue-images/1ddeadeaf5e9b0d3cd3359afbec18a0d878fb0e2.jpg",
+          "images": [],
+          "stock": 5,
           "active": true
         }
       ]
