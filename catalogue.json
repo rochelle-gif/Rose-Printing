@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-621e8d0e-94e3-4371-90f4-1f5109962667",
+  "revision": "release-c4fdd809-b434-4841-9d2d-b7260e14e920",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14523,6 +14523,41 @@
           "colours": [
             "Purple"
           ],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-b5d46b1e-6122-44cf-82a5-95dad3c7b960",
+      "name": "Silicone Straw Topper - Flower",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Straw Not Included",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-ff988aaa-d1d9-4263-a283-54aa3635399c",
+          "name": "Green Floer",
+          "sku": "5",
+          "color": "#84a955",
+          "price": 25,
+          "image": "catalogue-images/a6b207e23e16a56056fa023625af3cb6a62b21c3.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [],
           "active": true
         }
       ]
