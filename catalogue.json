@@ -448,7 +448,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-2a0662de-7c75-4f8c-95b3-df6a4623b215",
+  "revision": "release-05a9c6cd-b0a1-4ca1-bff2-4277a943e9c4",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15300,6 +15300,85 @@
           "image": "catalogue-images/82be27f84a07b2ccce40ab4358789f1f37879e54.jpg",
           "images": [],
           "stock": 2,
+          "colours": [
+            "Brown",
+            "Red"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-4ec56753-40c7-435f-a66a-20959218ff82",
+          "name": "Christmas 4",
+          "sku": "69",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/deb4bb79346aecc8ebac1c9625e4f6f148e3b830.jpg",
+          "images": [],
+          "stock": 2,
+          "colours": [
+            "Red",
+            "Brown"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-d94c6bbb-b7f2-474a-adab-1b3cac8a6ada",
+          "name": "Christmas 5",
+          "sku": "70",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/5777cf87533275d17dcd6a3eb98b6282c8ee3289.jpg",
+          "images": [],
+          "stock": 2,
+          "colours": [
+            "Red",
+            "Brown"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-cf0ffc37-156d-4a0b-8c19-49ffa271995e",
+          "name": "Christmas 6",
+          "sku": "71",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/56d08d7447f815ef1333fdaddc6685c5f30d5324.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Brown",
+            "Red"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-521f9c7f-a305-4414-9239-67feb2e4d6ea",
+          "name": "Christmas 7",
+          "sku": "72",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/542b96ed23dde3493dd3c422b243fa91cf95dd2d.jpg",
+          "images": [],
+          "stock": 2,
+          "colours": [
+            "Red",
+            "White"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-1f77bd3b-59b6-4985-bf8d-2836b5def8c8",
+          "name": "Christmas 8",
+          "sku": "73",
+          "color": "",
+          "price": 25,
+          "image": "catalogue-images/d3637a51f04ce8391cab22341d99b2c1f83d0934.jpg",
+          "images": [],
+          "stock": 2,
+          "colours": [
+            "White",
+            "Red"
+          ],
           "active": true
         }
       ]
