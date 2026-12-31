@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-44f801ab-33f3-482f-8b03-17dc13b116d9",
+  "revision": "release-b2086060-ab44-407c-93f8-2c4c7e11e8af",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14796,6 +14796,82 @@
           "color": "#bc3d71",
           "price": 25,
           "image": "catalogue-images/f271e29dabe754915726bb15df24c806f00d1ec4.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-ac4a00a5-7e87-40ec-88fc-c531f2b79407",
+      "name": "Heart - Silicone Straw Topper",
+      "sku": "",
+      "price": 25,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "cup-accessories",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "(H)18cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-47926b06-c62b-4930-9b75-f15ed63d4a42",
+          "name": "Blue & Black Heart",
+          "sku": "44",
+          "color": "#0163b5",
+          "price": 25,
+          "image": "catalogue-images/92b62233de4a8ddacddf00466dd9d82c84467931.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Blue"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-0072e186-0544-40c8-bb64-6e5879363c5a",
+          "name": "Black & White Heart",
+          "sku": "45",
+          "color": "#0f171e",
+          "price": 25,
+          "image": "catalogue-images/e6e3a078a1e1c88f24f51d01af95a5e852ffc6a8.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Black"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-06e14675-7ba6-4d41-9826-698a0c845473",
+          "name": "Pink & Black Heart",
+          "sku": "46",
+          "color": "#de3e76",
+          "price": 25,
+          "image": "catalogue-images/454128b25461491397cb416ccce18018e2b39ca4.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Pink"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-0f4ddd33-2e6e-483b-8367-cf37fb8a745c",
+          "name": "Green Heart",
+          "sku": "47",
+          "color": "#94c965",
+          "price": 25,
+          "image": "catalogue-images/09f90e5a7f7237d8dd3334f5308f52aa2eac4052.jpg",
           "images": [],
           "stock": 1,
           "active": true
