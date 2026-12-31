@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-f55bcf97-2b27-4bea-89bf-d2a9c83ee3e9",
+  "revision": "release-807894b0-8c5d-41e4-93d6-5a860aa6b6bf",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15700,6 +15700,17 @@
           "color": "",
           "price": 130,
           "image": "catalogue-images/4f460b0c579f7d54cc6e070670457601cfc02f1e.jpg",
+          "images": [],
+          "stock": 5,
+          "active": true
+        },
+        {
+          "id": "v-4d76e849-d0cd-42c3-bae5-9cd47b4eec88",
+          "name": "Sunflowers",
+          "sku": "2.31",
+          "color": "",
+          "price": 130,
+          "image": "catalogue-images/cfb6125ebe89ce5fae54345b00e6aad1dbcf4a8f.jpg",
           "images": [],
           "stock": 5,
           "active": true
