@@ -444,7 +444,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-68ae7ae0-4761-4337-b721-a6a557daf127",
+  "revision": "release-ca358391-0a62-43f7-a50e-a2222b6a441a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14584,6 +14584,42 @@
           "color": "#a45eaa",
           "price": 25,
           "image": "catalogue-images/b39c03732397bf76120c9d2acdca48a33c28d9c5.jpg",
+          "images": [],
+          "stock": 2,
+          "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-a5154dec-6ad2-4135-b6cf-95c8870255b9",
+          "name": "White & Pink",
+          "sku": "11",
+          "color": "#d6d1d5",
+          "price": 25,
+          "image": "catalogue-images/7375ab73f8b6078564909a6e291dac3cbe032091.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-9ab819f1-bac5-4712-8061-be9e5170f3c9",
+          "name": "White & Pink 2",
+          "sku": "12",
+          "color": "#d6d1d5",
+          "price": 25,
+          "image": "catalogue-images/ae374eec9f185b86bee52f0a72bc421cf4306988.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-41a8b65c-c5fb-4bb8-9ac7-8fb35aa75b12",
+          "name": "Yellow & Pink",
+          "sku": "13",
+          "color": "#eabd01",
+          "price": 25,
+          "image": "catalogue-images/e45cd0e81c120891f81cef3be4260fc0533927ae.jpg",
           "images": [],
           "stock": 2,
           "colours": [],
