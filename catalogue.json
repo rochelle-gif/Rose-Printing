@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-45e665b5-1294-4214-af5e-1cfc0ae86a72",
+  "revision": "release-d721fbf8-b8bc-4c49-96ad-28b37b1a3a47",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15886,17 +15886,6 @@
           "active": true
         },
         {
-          "id": "v-48e7d4b2-1c53-4721-b759-9984c79b3d11",
-          "name": "Praying Hands",
-          "sku": "2.12",
-          "color": "",
-          "price": 120,
-          "image": "catalogue-images/811cabf825c7a3bf1b07e233e9baa6a3b28438fc.jpg",
-          "images": [],
-          "stock": 5,
-          "active": true
-        },
-        {
           "id": "v-77f74967-bb58-41f6-81c0-e5f2ef78cccf",
           "name": "Brown Floral",
           "sku": "2.26",
@@ -16119,6 +16108,30 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-8c1efd67-9847-4408-8336-d7f245f5c1a7",
+      "name": "Praying Hands",
+      "sku": "2.12",
+      "price": 120,
+      "department": "printing",
+      "collectionId": "tote-bags",
+      "subcategoryId": "tote-bags",
+      "printType": "DTF Printed",
+      "stock": 5,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "(L)31cm x (W)10cm x (H)36cm",
+      "image": "catalogue-images/811cabf825c7a3bf1b07e233e9baa6a3b28438fc.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
