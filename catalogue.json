@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-21b9804d-619f-40ba-8544-5e21fa4b7aac",
+  "revision": "release-1941b590-9749-4f32-9f2c-892f5a16259a",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -15154,6 +15154,7 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
+        "Book merch",
         "Halloween"
       ],
       "description": "Glass Straw Not Included",
