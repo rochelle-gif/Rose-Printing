@@ -448,7 +448,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9d9fafe6-c682-4e7a-9348-f0b32dc1c39c",
+  "revision": "release-03c2eb7f-59b0-45d3-8859-3ce71b0252e0",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -14465,7 +14465,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Gifts"
+      ],
       "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
@@ -14684,7 +14686,11 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Christelik",
+        "Christian",
+        "Gifts"
+      ],
       "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
@@ -14760,7 +14766,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Gifts"
+      ],
       "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
@@ -14819,7 +14827,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Gifts"
+      ],
       "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
@@ -14895,7 +14905,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Gifts"
+      ],
       "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
@@ -14988,7 +15000,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Gifts"
+      ],
       "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
@@ -15082,7 +15096,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Book merch"
+      ],
       "description": "Glass Straw Not Included",
       "image": "",
       "frontImage": "",
