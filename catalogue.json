@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-e0522f85-4f7a-45ce-986b-5d88bbdb0956",
+  "revision": "release-5367feda-104d-4666-ac56-f05a8f51a437",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16362,7 +16362,9 @@
       "stock": null,
       "launchingSoon": false,
       "promotion": false,
-      "categories": [],
+      "categories": [
+        "Kids"
+      ],
       "description": "Inclulding Glass Cun Cup, Bamboo Lid, Glass Straw, Keyring & Cellophane Bag (L)14cmx(W)7.5cm x(H)14cm",
       "image": "",
       "frontImage": "",
@@ -16378,6 +16380,17 @@
           "color": "",
           "price": 200,
           "image": "catalogue-images/777a3c65b351e099409dff9a0e37ad9fe6e756a0.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-3cbb04b7-3727-4927-996e-525ea1dd82da",
+          "name": "Stitch Flower & Heart",
+          "sku": "6.22",
+          "color": "",
+          "price": 200,
+          "image": "catalogue-images/f686ce27f0ea545ad820f936e122d5a3f1be2331.jpg",
           "images": [],
           "stock": 1,
           "active": true
