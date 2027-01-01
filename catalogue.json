@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9b248a90-7684-45ab-84c5-df3872c562fd",
+  "revision": "release-d8a1d182-8f1e-4c21-b606-9d92b40f2075",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16393,6 +16393,53 @@
           "image": "catalogue-images/f686ce27f0ea545ad820f936e122d5a3f1be2331.jpg",
           "images": [],
           "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-68a3d711-0b9c-4f9c-9f15-6cdd690ecb64",
+          "name": "Stitch Pink Bubbles",
+          "sku": "6.23",
+          "color": "",
+          "price": 200,
+          "image": "catalogue-images/93881e2abc6c5c27842985d7dd0f9f517f664d2d.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-cda1efc5-a9e2-44eb-9c22-5a57d84df569",
+          "name": "Stitch Pink Bow",
+          "sku": "6.24",
+          "color": "",
+          "price": 200,
+          "image": "catalogue-images/dff5829203a84d9070a46e6a1fb9acd5942a31ea.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [],
+          "active": true
+        },
+        {
+          "id": "v-a1e5d18b-9270-4848-9445-687ebdd8fc64",
+          "name": "Stitch Flower Heart",
+          "sku": "6.25",
+          "color": "",
+          "price": 200,
+          "image": "catalogue-images/4694295251a9133d0872d379a704426ab168f75f.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-562c3627-aa6c-41e2-9afc-f17e9aec649f",
+          "name": "Stitch Blue Heart",
+          "sku": "6.26",
+          "color": "",
+          "price": 200,
+          "image": "catalogue-images/97664283b3a921fd0e9938ffaf654e6e3edff14e.jpg",
+          "images": [],
+          "stock": 5,
+          "colours": [],
           "active": true
         }
       ]
