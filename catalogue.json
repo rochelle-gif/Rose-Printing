@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-896352db-12cb-47c6-8178-64185c659475",
+  "revision": "release-b4bba7b1-f74f-4864-ba1c-83186438f306",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16150,7 +16150,7 @@
       "id": "p-c6b3082a-8ac9-4a1d-8a85-920fc1bd46a0",
       "name": "Bee & Sunflower",
       "sku": "6.10",
-      "price": 230,
+      "price": 200,
       "department": "printing",
       "collectionId": "gift-packs",
       "subcategoryId": "",
@@ -16330,7 +16330,7 @@
       "id": "p-d84a96be-5e19-47a2-9ed4-050fddf412b7",
       "name": "K-Pop Set",
       "sku": "6.20",
-      "price": 230,
+      "price": 200,
       "department": "printing",
       "collectionId": "gift-packs",
       "subcategoryId": "",
