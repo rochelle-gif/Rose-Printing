@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-9f732825-6262-4f8c-a837-1ba39f17d4c1",
+  "revision": "release-edbd0ca4-40f8-4951-9ac4-ee1b284b5960",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16220,6 +16220,108 @@
           "colours": [
             "Blue"
           ],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-b9ed6785-9fcb-4465-b7b4-61066a9caf60",
+      "name": "Stitch Bracelet with Candle & Chiffon Bag",
+      "sku": "",
+      "price": 60,
+      "department": "printing",
+      "collectionId": "gift-packs",
+      "subcategoryId": "",
+      "printType": "UV & DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts"
+      ],
+      "description": "Gift Set",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-24ceb7dc-4132-4708-b6e2-174c4c7a292a",
+          "name": "Bracelet Candle & Bag 1",
+          "sku": "6.16",
+          "color": "",
+          "price": 60,
+          "image": "catalogue-images/367d722c2036dc6f4f7f6218e27729099bf3787d.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-01c54431-ea64-43cd-8c4d-52750d70e182",
+          "name": "Bracelet Candle & Bag 2",
+          "sku": "6.13",
+          "color": "",
+          "price": 60,
+          "image": "catalogue-images/f8c736a72eb47bfa25b1239de26e5078d3957cab.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-ba32bd35-8149-49ad-a091-a1287da528b1",
+          "name": "Bracelet Candle & Bag 3",
+          "sku": "6.14",
+          "color": "",
+          "price": 60,
+          "image": "catalogue-images/5fbf171ff4b90d0811467757745c762ae98daf4f.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-46ec2873-207d-4f25-8ce3-722ff08d0c47",
+          "name": "Bracelet Candle & Bag 4",
+          "sku": "6.15",
+          "color": "",
+          "price": 60,
+          "image": "catalogue-images/507b317adf40fd493065694d6a32780f919486cd.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-dd4b6d70-e59b-4253-ba22-de6599beaea2",
+          "name": "Bracelet Candle & Bag 5",
+          "sku": "6.17",
+          "color": "",
+          "price": 60,
+          "image": "catalogue-images/7f8dec1c1ad47078baaf61ff41038c608d033cf0.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-f52c6ed7-dea5-48c3-b7c8-bbe73901c6f3",
+          "name": "Bracelet Candle & Bag 6",
+          "sku": "6.18",
+          "color": "",
+          "price": 60,
+          "image": "catalogue-images/b23a6b359cdb55ed90630a0b896de5111b8fa021.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-158f5b09-de90-4e49-9e43-034c4e37a59c",
+          "name": "Bracelet Candle & Bag 7",
+          "sku": "6.19",
+          "color": "",
+          "price": 60,
+          "image": "catalogue-images/c4148b322ec1e6702bfcdfb678ad4f536ac92ef9.jpg",
+          "images": [],
+          "stock": 1,
           "active": true
         }
       ]
