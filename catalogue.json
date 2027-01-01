@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-bd7ad958-3365-4acf-aa05-e7e4c160e4ee",
+  "revision": "release-b0d8fab5-340e-4f11-bfc2-ef22a05d1055",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16349,6 +16349,40 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-31a164f1-43ca-4c75-9242-cb175bd8eab1",
+      "name": "Stitch Set",
+      "sku": "",
+      "price": 200,
+      "department": "printing",
+      "collectionId": "gift-packs",
+      "subcategoryId": "",
+      "printType": "UV & DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Inclulding Glass Cun Cup, Bamboo Lid, Glass Straw, Keyring & Cellophane Bag (L)14cmx(W)7.5cm x(H)14cm",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-5d3c3155-93f4-4c96-84ca-d8ceffdc6f8e",
+          "name": "Stitch Bow",
+          "sku": "6.21",
+          "color": "",
+          "price": 200,
+          "image": "catalogue-images/777a3c65b351e099409dff9a0e37ad9fe6e756a0.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
