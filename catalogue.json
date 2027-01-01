@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-06871828-df45-46c7-a720-c173ebf20679",
+  "revision": "release-87b6be89-1489-44c5-855d-63ae55e974c3",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16169,6 +16169,60 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-71930ad4-6359-4678-a172-1f57eca90c7e",
+      "name": "Stitch Bracelet with Candle & Chiffon Bag",
+      "sku": "",
+      "price": 60,
+      "department": "printing",
+      "collectionId": "gift-packs",
+      "subcategoryId": "",
+      "printType": "UV & DTF Printed",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Gifts",
+        "Kids"
+      ],
+      "description": "Gift Set",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-1fbb23f4-8270-46d3-bbdd-e3cfc6241d98",
+          "name": "Pink Stitch",
+          "sku": "6.11",
+          "color": "",
+          "price": 60,
+          "image": "catalogue-images/8a6118dcfeebe887c0ea1d5f6c69a7c7c02cd4fa.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Pink"
+          ],
+          "active": true
+        },
+        {
+          "id": "v-632a15ee-b8ee-4b0f-b078-d5c24dbbd7fe",
+          "name": "Blue Stitch",
+          "sku": "6.12",
+          "color": "",
+          "price": 60,
+          "image": "catalogue-images/cc1bfed1d18019cd3fb81e24d25d43bceac68ea6.jpg",
+          "images": [],
+          "stock": 1,
+          "colours": [
+            "Blue"
+          ],
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
