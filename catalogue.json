@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-c0ce5c87-3211-4c65-bd1d-7c88ba4f4f1e",
+  "revision": "release-bf3b18ac-353f-4aa3-bd58-26b423978c35",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16172,7 +16172,7 @@
     },
     {
       "id": "p-71930ad4-6359-4678-a172-1f57eca90c7e",
-      "name": "Stitch Bracelet with Candle & Chiffon Bag",
+      "name": "Stitch Bangle with Candle & Chiffon Bag",
       "sku": "",
       "price": 60,
       "department": "printing",
@@ -16226,7 +16226,7 @@
     },
     {
       "id": "p-b9ed6785-9fcb-4465-b7b4-61066a9caf60",
-      "name": "Stitch Bracelet with Candle & Chiffon Bag",
+      "name": "Stitch Bangle with Candle & Chiffon Bag",
       "sku": "",
       "price": 60,
       "department": "printing",
@@ -16249,7 +16249,7 @@
       "variants": [
         {
           "id": "v-24ceb7dc-4132-4708-b6e2-174c4c7a292a",
-          "name": "Bracelet Candle & Bag 1",
+          "name": "Bangle Candle & Bag 1",
           "sku": "6.16",
           "color": "",
           "price": 60,
@@ -16260,7 +16260,7 @@
         },
         {
           "id": "v-01c54431-ea64-43cd-8c4d-52750d70e182",
-          "name": "Bracelet Candle & Bag 2",
+          "name": "Bangle Candle & Bag 2",
           "sku": "6.13",
           "color": "",
           "price": 60,
@@ -16271,7 +16271,7 @@
         },
         {
           "id": "v-ba32bd35-8149-49ad-a091-a1287da528b1",
-          "name": "Bracelet Candle & Bag 3",
+          "name": "Bangle Candle & Bag 3",
           "sku": "6.14",
           "color": "",
           "price": 60,
@@ -16282,7 +16282,7 @@
         },
         {
           "id": "v-46ec2873-207d-4f25-8ce3-722ff08d0c47",
-          "name": "Bracelet Candle & Bag 4",
+          "name": "Bangle Candle & Bag 4",
           "sku": "6.15",
           "color": "",
           "price": 60,
@@ -16293,7 +16293,7 @@
         },
         {
           "id": "v-dd4b6d70-e59b-4253-ba22-de6599beaea2",
-          "name": "Bracelet Candle & Bag 5",
+          "name": "Bangle Candle & Bag 5",
           "sku": "6.17",
           "color": "",
           "price": 60,
@@ -16304,7 +16304,7 @@
         },
         {
           "id": "v-f52c6ed7-dea5-48c3-b7c8-bbe73901c6f3",
-          "name": "Bracelet Candle & Bag 6",
+          "name": "Bangle Candle & Bag 6",
           "sku": "6.18",
           "color": "",
           "price": 60,
@@ -16315,7 +16315,7 @@
         },
         {
           "id": "v-158f5b09-de90-4e49-9e43-034c4e37a59c",
-          "name": "Bracelet Candle & Bag 7",
+          "name": "Bangle Candle & Bag 7",
           "sku": "6.19",
           "color": "",
           "price": 60,
