@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-eb9e4897-2d35-4262-9513-c81beafabda5",
+  "revision": "release-26f1c6fa-78d2-4a31-aa0c-c63f4d6a7f0d",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16161,7 +16161,7 @@
       "categories": [
         "Gifts"
       ],
-      "description": "Inclulding Glass Cun Cup, Glass Straw, Keyring & Cellophane Bag (L)14cmx(W)7.5cm x(H)14cm",
+      "description": "Inclulding Glass Cun Cup, Bamboo Lid, Glass Straw, Keyring & Cellophane Bag (L)14cmx(W)7.5cm x(H)14cm",
       "image": "catalogue-images/2bb1899d8e75cc5727ed032094077e3c9b1ac215.jpg",
       "frontImage": "",
       "backImage": "",
@@ -16341,7 +16341,7 @@
       "categories": [
         "Kids"
       ],
-      "description": "Inclulding Glass Cun Cup, Glass Straw, Keyring & Cellophane Bag (L)14cmx(W)7.5cm x(H)14cm",
+      "description": "Inclulding Glass Cun Cup, Bamboo Lid, Glass Straw, Keyring & Cellophane Bag (L)14cmx(W)7.5cm x(H)14cm",
       "image": "catalogue-images/ea408dd297e5c42bab5e160dc9395ec585565051.jpg",
       "frontImage": "",
       "backImage": "",
@@ -16499,7 +16499,7 @@
     {
       "id": "d-gift-packs",
       "title": "Gift Set",
-      "text": "Gift Set",
+      "text": "Inclulding Glass Cun Cup, Bamboo Lid, Glass Straw, Keyring & Cellophane Bag (L)14cmx(W)7.5cm x(H)14cm",
       "link": "gift-packs",
       "auto": "Gift Set"
     },
