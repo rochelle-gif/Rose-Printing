@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-19d8d4e4-820c-4b4e-be38-e1052907fc8e",
+  "revision": "release-fffa23c0-36f0-4269-8437-3830a0d32584",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -1551,13 +1551,36 @@
       "promotion": false,
       "categories": [],
       "description": "White 268W UV/LED Nail Lamp suitable for UV Gel Polishes.",
-      "image": "catalogue-images/4215c283e7780764d39d40759b15fcd9fa919a77.webp",
+      "image": "",
       "frontImage": "",
       "backImage": "",
       "active": true,
       "demo": false,
       "variantLabel": "Colour",
-      "variants": []
+      "variants": [
+        {
+          "id": "v-7835018c-d17e-446e-bd34-7a62c80fe903",
+          "name": "Pink 268W UV/LED Nail Lamp",
+          "sku": "P",
+          "color": "#edc1c9",
+          "price": 350,
+          "image": "catalogue-images/be43ebd7b0e230dfad8d6b134d9eafcc8a10701e.jpg",
+          "images": [],
+          "stock": 1,
+          "active": true
+        },
+        {
+          "id": "v-72e71e19-4323-42ee-b4ac-0e74e787cea8",
+          "name": "White 268W UV/LED Nail Lam",
+          "sku": "W",
+          "color": "#f9f9fb",
+          "price": 350,
+          "image": "catalogue-images/5058afec39e5a5bc67c833df9afaa28f14b24379.jpg",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
     },
     {
       "id": "p-935a8f3e-2352-4a54-9728-e14dd46d09f4",
