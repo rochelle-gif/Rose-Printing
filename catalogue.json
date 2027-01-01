@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-141946c6-1b04-4a36-a69b-bf2cb6aa8b6f",
+  "revision": "release-06871828-df45-46c7-a720-c173ebf20679",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -8147,7 +8147,7 @@
       "collectionId": "gift-packs",
       "subcategoryId": "",
       "printType": "UV & DTF Printed",
-      "stock": null,
+      "stock": 5,
       "launchingSoon": false,
       "promotion": false,
       "categories": [
