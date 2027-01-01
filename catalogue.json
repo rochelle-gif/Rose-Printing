@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-88f3d2ce-3ad5-455b-9dc6-2440e8b25139",
+  "revision": "release-f3c94bdf-1197-4d87-b0c8-f8b5c402ce25",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16325,6 +16325,30 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-d84a96be-5e19-47a2-9ed4-050fddf412b7",
+      "name": "K-Pop Set",
+      "sku": "6.20",
+      "price": 230,
+      "department": "printing",
+      "collectionId": "gift-packs",
+      "subcategoryId": "",
+      "printType": "UV & DTF Printed",
+      "stock": 2,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Kids"
+      ],
+      "description": "Inclulding Cellophane Bag (L)14cm x (W)7.5cm x (H)14cm & Keyring",
+      "image": "catalogue-images/ea408dd297e5c42bab5e160dc9395ec585565051.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
