@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-bf3b18ac-353f-4aa3-bd58-26b423978c35",
+  "revision": "release-fe143499-ebd6-47ba-b1f3-3c52b356a608",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16161,7 +16161,7 @@
       "categories": [
         "Gifts"
       ],
-      "description": "Gift Set With Cellophane Bag (L)14cm x (W)7.5cm x (H)14cm & Keyring",
+      "description": "Inclulding Cellophane Bag (L)14cm x (W)7.5cm x (H)14cm & Keyring",
       "image": "catalogue-images/2bb1899d8e75cc5727ed032094077e3c9b1ac215.jpg",
       "frontImage": "",
       "backImage": "",
@@ -16226,7 +16226,7 @@
     },
     {
       "id": "p-b9ed6785-9fcb-4465-b7b4-61066a9caf60",
-      "name": "Stitch Bangle with Candle & Chiffon Bag",
+      "name": "Stitch",
       "sku": "",
       "price": 60,
       "department": "printing",
@@ -16237,9 +16237,9 @@
       "launchingSoon": false,
       "promotion": false,
       "categories": [
-        "Gifts"
+        "Kids"
       ],
-      "description": "Gift Set",
+      "description": "Including Stitch Bangle with Candle & Chiffon Bag",
       "image": "",
       "frontImage": "",
       "backImage": "",
