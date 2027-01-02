@@ -337,7 +337,38 @@
       "department": "presson",
       "image": "demo:4",
       "active": true,
-      "subcategories": []
+      "subcategories": [
+        {
+          "id": "press-almond",
+          "name": "Almond",
+          "image": "demo:sub-press-almond",
+          "active": true
+        },
+        {
+          "id": "press-coffin",
+          "name": "Coffin",
+          "image": "demo:sub-press-coffin",
+          "active": true
+        },
+        {
+          "id": "press-stiletto",
+          "name": "Stiletto",
+          "image": "demo:sub-press-stiletto",
+          "active": true
+        },
+        {
+          "id": "press-square",
+          "name": "Square",
+          "image": "demo:sub-press-square",
+          "active": true
+        },
+        {
+          "id": "press-round",
+          "name": "Round",
+          "image": "demo:sub-press-round",
+          "active": true
+        }
+      ]
     },
     {
       "id": "nail-products",
@@ -452,7 +483,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-157b8679-d482-42a1-9e78-5c72f8063cd9",
+  "revision": "release-db8c5a03-04f7-40e9-bf84-162768ae9346",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -480,7 +511,7 @@
     "UV & DTF Printed",
     "Sublimation Printed"
   ],
-  "updates": 3,
+  "updates": 4,
   "pausedFilters": [],
   "products": [
     {
@@ -16466,6 +16497,72 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-318dd3ed-57f2-4ce6-9bdc-13b8b6e10090",
+      "name": "Yellow",
+      "sku": "",
+      "price": 120,
+      "department": "presson",
+      "collectionId": "hand-painted-press-ons",
+      "subcategoryId": "press-almond",
+      "printType": "",
+      "stock": 1,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Almond",
+      "image": "catalogue-images/5c1358b36b15dfba27e392e2c8140d67fa0b4ae4.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-48a3dd3f-7bd1-4ac7-af9c-1a3fc4721fd7",
+      "name": "White & Black",
+      "sku": "",
+      "price": 120,
+      "department": "presson",
+      "collectionId": "hand-painted-press-ons",
+      "subcategoryId": "press-almond",
+      "printType": "",
+      "stock": 1,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Almond",
+      "image": "catalogue-images/1fdb2be467ee05c1fcd9fc24c4e2896893884b8f.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-6fd8e8a0-8325-4a5a-8d67-c7e7404a4218",
+      "name": "Brown & White",
+      "sku": "",
+      "price": 120,
+      "department": "presson",
+      "collectionId": "hand-painted-press-ons",
+      "subcategoryId": "press-almond",
+      "printType": "",
+      "stock": 1,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Almond",
+      "image": "catalogue-images/a57f77d401812de461e24969e7563e2eb68d35bd.jpg",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
@@ -16719,11 +16816,39 @@
       "auto": "Other Printed Goods"
     },
     {
-      "id": "d-hand-painted-press-ons",
-      "title": "Hand-painted Press-on Nails",
-      "text": "Hand-painted Press-on Nails",
-      "link": "hand-painted-press-ons",
-      "auto": "Hand-painted Press-on Nails"
+      "id": "d-hand-painted-press-ons--press-almond",
+      "title": "Almond",
+      "text": "Almond",
+      "link": "hand-painted-press-ons/press-almond",
+      "auto": "Almond"
+    },
+    {
+      "id": "d-hand-painted-press-ons--press-coffin",
+      "title": "Coffin",
+      "text": "Coffin",
+      "link": "hand-painted-press-ons/press-coffin",
+      "auto": "Coffin"
+    },
+    {
+      "id": "d-hand-painted-press-ons--press-stiletto",
+      "title": "Stiletto",
+      "text": "Stiletto",
+      "link": "hand-painted-press-ons/press-stiletto",
+      "auto": "Stiletto"
+    },
+    {
+      "id": "d-hand-painted-press-ons--press-square",
+      "title": "Square",
+      "text": "Square",
+      "link": "hand-painted-press-ons/press-square",
+      "auto": "Square"
+    },
+    {
+      "id": "d-hand-painted-press-ons--press-round",
+      "title": "Round",
+      "text": "Round",
+      "link": "hand-painted-press-ons/press-round",
+      "auto": "Round"
     },
     {
       "id": "d-nail-products--nail-uv-gels",
