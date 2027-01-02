@@ -483,7 +483,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-703b28b5-8a16-4ce9-ae2d-66150058005b",
+  "revision": "release-e82bfc96-c98f-41ee-8d91-854f4ab6c547",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -12116,7 +12116,7 @@
     },
     {
       "id": "p-80609925-023e-4b85-b779-e53182de3510",
-      "name": "Bookcase",
+      "name": "Mini Bookcase",
       "sku": "5.2",
       "price": 80,
       "department": "printing",
@@ -12429,7 +12429,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "3D Print",
+      "description": "3D Print For Mini Bookcase",
       "image": "catalogue-images/968e8f419b036e98024dab7b62bc65ab5211b9ff.jpg",
       "frontImage": "",
       "backImage": "",
