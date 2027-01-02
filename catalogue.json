@@ -483,7 +483,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-1875449a-c1de-415b-8d25-6d4dd4472956",
+  "revision": "release-604a9724-f6aa-4e52-a51c-9d213cf9ed14",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16497,28 +16497,6 @@
           "active": true
         }
       ]
-    },
-    {
-      "id": "p-169c5d4e-7ca4-4543-8b1e-050a93ffc48a",
-      "name": "Light Blue",
-      "sku": "",
-      "price": 120,
-      "department": "presson",
-      "collectionId": "hand-painted-press-ons",
-      "subcategoryId": "press-coffin",
-      "printType": "",
-      "stock": 1,
-      "launchingSoon": false,
-      "promotion": false,
-      "categories": [],
-      "description": "Coffin",
-      "image": "catalogue-images/77c4f11e7cf32bf58fe9167ac0ca84d03717e9bb.jpg",
-      "frontImage": "",
-      "backImage": "",
-      "active": true,
-      "demo": false,
-      "variantLabel": "Colour",
-      "variants": []
     }
   ],
   "descriptions": [
