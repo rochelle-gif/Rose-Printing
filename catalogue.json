@@ -452,7 +452,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-5bc96b00-66dd-439f-94a3-27a891251120",
+  "revision": "release-157b8679-d482-42a1-9e78-5c72f8063cd9",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -12199,19 +12199,6 @@
           "active": true
         },
         {
-          "id": "v-762e2435-1fed-4abf-a2e7-7d6424ef0919",
-          "name": "Mint Green",
-          "sku": "5.7",
-          "color": "#b2e4be",
-          "price": 80,
-          "image": "catalogue-images/c428e8a9d3560edd5b10223ac82c0f3b73626338.jpg",
-          "images": [
-            "catalogue-images/626e1b9b79b5a7aed18f6ccd55084a4984aa9e3b.jpg"
-          ],
-          "stock": 5,
-          "active": true
-        },
-        {
           "id": "v-0e8a1cdb-fc01-466d-bf15-c4b12494b360",
           "name": "Red",
           "sku": "5.13",
@@ -12222,6 +12209,19 @@
             "catalogue-images/3ce657aa336d5a51ba8828a2a4836a88fa7396d3.jpg"
           ],
           "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-762e2435-1fed-4abf-a2e7-7d6424ef0919",
+          "name": "Mint Green",
+          "sku": "5.7",
+          "color": "#b2e4be",
+          "price": 80,
+          "image": "catalogue-images/c428e8a9d3560edd5b10223ac82c0f3b73626338.jpg",
+          "images": [
+            "catalogue-images/626e1b9b79b5a7aed18f6ccd55084a4984aa9e3b.jpg"
+          ],
+          "stock": 5,
           "active": true
         },
         {
