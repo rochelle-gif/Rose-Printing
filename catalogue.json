@@ -483,7 +483,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-30aeaf24-81a3-4dfd-aac3-32b6e4427b9b",
+  "revision": "release-d0a7662c-cc38-494e-ab3c-fb438c36025f",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16603,6 +16603,75 @@
       "demo": false,
       "variantLabel": "Colour",
       "variants": []
+    },
+    {
+      "id": "p-d97d1003-5b79-4635-9780-be64342d21e7",
+      "name": "Mini Bookcase Decor",
+      "sku": "",
+      "price": 30,
+      "department": "printing",
+      "collectionId": "3d-prints",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Set of 4 romance-themed mini bookcase decor (mini bookcase excluded).",
+      "image": "catalogue-images/07840c2e0a6570feb5eea3fa4c4789568a0b5bb6.webp",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "id": "v-8a27e798-fe91-452d-a775-44ad8d9b38e1",
+          "name": "Set 1: The Classics",
+          "sku": "RomanceSet1",
+          "color": "",
+          "price": 30,
+          "image": "catalogue-images/f5dc16047c80c08411b4513b9daafe91127f140a.webp",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-e20517a1-dc7d-49f1-9d17-9d10bb09e4bd",
+          "name": "Set 2: Date Night",
+          "sku": "RomanceSet2",
+          "color": "",
+          "price": 30,
+          "image": "catalogue-images/bec105ecb9bdeaa178fd5ea5a38dae874a7f576a.webp",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-ffb8c318-46b0-44c3-894f-609f52435ce6",
+          "name": "Set 3: Love Story",
+          "sku": "RomanceSet3",
+          "color": "",
+          "price": 30,
+          "image": "catalogue-images/e5e2f78e380d7c9b111ddf98ceee202467504892.webp",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-1a8734a4-0a1b-4c70-b4ef-b6210df4bab4",
+          "name": "Set 4: Happily Ever After",
+          "sku": "RomanceSet4",
+          "color": "",
+          "price": 30,
+          "image": "catalogue-images/ad6f4af0f1f11cf6c5dc41b1aa9b22909c42eae6.webp",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
     }
   ],
   "descriptions": [
@@ -16844,7 +16913,7 @@
     {
       "id": "d-3d-prints",
       "title": "3D Print",
-      "text": "3D Print",
+      "text": "Set of 4 romance-themed mini bookcase decor (mini bookcase excluded).",
       "link": "3d-prints",
       "auto": "3D Print"
     },
