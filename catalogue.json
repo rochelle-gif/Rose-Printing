@@ -483,7 +483,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-604a9724-f6aa-4e52-a51c-9d213cf9ed14",
+  "revision": "release-99433931-cf56-4ef3-a14b-e5da79fc8795",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16494,6 +16494,40 @@
           "images": [],
           "stock": 5,
           "colours": [],
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-ba92a232-4df1-45eb-834b-ac6398ab0b2f",
+      "name": "Yellow",
+      "sku": "",
+      "price": 120,
+      "department": "presson",
+      "collectionId": "hand-painted-press-ons",
+      "subcategoryId": "press-almond",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [],
+      "description": "Almond",
+      "image": "",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": [
+        {
+          "id": "v-26ef93be-c6f6-48e8-a434-5baac081f915",
+          "name": "Yellow",
+          "sku": "1",
+          "color": "#dcc003",
+          "price": 120,
+          "image": "catalogue-images/5c1358b36b15dfba27e392e2c8140d67fa0b4ae4.jpg",
+          "images": [],
+          "stock": 1,
           "active": true
         }
       ]
