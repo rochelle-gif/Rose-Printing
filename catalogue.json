@@ -483,7 +483,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-99433931-cf56-4ef3-a14b-e5da79fc8795",
+  "revision": "release-e20902ad-a025-4c6e-ac0a-772937b70c97",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16531,6 +16531,78 @@
           "active": true
         }
       ]
+    },
+    {
+      "id": "p-6b1d1425-da72-46b8-af73-49e2c923794a",
+      "name": "Cupid's Favorite Delivery is Love",
+      "sku": "130",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "glass-can-cups",
+      "printType": "UV Printed Wrap",
+      "stock": 5,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Valentines"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/f912b41f9c251ea5683dcc1240882bee8232c0b1.jpg",
+      "frontImage": "catalogue-images/4d3c2768b2270d902959a1ce9619f0bf230e367a.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-cddab535-df56-43ce-810d-646a9ff90e0e",
+      "name": "Be Mine",
+      "sku": "131",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "glass-can-cups",
+      "printType": "UV Printed Wrap",
+      "stock": 5,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Valentines"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/0f3c05437ca2e3a221ec4a926fe4fa4e89f026e4.jpg",
+      "frontImage": "catalogue-images/c85941ccb558f86561252962f3a76949d8b46b24.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
+    },
+    {
+      "id": "p-53f36d0a-ca9c-455c-a03f-5e1ef1017a32",
+      "name": "Happy Valentine's Day",
+      "sku": "132",
+      "price": 150,
+      "department": "printing",
+      "collectionId": "glass-can-cups",
+      "subcategoryId": "glass-can-cups",
+      "printType": "UV Printed Wrap",
+      "stock": 5,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Valentines"
+      ],
+      "description": "One Glass Can Cup with Bamboo Lid and Glass Straw 20oz 480ml",
+      "image": "catalogue-images/fba955a7bd65eafcf8b2a8b1552a59a36936cfda.jpg",
+      "frontImage": "catalogue-images/038aa8d452010fc6a0d15a10a16ef38a8ecfe84d.jpg",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Colour",
+      "variants": []
     }
   ],
   "descriptions": [
