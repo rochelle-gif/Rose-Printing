@@ -483,7 +483,7 @@
     }
   ],
   "promotionImage": "",
-  "revision": "release-d0a7662c-cc38-494e-ab3c-fb438c36025f",
+  "revision": "release-703b28b5-8a16-4ce9-ae2d-66150058005b",
   "categories": [
     "Christian",
     "Afrikaans",
@@ -16619,7 +16619,7 @@
       "categories": [
         "Book merch"
       ],
-      "description": "Set of 4 romance-themed mini bookcase decor (mini bookcase excluded).",
+      "description": "Set of 4 romance-themed mini bookcase decor (mini bookcase not included).",
       "image": "catalogue-images/07840c2e0a6570feb5eea3fa4c4789568a0b5bb6.webp",
       "frontImage": "",
       "backImage": "",
@@ -16667,6 +16667,75 @@
           "color": "",
           "price": 30,
           "image": "catalogue-images/ad6f4af0f1f11cf6c5dc41b1aa9b22909c42eae6.webp",
+          "images": [],
+          "stock": 2,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "p-9a949e98-e168-4c1e-899c-bbb5c93f65e5",
+      "name": "Mini Bookcase Decor",
+      "sku": "",
+      "price": 30,
+      "department": "printing",
+      "collectionId": "3d-prints",
+      "subcategoryId": "",
+      "printType": "",
+      "stock": null,
+      "launchingSoon": false,
+      "promotion": false,
+      "categories": [
+        "Book merch"
+      ],
+      "description": "Set of 4 romantasy-themed mini bookcase decor (mini bookcase excluded).",
+      "image": "catalogue-images/79fba375fa96ff190eb89d68fe390163c5d8028c.webp",
+      "frontImage": "",
+      "backImage": "",
+      "active": true,
+      "demo": false,
+      "variantLabel": "Design",
+      "variants": [
+        {
+          "id": "v-89a4cae1-6e16-4821-9a86-438891f48e83",
+          "name": "Set 1: The Classics",
+          "sku": "RomantasySet1",
+          "color": "",
+          "price": 30,
+          "image": "catalogue-images/812daaca591e53d447a5b71cc4029b9619e459fe.webp",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-3f99acc0-817e-4c7e-92a8-008f4b02daf9",
+          "name": "Set 2: The Dragon Riders",
+          "sku": "RomantasySet2",
+          "color": "",
+          "price": 30,
+          "image": "catalogue-images/884ec7434fea119fd7005610093ca512fbfbf2c1.webp",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-3ed8c566-16d6-4aff-a0f8-8e578e8d71eb",
+          "name": "Set 3: The Fae Court",
+          "sku": "RomantasySet3",
+          "color": "",
+          "price": 30,
+          "image": "catalogue-images/b3b6af5ffbfa1c82706945df44993dedf4f48925.webp",
+          "images": [],
+          "stock": 2,
+          "active": true
+        },
+        {
+          "id": "v-7013f9f8-13fc-4415-a71d-5997224ecc12",
+          "name": "Set 4: Fated Mates",
+          "sku": "RomantasySet4",
+          "color": "",
+          "price": 30,
+          "image": "catalogue-images/c020b8ff1bdc334f004343ea28c981dbd9169ade.webp",
           "images": [],
           "stock": 2,
           "active": true
